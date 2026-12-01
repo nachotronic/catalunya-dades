@@ -50,17 +50,17 @@
  },
  "geometria": {
   "estat": "ok",
-  "intent": "2026-12-01T15:58:01Z",
-  "ok": "2026-12-01T15:58:01Z",
-  "durada": 51,
-  "resum": "5117 secciones, 947 municipios (CRS origen EPSG:25830)"
+  "intent": "2026-12-01T20:22:36Z",
+  "ok": "2026-12-01T20:22:36Z",
+  "durada": 53,
+  "resum": "5117 secciones, 947 municipios (CRS origen EPSG:25830)\n1394251 de 1394514 edificios asignados a 5117 secciones"
  },
  "mitma": {
   "estat": "ok",
-  "intent": "2026-12-01T19:00:15Z",
-  "ok": "2026-12-01T19:00:15Z",
-  "durada": 20,
-  "resum": "incia): 5 hojas, 363 filas\n34010130 (provincia): 5 hojas, 364 filas\n34010140 (provincia): 5 hojas, 363 filas\n34010150 (provincia): 5 hojas, 366 filas\n34010160 (provincia): 5 hojas, 365 filas\n34010170 (provincia): 5 hojas, 364 filas\n34010180 (provincia): 5 hojas, 363 filas\n34010190 (provincia): 5 hojas, 364 filas\n340101a0 (provincia): 86 hojas, 6038 filas\n340101d0 (provincia): 78 hojas, 5612 filas\n340101f0 (provincia): 78 hojas, 4762 filas\n340101h0 (provincia): 78 hojas, 4763 filas\n340101l0 (provincia): 64 hojas, 1024 filas\n34020110 (provincia): 6 hojas, 436 filas\n34020150 (provincia): 6 hojas, 437 filas\n34020160 (provincia): 6 hojas, 437 filas\n34020170 (provincia): 6 hojas, 439 filas\n34020180 (provincia): 30 hojas, 2165 filas\n36100500 (provincia): 1 hojas, 71 filas\n36101000 (provincia): 1 hojas, 72 filas\n36101500 (provincia): 1 hojas, 72 filas\n36200500 (provincia): 1 hojas, 72 filas\n36201000 (provincia): 1 hojas, 73 filas\n36201500 (provincia): 1 hojas, 73 filas\n36300500 (provincia): 1 hojas, 72 filas\n36301000 (provincia): 1 hojas, 73 filas\n36301500 (provincia): 1 hojas, 73 filas\n36400500 (provincia): 1 hojas, 70 filas\n35101000 (provincia): 8 hojas, 581 filas\n35101500 (provincia): 4 hojas, 290 filas\n35102000 (provincia): 4 hojas, 287 filas\n35102500 (provincia): 6 hojas, 439 filas\n35103000 (provincia): 5 hojas, 366 filas\n32100500 (provincia): 1 hojas, 72 filas\n32101000 (provincia): 1 hojas, 71 filas\n32200500 (provincia): 1 hojas, 70 filas\n32201000 (provincia): 1 hojas, 70 filas"
+  "intent": "2026-12-01T20:15:40Z",
+  "ok": "2026-12-01T20:15:40Z",
+  "durada": 415,
+  "resum": "40 tablas del Atlas (08, 17, 25, 43)\n31016 Indicadores de renta media y mediana: 442560 filas de 4 provincias\n31017 Distribución por fuente de ingresos: 368800 filas de 4 provincias\n31018 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo: 663840 filas de 4 provincias\n31019 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y tramos de edad: 1991520 filas de 4 provincias\n31020 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y nacionalidad: 1327680 filas de 4 provincias\n31021 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo: 1327680 filas de 4 provincias\n31022 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y tramos de edad: 3983040 filas de 4 provincias\n31023 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y nacionalidad: 2655360 filas de 4 provincias\n37697 Índice de Gini y Distribución de la renta P80/P20: 147520 filas de 4 provincias\n31024 Indicadores demográficos: 516320 filas de 4 provincias"
  },
  "nacionalitat": {
   "estat": "ok",
