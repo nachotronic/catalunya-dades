@@ -1,10 +1,10 @@
 {
  "catastro": {
-  "estat": "error",
-  "intent": "2026-12-01T16:19:09Z",
-  "ok": null,
-  "durada": 2,
-  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/catalunya-dades/catalunya-dades/scripts/actualizar.py\", line 183, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/catalunya-dades/catalunya-dades/fuentes/catastro.py\", line 101, in ejecutar\n    trozos.append(_codigos(e, prov))\n                  ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/catalunya-dades/catalunya-dades/fuentes/catastro.py\", line 57, in _codigos\n    cand = [k for k in por_nombre if tok and (tok <= set(k.split()) or set(k.split()) <= tok)]\n                                                         ^^^^^^^\nAttributeError: 'float' object has no attribute 'split'\n"
+  "estat": "ok",
+  "intent": "2026-12-01T16:20:22Z",
+  "ok": "2026-12-01T16:20:22Z",
+  "durada": 2033,
+  "resum": "947 municipios, 1394514 edificios, 3755089 viviendas; 0 sin código INE; errores: []"
  },
  "conjuntura": {
   "estat": "ok",
@@ -26,6 +26,13 @@
   "ok": "2026-12-01T15:58:01Z",
   "durada": 51,
   "resum": "5117 secciones, 947 municipios (CRS origen EPSG:25830)"
+ },
+ "ine": {
+  "estat": "ok",
+  "intent": "2026-12-01T16:54:15Z",
+  "ok": "2026-12-01T16:54:15Z",
+  "durada": 7463,
+  "resum": "33 tablas del Atlas (08, 17, 25, 43)\n31016 Indicadores de renta media y mediana: 442560 filas de 4 provincias\n31017 Distribución por fuente de ingresos: 368800 filas de 4 provincias\n31018 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo: 259290 filas de 3 provincias\n31019 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y tramos de edad: 777870 filas de 3 provincias\n31020 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y nacionalidad: 518580 filas de 3 provincias\n31021 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo: 518580 filas de 3 provincias\n31022 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y tramos de edad: 1018980 filas de 2 provincias\n31023 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y nacionalidad: 1037160 filas de 3 provincias\n37697 Índice de Gini y Distribución de la renta P80/P20: 147520 filas de 4 provincias\n31024 Indicadores demográficos: 516320 filas de 4 provincias"
  },
  "nacionalitat": {
   "estat": "ok",

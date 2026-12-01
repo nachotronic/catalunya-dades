@@ -1,15 +1,15 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-01 16:19 UTC
+Última ejecución: 2026-12-01 18:58 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
 | territorio — Municipis i comarques (Idescat) | ok | 2026-12-01 15:58 | 2026-12-01 15:58 | fix |
 | generalitat — Dades obertes de la Generalitat: lloguer, turisme, habitatges iniciats, ens locals… | — | — | — | mensual/trimestral |
-| ine — INE, Atlas de distribució de renda | — | — | — | anual |
+| ine — INE, Atlas de distribució de renda | ok | 2026-12-01 16:54 | 2026-12-01 16:54 | anual |
 | mitma — Ministerio de Transportes y Vivienda, Boletín Online | — | — | — | trimestral |
 | xifra — Xifra, Diputació de Girona | — | — | — | anual |
-| catastro — Catastro INSPIRE, edificis | error | — | 2026-12-01 16:19 | semestral |
+| catastro — Catastro INSPIRE, edificis | ok | 2026-12-01 16:20 | 2026-12-01 16:20 | semestral |
 | geometria — INE, seccionat censal 2024 | ok | 2026-12-01 15:58 | 2026-12-01 15:58 | fix |
 | salut — CatSalut: àrees bàsiques de salut, receptes, infeccions i centres | — | — | — | setmanal/mensual |
 | policia — Mossos d'Esquadra, fets penals i delictes d'odi | — | — | — | mensual |
@@ -64,88 +64,24 @@
 
 ## Detalle de la última ejecución
 
-### territorio: ok (1 s)
+### catastro: ok (2033 s)
 
 ```
-947 municipios, 43 comarcas
+947 municipios, 1394514 edificios, 3755089 viviendas; 0 sin código INE; errores: []
 ```
 
-### geometria: ok (51 s)
+### ine: ok (7463 s)
 
 ```
-5117 secciones, 947 municipios (CRS origen EPSG:25830)
-```
-
-### padro: ok (15 s)
-
-```
-esperanza 30687: 66 series de 465; ej.: Badalona. Mortalidad. Esperanza de vida. Ambos sexos. 0 años. Dato base. ; Badalona. Mortalidad. Esperanza de vida. Hombres. 0 años. Dato base. ; Badalona. Mortalidad. Esperanza de vida. Mujeres. 0 años. Dato base. ; Barcelona. Mortalidad. Esperanza de vida. Ambos sexos. 0 años. Dato base. 
-esperanza 77117: 12 series de 156; ej.: Mortalidad. Barcelona. Ambos sexos.; Mortalidad. Barcelona. Varones.; Mortalidad. Barcelona. Mujeres.; Mortalidad. Girona. Ambos sexos.
-DIRCE: 14 tablas; por municipio: 
-op 22: 65 tablas, 1 de Barcelona: 2861 Barcelona: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Girona: 2870 Girona: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Lleida: 2878 Lleida: Población por municipios y sexo. 
-op 22: 65 tablas, 1 de Tarragona: 2900 Tarragona: Población por municipios y sexo. 
-tabla [2861, 2870, 2878, 2900]: 947 municipios, años 1996-2025
-```
-
-### emex: ok (294 s)
-
-```
-947 municipios, 191312 valores; errores: []
-```
-
-### conjuntura: ok (41 s)
-
-```
-paro 2019: 11364 filas de Girona, meses 201901-201912
-paro 2020: 10417 filas de Girona, meses 202001-202011
-paro 2021: 11364 filas de Girona, meses 202101-202112
-paro 2022: 11364 filas de Girona, meses 202201-202212
-paro 2023: 11364 filas de Girona, meses 202301-202312
-paro 2024: 11364 filas de Girona, meses 202401-202412
-paro 2025: 11364 filas de Girona, meses 202501-202512
-paro 2026: 9470 filas de Girona, meses 202601-202610
-contratos 2020: 10417 filas de Girona, meses 202001-202011
-contratos 2021: 11364 filas de Girona, meses 202101-202112
-contratos 2022: 11364 filas de Girona, meses 202201-202212
-contratos 2023: 11364 filas de Girona, meses 202301-202312
-contratos 2024: 11364 filas de Girona, meses 202401-202412
-contratos 2025: 11364 filas de Girona, meses 202501-202512
-contratos 2026: 9470 filas de Girona, meses 202601-202610
-dtes 2019: 11364 filas de Girona, meses 201901-201912
-dtes 2020: 10417 filas de Girona, meses 202001-202011
-dtes 2021: 11364 filas de Girona, meses 202101-202112
-dtes 2022: 11364 filas de Girona, meses 202201-202212
-dtes 2023: 11364 filas de Girona, meses 202301-202312
-dtes 2024: 11364 filas de Girona, meses 202401-202412
-dtes 2025: 11364 filas de Girona, meses 202501-202512
-dtes 2026: 9470 filas de Girona, meses 202601-202610
-```
-
-### nacionalitat: ok (867 s)
-
-```
-idescat 6000: 62700 filas, 76 municipios, columnas ['YEAR', 'MUN', 'COUNTRY_G', 'SEX', 'CONCEPT', 'valor']
-idescat 16352: 179910 filas, 137 municipios, columnas ['YEAR', 'MUN', 'AGE', 'NATION', 'SEX', 'CONCEPT', 'valor']
-tablas Girona: {'nacionalitats': [33718, 33790, 33832, 33928], 'edat_nacionalitat': [33717, 33789, 33831, 33927]}
-nacionalitats ([33718, 33790, 33832, 33928]): 757600 filas, años 2003-2022, 947 municipios; columnas ['Nacionalidad (principales nacionalidades)', 'ine', 'valor', 'any']
-edat_nacionalitat ([33717, 33789, 33831, 33927]): 227280 filas, años 2003-2022, 947 municipios; columnas ['Nacionalidad', 'Edad (grandes grupos)', 'ine', 'valor', 'any']
-```
-
-### catastro: error (2 s)
-
-```
-Traceback (most recent call last):
-  File "/home/runner/work/catalunya-dades/catalunya-dades/scripts/actualizar.py", line 183, in main
-    res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/catalunya-dades/catalunya-dades/fuentes/catastro.py", line 101, in ejecutar
-    trozos.append(_codigos(e, prov))
-                  ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/catalunya-dades/catalunya-dades/fuentes/catastro.py", line 57, in _codigos
-    cand = [k for k in por_nombre if tok and (tok <= set(k.split()) or set(k.split()) <= tok)]
-                                                         ^^^^^^^
-AttributeError: 'float' object has no attribute 'split'
-
+33 tablas del Atlas (08, 17, 25, 43)
+31016 Indicadores de renta media y mediana: 442560 filas de 4 provincias
+31017 Distribución por fuente de ingresos: 368800 filas de 4 provincias
+31018 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo: 259290 filas de 3 provincias
+31019 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y tramos de edad: 777870 filas de 3 provincias
+31020 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y nacionalidad: 518580 filas de 3 provincias
+31021 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo: 518580 filas de 3 provincias
+31022 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y tramos de edad: 1018980 filas de 2 provincias
+31023 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y nacionalidad: 1037160 filas de 3 provincias
+37697 Índice de Gini y Distribución de la renta P80/P20: 147520 filas de 4 provincias
+31024 Indicadores demográficos: 516320 filas de 4 provincias
 ```

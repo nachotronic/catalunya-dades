@@ -1,0 +1,200 @@
+[
+ {
+  "id": 30896,
+  "nombre": "Indicadores de renta media y mediana",
+  "aciertos": 40,
+  "prov": "08"
+ },
+ {
+  "id": 31016,
+  "nombre": "Indicadores de renta media y mediana",
+  "aciertos": 34,
+  "prov": "17"
+ },
+ {
+  "id": 31079,
+  "nombre": "Indicadores de renta media y mediana",
+  "aciertos": 46,
+  "prov": "25"
+ },
+ {
+  "id": 31223,
+  "nombre": "Indicadores de renta media y mediana",
+  "aciertos": 29,
+  "prov": "43"
+ },
+ {
+  "id": 30897,
+  "nombre": "Distribución por fuente de ingresos",
+  "aciertos": 13,
+  "prov": "08"
+ },
+ {
+  "id": 31017,
+  "nombre": "Distribución por fuente de ingresos",
+  "aciertos": 58,
+  "prov": "17"
+ },
+ {
+  "id": 31080,
+  "nombre": "Distribución por fuente de ingresos",
+  "aciertos": 56,
+  "prov": "25"
+ },
+ {
+  "id": 31224,
+  "nombre": "Distribución por fuente de ingresos",
+  "aciertos": 38,
+  "prov": "43"
+ },
+ {
+  "id": 31018,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo",
+  "aciertos": 11,
+  "prov": "17"
+ },
+ {
+  "id": 31081,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo",
+  "aciertos": 32,
+  "prov": "25"
+ },
+ {
+  "id": 31225,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo",
+  "aciertos": 21,
+  "prov": "43"
+ },
+ {
+  "id": 31019,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y tramos de edad",
+  "aciertos": 10,
+  "prov": "17"
+ },
+ {
+  "id": 31082,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y tramos de edad",
+  "aciertos": 12,
+  "prov": "25"
+ },
+ {
+  "id": 31226,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y tramos de edad",
+  "aciertos": 10,
+  "prov": "43"
+ },
+ {
+  "id": 31020,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y nacionalidad",
+  "aciertos": 17,
+  "prov": "17"
+ },
+ {
+  "id": 31083,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y nacionalidad",
+  "aciertos": 17,
+  "prov": "25"
+ },
+ {
+  "id": 31227,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y nacionalidad",
+  "aciertos": 14,
+  "prov": "43"
+ },
+ {
+  "id": 31021,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo",
+  "aciertos": 17,
+  "prov": "17"
+ },
+ {
+  "id": 31084,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo",
+  "aciertos": 17,
+  "prov": "25"
+ },
+ {
+  "id": 31228,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo",
+  "aciertos": 14,
+  "prov": "43"
+ },
+ {
+  "id": 31022,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y tramos de edad",
+  "aciertos": 6,
+  "prov": "17"
+ },
+ {
+  "id": 31085,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y tramos de edad",
+  "aciertos": 6,
+  "prov": "25"
+ },
+ {
+  "id": 31023,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y nacionalidad",
+  "aciertos": 8,
+  "prov": "17"
+ },
+ {
+  "id": 31086,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y nacionalidad",
+  "aciertos": 9,
+  "prov": "25"
+ },
+ {
+  "id": 31230,
+  "nombre": "Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y nacionalidad",
+  "aciertos": 7,
+  "prov": "43"
+ },
+ {
+  "id": 37686,
+  "nombre": "Índice de Gini y Distribución de la renta P80/P20",
+  "aciertos": 12,
+  "prov": "08"
+ },
+ {
+  "id": 37697,
+  "nombre": "Índice de Gini y Distribución de la renta P80/P20",
+  "aciertos": 133,
+  "prov": "17"
+ },
+ {
+  "id": 37704,
+  "nombre": "Índice de Gini y Distribución de la renta P80/P20",
+  "aciertos": 137,
+  "prov": "25"
+ },
+ {
+  "id": 37718,
+  "nombre": "Índice de Gini y Distribución de la renta P80/P20",
+  "aciertos": 112,
+  "prov": "43"
+ },
+ {
+  "id": 30904,
+  "nombre": "Indicadores demográficos",
+  "aciertos": 36,
+  "prov": "08"
+ },
+ {
+  "id": 31024,
+  "nombre": "Indicadores demográficos",
+  "aciertos": 43,
+  "prov": "17"
+ },
+ {
+  "id": 31087,
+  "nombre": "Indicadores demográficos",
+  "aciertos": 40,
+  "prov": "25"
+ },
+ {
+  "id": 31231,
+  "nombre": "Indicadores demográficos",
+  "aciertos": 27,
+  "prov": "43"
+ }
+]
