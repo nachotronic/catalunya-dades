@@ -1,4 +1,11 @@
 {
+ "afiliacio": {
+  "estat": "ok",
+  "intent": "2026-12-01T19:48:27Z",
+  "ok": "2026-12-01T19:48:27Z",
+  "durada": 1294,
+  "resum": "952 ámbitos, meses 2012-03-2026-10, 0 errores"
+ },
  "catastro": {
   "estat": "ok",
   "intent": "2026-12-01T16:20:22Z",
@@ -13,12 +20,33 @@
   "durada": 41,
   "resum": "paro 2019: 11364 filas de Girona, meses 201901-201912\nparo 2020: 10417 filas de Girona, meses 202001-202011\nparo 2021: 11364 filas de Girona, meses 202101-202112\nparo 2022: 11364 filas de Girona, meses 202201-202212\nparo 2023: 11364 filas de Girona, meses 202301-202312\nparo 2024: 11364 filas de Girona, meses 202401-202412\nparo 2025: 11364 filas de Girona, meses 202501-202512\nparo 2026: 9470 filas de Girona, meses 202601-202610\ncontratos 2020: 10417 filas de Girona, meses 202001-202011\ncontratos 2021: 11364 filas de Girona, meses 202101-202112\ncontratos 2022: 11364 filas de Girona, meses 202201-202212\ncontratos 2023: 11364 filas de Girona, meses 202301-202312\ncontratos 2024: 11364 filas de Girona, meses 202401-202412\ncontratos 2025: 11364 filas de Girona, meses 202501-202512\ncontratos 2026: 9470 filas de Girona, meses 202601-202610\ndtes 2019: 11364 filas de Girona, meses 201901-201912\ndtes 2020: 10417 filas de Girona, meses 202001-202011\ndtes 2021: 11364 filas de Girona, meses 202101-202112\ndtes 2022: 11364 filas de Girona, meses 202201-202212\ndtes 2023: 11364 filas de Girona, meses 202301-202312\ndtes 2024: 11364 filas de Girona, meses 202401-202412\ndtes 2025: 11364 filas de Girona, meses 202501-202512\ndtes 2026: 9470 filas de Girona, meses 202601-202610"
  },
+ "educacio": {
+  "estat": "ok",
+  "intent": "2026-12-01T19:01:54Z",
+  "ok": "2026-12-01T19:01:54Z",
+  "durada": 25,
+  "resum": "censo 2021: 5083 secciones de Girona\nmatrícula 2025/2026: 15261 filas (15261 de Girona); histórico 7130 filas\ncentros 2026/2027: 5428 en Girona\npreinscripción: 76479 filas, cursos ['2024-2025', '2025-2026', '2026-2027']\nevaluación 6e: 165 filas, áreas ['Alt Pirineu i Aran', 'Baix Llobregat', 'Barcelona Comarques', 'Barcelonès', 'Catalunya Central', \"Consorci d'Educació de Barcelona\", 'Girona', 'Lleida', 'Maresme - Vallès Oriental', 'Penedès', 'Tarragona', \"Terres de l'Ebre\"]\nevaluación 4eso: 147 filas, áreas ['Alt Pirineu i Aran', 'Baix Llobregat', 'Barcelona Comarques', 'Barcelonès', 'Catalunya Central', \"Consorci d'Educació de Barcelona\", 'Garraf', 'Girona', 'Lleida', 'Maresme - Vallès Oriental', 'Penedès', 'Tarragona']\nuniversitarios: 947 municipios, 43 comarcas; columnas ['Codi', 'Nom', 'Estudien al mateix municipi', 'Estudien a la resta de la comarca', 'Estudien a la resta de Catalunya', 'Total alumnes residents']\nestadística de l'ensenyament 2025/2026: alumnos de Girona por etapa: llar 7714, inf 19018, pri 47406, eso 36603, batx 9467, fp 15228\npersonal docente 2025/2026: 12439 en Girona\nresultados ESO 2024/2025: 36833 alumnos evaluados en Girona"
+ },
+ "eleccions": {
+  "estat": "ok",
+  "intent": "2026-12-01T19:00:34Z",
+  "ok": "2026-12-01T19:00:34Z",
+  "durada": 80,
+  "resum": "A20101: 171636 filas de votos, participación {'SE': 5020, 'MU': 950, 'CA': 1}\nM20111: 64303 filas de votos, participación {'SE': 5019, 'MU': 947, 'CA': 1}\nG20111: 75863 filas de votos, participación {'SE': 5025, 'MU': 951, 'CA': 1}\nA20121: 96034 filas de votos, participación {'SE': 5050, 'MU': 951, 'CA': 1}\nE20141: 234156 filas de votos, participación {'SE': 5052, 'MU': 951, 'CA': 1}\nM20151: 58453 filas de votos, participación {'SE': 5051, 'MU': 947, 'CA': 1}\nA20151: 56894 filas de votos, participación {'SE': 5052, 'MU': 951, 'CA': 1}\nG20151: 67394 filas de votos, participación {'SE': 5052, 'MU': 951, 'CA': 1}\nG20161: 55394 filas de votos, participación {'SE': 5050, 'MU': 951, 'CA': 1}\nA20171: 61405 filas de votos, participación {'SE': 5051, 'MU': 951, 'CA': 1}\nG20191: 83733 filas de votos, participación {'SE': 5075, 'MU': 951, 'CA': 1}\nM20191: 63566 filas de votos, participación {'SE': 5061, 'MU': 947, 'CA': 1}\nE20191: 192544 filas de votos, participación {'SE': 5065, 'MU': 951, 'CA': 1}\nG20192: 92084 filas de votos, participación {'SE': 5066, 'MU': 951, 'CA': 1}\nA20211: 96908 filas de votos, participación {'SE': 5087, 'MU': 951, 'CA': 1}\nM20231: 64250 filas de votos, participación {'SE': 5115, 'MU': 947, 'CA': 1}\nG20231: 74932 filas de votos, participación {'SE': 5119, 'MU': 951, 'CA': 1}\nA20241: 97248 filas de votos, participación {'SE': 5121, 'MU': 951, 'CA': 1}\nE20241: 206890 filas de votos, participación {'SE': 5133, 'MU': 951, 'CA': 1}"
+ },
  "emex": {
   "estat": "ok",
   "intent": "2026-12-01T15:59:07Z",
   "ok": "2026-12-01T15:59:07Z",
   "durada": 294,
   "resum": "947 municipios, 191312 valores; errores: []"
+ },
+ "generalitat": {
+  "estat": "ok",
+  "intent": "2026-12-01T18:59:15Z",
+  "ok": "2026-12-01T18:59:15Z",
+  "durada": 60,
+  "resum": "qww9-bvhh: 47294/47541 filas, filtrado por Nom territori (nombre)\nt2h3-cgys: 112045/112050 filas, filtrado por Codi Municipi (IDESCAT) (codigo)\nq4sr-68c3: 1188/1378 filas, filtrado por Municipi (nombre)\nu5i2-b24m: 26029/26031 filas, filtrado por Codi municipi (codigo)\n69zu-w48s: 23661/23687 filas, filtrado por Codi municipi (codigo)\n8idm-becu: 54611/54611 filas, filtrado por CDMUN (codigo)\n2b4s-skfm: 138769/138769 filas, filtrado por Codi IDESCAT municipi (08,17,25,43)\nagregats autoconsum: 138701 fotovoltaiques a Catalunya, fins a 2025-12\n8aaj-ypcb: 1894/1896 filas, filtrado por Codi municipi (codigo)\nyqwd-vj5e: 245/245 filas, filtrado por CODI_MUNICIPI (codigo)\nqnyt-emjc: 139438/340144 filas, filtrado por Regió Policial (RP)=Barcelona/Girona/Gerona/Lleida/Lérida/Tarragona\nj8h8-vxug: 24622/24622 filas, filtrado por Codi IDESCAT (codigo)\nnm3n-3vbj: 9147/10591 filas, filtrado por CODI_10 (codigo)\nvevv-8fvw: 947/947 filas, filtrado por CODI_ENS (codigo)\n2v2p-vu4h: 11873/11873 filas, filtrado por CODI_10 (codigo)\nvq27-2ky2: 36748/36748 filas, filtrado por CODI_ENS (codigo)\nques-gd6z: 11323/11368 filas, filtrado por CODI_ENS (codigo)"
  },
  "geometria": {
   "estat": "ok",
@@ -27,12 +55,12 @@
   "durada": 51,
   "resum": "5117 secciones, 947 municipios (CRS origen EPSG:25830)"
  },
- "ine": {
+ "mitma": {
   "estat": "ok",
-  "intent": "2026-12-01T16:54:15Z",
-  "ok": "2026-12-01T16:54:15Z",
-  "durada": 7463,
-  "resum": "33 tablas del Atlas (08, 17, 25, 43)\n31016 Indicadores de renta media y mediana: 442560 filas de 4 provincias\n31017 Distribución por fuente de ingresos: 368800 filas de 4 provincias\n31018 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo: 259290 filas de 3 provincias\n31019 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y tramos de edad: 777870 filas de 3 provincias\n31020 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y nacionalidad: 518580 filas de 3 provincias\n31021 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo: 518580 filas de 3 provincias\n31022 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y tramos de edad: 1018980 filas de 2 provincias\n31023 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y nacionalidad: 1037160 filas de 3 provincias\n37697 Índice de Gini y Distribución de la renta P80/P20: 147520 filas de 4 provincias\n31024 Indicadores demográficos: 516320 filas de 4 provincias"
+  "intent": "2026-12-01T19:00:15Z",
+  "ok": "2026-12-01T19:00:15Z",
+  "durada": 20,
+  "resum": "incia): 5 hojas, 363 filas\n34010130 (provincia): 5 hojas, 364 filas\n34010140 (provincia): 5 hojas, 363 filas\n34010150 (provincia): 5 hojas, 366 filas\n34010160 (provincia): 5 hojas, 365 filas\n34010170 (provincia): 5 hojas, 364 filas\n34010180 (provincia): 5 hojas, 363 filas\n34010190 (provincia): 5 hojas, 364 filas\n340101a0 (provincia): 86 hojas, 6038 filas\n340101d0 (provincia): 78 hojas, 5612 filas\n340101f0 (provincia): 78 hojas, 4762 filas\n340101h0 (provincia): 78 hojas, 4763 filas\n340101l0 (provincia): 64 hojas, 1024 filas\n34020110 (provincia): 6 hojas, 436 filas\n34020150 (provincia): 6 hojas, 437 filas\n34020160 (provincia): 6 hojas, 437 filas\n34020170 (provincia): 6 hojas, 439 filas\n34020180 (provincia): 30 hojas, 2165 filas\n36100500 (provincia): 1 hojas, 71 filas\n36101000 (provincia): 1 hojas, 72 filas\n36101500 (provincia): 1 hojas, 72 filas\n36200500 (provincia): 1 hojas, 72 filas\n36201000 (provincia): 1 hojas, 73 filas\n36201500 (provincia): 1 hojas, 73 filas\n36300500 (provincia): 1 hojas, 72 filas\n36301000 (provincia): 1 hojas, 73 filas\n36301500 (provincia): 1 hojas, 73 filas\n36400500 (provincia): 1 hojas, 70 filas\n35101000 (provincia): 8 hojas, 581 filas\n35101500 (provincia): 4 hojas, 290 filas\n35102000 (provincia): 4 hojas, 287 filas\n35102500 (provincia): 6 hojas, 439 filas\n35103000 (provincia): 5 hojas, 366 filas\n32100500 (provincia): 1 hojas, 72 filas\n32101000 (provincia): 1 hojas, 71 filas\n32200500 (provincia): 1 hojas, 70 filas\n32201000 (provincia): 1 hojas, 70 filas"
  },
  "nacionalitat": {
   "estat": "ok",
@@ -48,11 +76,25 @@
   "durada": 15,
   "resum": "esperanza 30687: 66 series de 465; ej.: Badalona. Mortalidad. Esperanza de vida. Ambos sexos. 0 años. Dato base. ; Badalona. Mortalidad. Esperanza de vida. Hombres. 0 años. Dato base. ; Badalona. Mortalidad. Esperanza de vida. Mujeres. 0 años. Dato base. ; Barcelona. Mortalidad. Esperanza de vida. Ambos sexos. 0 años. Dato base. \nesperanza 77117: 12 series de 156; ej.: Mortalidad. Barcelona. Ambos sexos.; Mortalidad. Barcelona. Varones.; Mortalidad. Barcelona. Mujeres.; Mortalidad. Girona. Ambos sexos.\nDIRCE: 14 tablas; por municipio: \nop 22: 65 tablas, 1 de Barcelona: 2861 Barcelona: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Girona: 2870 Girona: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Lleida: 2878 Lleida: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Tarragona: 2900 Tarragona: Población por municipios y sexo. \ntabla [2861, 2870, 2878, 2900]: 947 municipios, años 1996-2025"
  },
+ "pressupostos": {
+  "estat": "ok",
+  "intent": "2026-12-01T19:02:19Z",
+  "ok": "2026-12-01T19:02:19Z",
+  "durada": 15,
+  "resum": "437457 filas, 947 municipios, años 2011-2025"
+ },
  "territorio": {
   "estat": "ok",
   "intent": "2026-12-01T15:58:00Z",
   "ok": "2026-12-01T15:58:00Z",
   "durada": 1,
   "resum": "947 municipios, 43 comarcas"
+ },
+ "tributs": {
+  "estat": "ok",
+  "intent": "2026-12-01T19:02:34Z",
+  "ok": "2026-12-01T19:02:34Z",
+  "durada": 2753,
+  "resum": "2000: 946 municipios de Girona, 7581 de España\n2001: 946 municipios de Girona, 7585 de España\n2002: 946 municipios de Girona, 7586 de España\n2003: 946 municipios de Girona, 7586 de España\n2004: 946 municipios de Girona, 7499 de España\n2005: 945 municipios de Girona, 7452 de España\n2006: 943 municipios de Girona, 7396 de España\n2007: 946 municipios de Girona, 7474 de España\n2008: 943 municipios de Girona, 7425 de España\n2009: 946 municipios de Girona, 7528 de España\n2010: 946 municipios de Girona, 7574 de España\n2011: 944 municipios de Girona, 7536 de España\n2012: 932 municipios de Girona, 7541 de España\n2013: 944 municipios de Girona, 7567 de España\n2014: 943 municipios de Girona, 7563 de España\n2015: 946 municipios de Girona, 7591 de España\n2016: 947 municipios de Girona, 7583 de España\n2017: 946 municipios de Girona, 7596 de España\n2018: 947 municipios de Girona, 7601 de España\n2019: 947 municipios de Girona, 7607 de España\n2020: 947 municipios de Girona, 7608 de España\n2021: 947 municipios de Girona, 7608 de España\n2022: 928 municipios de Girona, 7486 de España\n2023: 928 municipios de Girona, 7491 de España\n2024: 938 municipios de Girona, 7516 de España\n2025: 924 municipios de Girona, 7399 de España\n2026: 916 municipios de Girona, 7391 de España"
  }
 }
