@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-01 20:23 UTC
+Última ejecución: 2026-12-01 21:07 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -21,14 +21,14 @@
 | universitaris — Idescat, mobilitat universitària | — | — | — | anual |
 | conjuntura — SEPE, atur i contractes | ok | 2026-12-01 16:04 | 2026-12-01 16:04 | mensual |
 | emergencies — Bombers, Agents Rurals i incendis forestals | — | — | — | mensual (Bombers) / anual |
-| afiliacio — Idescat, afiliació a la Seguretat Social | ok | 2026-12-01 19:48 | 2026-12-01 19:48 | mensual |
-| dgt — DGT, matriculacions | — | — | — | mensual |
+| afiliacio — Idescat, afiliació a la Seguretat Social | ok | 2026-12-01 20:43 | 2026-12-01 20:43 | mensual |
+| dgt — DGT, matriculacions | avís | — | 2026-12-01 21:05 | mensual |
 | transferencias — DGT, transferències de vehicles (segona mà) | — | — | — | mensual |
 | aena — Aena, passatgers de l'aeroport | — | — | — | mensual |
 | eleccions — Generalitat, processos electorals | ok | 2026-12-01 19:00 | 2026-12-01 19:00 | per elecció |
 | mapaelectoral — Mapa Electoral, resultats històrics (1933-2009) | — | — | — | per elecció |
 | vehicles — DGT, parc de vehicles per municipi | — | — | — | anual |
-| aeat — Agencia Tributaria, IRPF per municipis | — | — | — | anual |
+| aeat — Agencia Tributaria, IRPF per municipis | ok | 2026-12-01 20:27 | 2026-12-01 20:27 | anual |
 | anuari_aeat — Agencia Tributaria, anuari estadístic: IRPF, salaris i pensions | — | — | — | anual |
 | padro — INE, padró i empreses (DIRCE) | ok | 2026-12-01 15:58 | 2026-12-01 15:58 | anual |
 | pressupostos — Generalitat, liquidació dels pressupostos municipals | ok | 2026-12-01 19:02 | 2026-12-01 19:02 | anual |
@@ -64,25 +64,63 @@
 
 ## Detalle de la última ejecución
 
-### ine: ok (415 s)
+### aeat: ok (953 s)
 
 ```
-40 tablas del Atlas (08, 17, 25, 43)
-31016 Indicadores de renta media y mediana: 442560 filas de 4 provincias
-31017 Distribución por fuente de ingresos: 368800 filas de 4 provincias
-31018 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo: 663840 filas de 4 provincias
-31019 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y tramos de edad: 1991520 filas de 4 provincias
-31020 Porcentaje de población con ingresos por unidad de consumo por debajo de determinados umbrales fijos por sexo y nacionalidad: 1327680 filas de 4 provincias
-31021 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo: 1327680 filas de 4 provincias
-31022 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y tramos de edad: 3983040 filas de 4 provincias
-31023 Porcentaje de población con ingresos por unidad de consumo por debajo/encima de determinados umbrales relativos por sexo y nacionalidad: 2655360 filas de 4 provincias
-37697 Índice de Gini y Distribución de la renta P80/P20: 147520 filas de 4 provincias
-31024 Indicadores demográficos: 516320 filas de 4 provincias
+2022: 467 municipios
+2023: 469 municipios
+2024: 469 municipios
+1417 filas, 242 columnas
 ```
 
-### geometria: ok (53 s)
+### afiliacio: ok (1305 s)
 
 ```
-5117 secciones, 947 municipios (CRS origen EPSG:25830)
-1394251 de 1394514 edificios asignados a 5117 secciones
+952 ámbitos, meses 2012-03-2026-10, 0 errores
+```
+
+### dgt: avís (108 s)
+
+```
+94 meses nuevos
+2023-08: 13739 vehículos en Girona
+2023-09: 14902 vehículos en Girona
+2023-10: 21057 vehículos en Girona
+2023-11: 19777 vehículos en Girona
+2023-12: 17537 vehículos en Girona
+2024-01: 16533 vehículos en Girona
+2024-02: 18199 vehículos en Girona
+2024-03: 18152 vehículos en Girona
+2024-04: 19247 vehículos en Girona
+2024-05: 19478 vehículos en Girona
+2024-06: 20302 vehículos en Girona
+2024-07: 23287 vehículos en Girona
+2024-08: 13643 vehículos en Girona
+2024-09: 17770 vehículos en Girona
+2024-10: 22900 vehículos en Girona
+2024-11: 19401 vehículos en Girona
+2024-12: 21392 vehículos en Girona
+2025-01: 17492 vehículos en Girona
+2025-02: 18805 vehículos en Girona
+2025-03: 20612 vehículos en Girona
+2025-04: 19246 vehículos en Girona
+2025-05: 23172 vehículos en Girona
+2025-06: 23961 vehículos en Girona
+2025-07: 26587 vehículos en Girona
+2025-08: 15399 vehículos en Girona
+2025-09: 21637 vehículos en Girona
+2025-10: 25818 vehículos en Girona
+2025-11: 23372 vehículos en Girona
+2025-12: 21434 vehículos en Girona
+2026-01: 18444 vehículos en Girona
+2026-02: 21741 vehículos en Girona
+2026-03: 27284 vehículos en Girona
+2026-04: 23504 vehículos en Girona
+2026-05: 24668 vehículos en Girona
+2026-06: 28681 vehículos en Girona
+2026-07: 27296 vehículos en Girona
+2026-08: 16725 vehículos en Girona
+2026-09: 24261 vehículos en Girona
+2026-10: 25249 vehículos en Girona
+2026-11: ERROR HTTPError: 404 Client Error: Not Found for url: https://www.dgt.es/microdatos/salida/2026/11/vehiculos/matricul
 ```

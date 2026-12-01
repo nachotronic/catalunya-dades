@@ -1,9 +1,16 @@
 {
+ "aeat": {
+  "estat": "ok",
+  "intent": "2026-12-01T20:27:49Z",
+  "ok": "2026-12-01T20:27:49Z",
+  "durada": 953,
+  "resum": "2022: 467 municipios\n2023: 469 municipios\n2024: 469 municipios\n1417 filas, 242 columnas"
+ },
  "afiliacio": {
   "estat": "ok",
-  "intent": "2026-12-01T19:48:27Z",
-  "ok": "2026-12-01T19:48:27Z",
-  "durada": 1294,
+  "intent": "2026-12-01T20:43:41Z",
+  "ok": "2026-12-01T20:43:41Z",
+  "durada": 1305,
   "resum": "952 ámbitos, meses 2012-03-2026-10, 0 errores"
  },
  "catastro": {
@@ -19,6 +26,13 @@
   "ok": "2026-12-01T16:04:01Z",
   "durada": 41,
   "resum": "paro 2019: 11364 filas de Girona, meses 201901-201912\nparo 2020: 10417 filas de Girona, meses 202001-202011\nparo 2021: 11364 filas de Girona, meses 202101-202112\nparo 2022: 11364 filas de Girona, meses 202201-202212\nparo 2023: 11364 filas de Girona, meses 202301-202312\nparo 2024: 11364 filas de Girona, meses 202401-202412\nparo 2025: 11364 filas de Girona, meses 202501-202512\nparo 2026: 9470 filas de Girona, meses 202601-202610\ncontratos 2020: 10417 filas de Girona, meses 202001-202011\ncontratos 2021: 11364 filas de Girona, meses 202101-202112\ncontratos 2022: 11364 filas de Girona, meses 202201-202212\ncontratos 2023: 11364 filas de Girona, meses 202301-202312\ncontratos 2024: 11364 filas de Girona, meses 202401-202412\ncontratos 2025: 11364 filas de Girona, meses 202501-202512\ncontratos 2026: 9470 filas de Girona, meses 202601-202610\ndtes 2019: 11364 filas de Girona, meses 201901-201912\ndtes 2020: 10417 filas de Girona, meses 202001-202011\ndtes 2021: 11364 filas de Girona, meses 202101-202112\ndtes 2022: 11364 filas de Girona, meses 202201-202212\ndtes 2023: 11364 filas de Girona, meses 202301-202312\ndtes 2024: 11364 filas de Girona, meses 202401-202412\ndtes 2025: 11364 filas de Girona, meses 202501-202512\ndtes 2026: 9470 filas de Girona, meses 202601-202610"
+ },
+ "dgt": {
+  "estat": "avís",
+  "intent": "2026-12-01T21:05:26Z",
+  "ok": null,
+  "durada": 108,
+  "resum": "s nuevos\n2023-08: 13739 vehículos en Girona\n2023-09: 14902 vehículos en Girona\n2023-10: 21057 vehículos en Girona\n2023-11: 19777 vehículos en Girona\n2023-12: 17537 vehículos en Girona\n2024-01: 16533 vehículos en Girona\n2024-02: 18199 vehículos en Girona\n2024-03: 18152 vehículos en Girona\n2024-04: 19247 vehículos en Girona\n2024-05: 19478 vehículos en Girona\n2024-06: 20302 vehículos en Girona\n2024-07: 23287 vehículos en Girona\n2024-08: 13643 vehículos en Girona\n2024-09: 17770 vehículos en Girona\n2024-10: 22900 vehículos en Girona\n2024-11: 19401 vehículos en Girona\n2024-12: 21392 vehículos en Girona\n2025-01: 17492 vehículos en Girona\n2025-02: 18805 vehículos en Girona\n2025-03: 20612 vehículos en Girona\n2025-04: 19246 vehículos en Girona\n2025-05: 23172 vehículos en Girona\n2025-06: 23961 vehículos en Girona\n2025-07: 26587 vehículos en Girona\n2025-08: 15399 vehículos en Girona\n2025-09: 21637 vehículos en Girona\n2025-10: 25818 vehículos en Girona\n2025-11: 23372 vehículos en Girona\n2025-12: 21434 vehículos en Girona\n2026-01: 18444 vehículos en Girona\n2026-02: 21741 vehículos en Girona\n2026-03: 27284 vehículos en Girona\n2026-04: 23504 vehículos en Girona\n2026-05: 24668 vehículos en Girona\n2026-06: 28681 vehículos en Girona\n2026-07: 27296 vehículos en Girona\n2026-08: 16725 vehículos en Girona\n2026-09: 24261 vehículos en Girona\n2026-10: 25249 vehículos en Girona\n2026-11: ERROR HTTPError: 404 Client Error: Not Found for url: https://www.dgt.es/microdatos/salida/2026/11/vehiculos/matricul"
  },
  "educacio": {
   "estat": "ok",
