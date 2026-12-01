@@ -1,0 +1,51 @@
+{
+ "catastro": {
+  "estat": "error",
+  "intent": "2026-12-01T16:19:09Z",
+  "ok": null,
+  "durada": 2,
+  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/catalunya-dades/catalunya-dades/scripts/actualizar.py\", line 183, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/catalunya-dades/catalunya-dades/fuentes/catastro.py\", line 101, in ejecutar\n    trozos.append(_codigos(e, prov))\n                  ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/catalunya-dades/catalunya-dades/fuentes/catastro.py\", line 57, in _codigos\n    cand = [k for k in por_nombre if tok and (tok <= set(k.split()) or set(k.split()) <= tok)]\n                                                         ^^^^^^^\nAttributeError: 'float' object has no attribute 'split'\n"
+ },
+ "conjuntura": {
+  "estat": "ok",
+  "intent": "2026-12-01T16:04:01Z",
+  "ok": "2026-12-01T16:04:01Z",
+  "durada": 41,
+  "resum": "paro 2019: 11364 filas de Girona, meses 201901-201912\nparo 2020: 10417 filas de Girona, meses 202001-202011\nparo 2021: 11364 filas de Girona, meses 202101-202112\nparo 2022: 11364 filas de Girona, meses 202201-202212\nparo 2023: 11364 filas de Girona, meses 202301-202312\nparo 2024: 11364 filas de Girona, meses 202401-202412\nparo 2025: 11364 filas de Girona, meses 202501-202512\nparo 2026: 9470 filas de Girona, meses 202601-202610\ncontratos 2020: 10417 filas de Girona, meses 202001-202011\ncontratos 2021: 11364 filas de Girona, meses 202101-202112\ncontratos 2022: 11364 filas de Girona, meses 202201-202212\ncontratos 2023: 11364 filas de Girona, meses 202301-202312\ncontratos 2024: 11364 filas de Girona, meses 202401-202412\ncontratos 2025: 11364 filas de Girona, meses 202501-202512\ncontratos 2026: 9470 filas de Girona, meses 202601-202610\ndtes 2019: 11364 filas de Girona, meses 201901-201912\ndtes 2020: 10417 filas de Girona, meses 202001-202011\ndtes 2021: 11364 filas de Girona, meses 202101-202112\ndtes 2022: 11364 filas de Girona, meses 202201-202212\ndtes 2023: 11364 filas de Girona, meses 202301-202312\ndtes 2024: 11364 filas de Girona, meses 202401-202412\ndtes 2025: 11364 filas de Girona, meses 202501-202512\ndtes 2026: 9470 filas de Girona, meses 202601-202610"
+ },
+ "emex": {
+  "estat": "ok",
+  "intent": "2026-12-01T15:59:07Z",
+  "ok": "2026-12-01T15:59:07Z",
+  "durada": 294,
+  "resum": "947 municipios, 191312 valores; errores: []"
+ },
+ "geometria": {
+  "estat": "ok",
+  "intent": "2026-12-01T15:58:01Z",
+  "ok": "2026-12-01T15:58:01Z",
+  "durada": 51,
+  "resum": "5117 secciones, 947 municipios (CRS origen EPSG:25830)"
+ },
+ "nacionalitat": {
+  "estat": "ok",
+  "intent": "2026-12-01T16:04:42Z",
+  "ok": "2026-12-01T16:04:42Z",
+  "durada": 867,
+  "resum": "idescat 6000: 62700 filas, 76 municipios, columnas ['YEAR', 'MUN', 'COUNTRY_G', 'SEX', 'CONCEPT', 'valor']\nidescat 16352: 179910 filas, 137 municipios, columnas ['YEAR', 'MUN', 'AGE', 'NATION', 'SEX', 'CONCEPT', 'valor']\ntablas Girona: {'nacionalitats': [33718, 33790, 33832, 33928], 'edat_nacionalitat': [33717, 33789, 33831, 33927]}\nnacionalitats ([33718, 33790, 33832, 33928]): 757600 filas, años 2003-2022, 947 municipios; columnas ['Nacionalidad (principales nacionalidades)', 'ine', 'valor', 'any']\nedat_nacionalitat ([33717, 33789, 33831, 33927]): 227280 filas, años 2003-2022, 947 municipios; columnas ['Nacionalidad', 'Edad (grandes grupos)', 'ine', 'valor', 'any']"
+ },
+ "padro": {
+  "estat": "ok",
+  "intent": "2026-12-01T15:58:52Z",
+  "ok": "2026-12-01T15:58:52Z",
+  "durada": 15,
+  "resum": "esperanza 30687: 66 series de 465; ej.: Badalona. Mortalidad. Esperanza de vida. Ambos sexos. 0 años. Dato base. ; Badalona. Mortalidad. Esperanza de vida. Hombres. 0 años. Dato base. ; Badalona. Mortalidad. Esperanza de vida. Mujeres. 0 años. Dato base. ; Barcelona. Mortalidad. Esperanza de vida. Ambos sexos. 0 años. Dato base. \nesperanza 77117: 12 series de 156; ej.: Mortalidad. Barcelona. Ambos sexos.; Mortalidad. Barcelona. Varones.; Mortalidad. Barcelona. Mujeres.; Mortalidad. Girona. Ambos sexos.\nDIRCE: 14 tablas; por municipio: \nop 22: 65 tablas, 1 de Barcelona: 2861 Barcelona: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Girona: 2870 Girona: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Lleida: 2878 Lleida: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Tarragona: 2900 Tarragona: Población por municipios y sexo. \ntabla [2861, 2870, 2878, 2900]: 947 municipios, años 1996-2025"
+ },
+ "territorio": {
+  "estat": "ok",
+  "intent": "2026-12-01T15:58:00Z",
+  "ok": "2026-12-01T15:58:00Z",
+  "durada": 1,
+  "resum": "947 municipios, 43 comarcas"
+ }
+}
