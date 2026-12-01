@@ -1,0 +1,10 @@
+# El código viene de nachotronic/girona-dades: la Action lo copia aquí antes de ejecutarse
+/fuentes/
+/scripts/
+/web/
+/requirements.txt
+/fuentes.yml
+/_codi/
+data/raw/*
+!data/raw/.gitkeep
+__pycache__/

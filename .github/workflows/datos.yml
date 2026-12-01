@@ -1,0 +1,66 @@
+name: Actualizar datos
+
+on:
+  workflow_dispatch:
+    inputs:
+      fuentes:
+        description: "Fuentes a ejecutar, separadas por espacios (vacío = las de Cataluña)"
+        required: false
+        default: ""
+      codi_ref:
+        description: "Rama o commit de nachotronic/girona-dades con el código"
+        required: false
+        default: "main"
+  schedule:
+    - cron: "30 3 * * 2"  # martes a las 03:30 UTC (Girona se actualiza los lunes)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+env:
+  AMBITO: "08,17,25,43"
+  # Fuentes que ya funcionan para cualquier provincia catalana
+  FUENTES_CAT: "territorio geometria padro emex conjuntura nacionalitat catastro ine"
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: nachotronic/girona-dades
+          ref: ${{ inputs.codi_ref || 'main' }}
+          path: _codi
+          sparse-checkout: |
+            fuentes
+            scripts
+            web
+            requirements.txt
+            fuentes.yml
+      - name: Copiar el código de girona-dades
+        run: |
+          cp -r _codi/fuentes _codi/scripts _codi/web _codi/requirements.txt _codi/fuentes.yml .
+          echo "codi: $(git -C _codi rev-parse --short HEAD)"
+          rm -rf _codi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Descargar y procesar
+        timeout-minutes: 300
+        run: python scripts/actualizar.py ${{ inputs.fuentes || env.FUENTES_CAT }}
+      - name: Guardar resultados
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/processed data/estado.md data/estado.json
+          git commit -m "Actualizar datos" || { echo "Sin cambios"; exit 0; }
+          git pull --rebase -X theirs origin "$GITHUB_REF_NAME" && git push origin HEAD:"$GITHUB_REF_NAME"
