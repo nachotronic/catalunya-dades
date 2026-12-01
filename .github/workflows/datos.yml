@@ -11,6 +11,9 @@ on:
         description: "Rama o commit de nachotronic/girona-dades con el código"
         required: false
         default: "main"
+  # Mientras no haya rama main, cada cambio en ejecutar.env lanza una ejecución con las fuentes que dice
+  push:
+    paths: [".github/ejecutar.env"]
   schedule:
     - cron: "30 3 * * 2"  # martes a las 03:30 UTC (Girona se actualiza los lunes)
 
@@ -32,10 +35,13 @@ jobs:
     timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
+      - name: Leer la petición (ejecutar.env)
+        if: github.event_name == 'push'
+        run: cat .github/ejecutar.env >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
         with:
           repository: nachotronic/girona-dades
-          ref: ${{ inputs.codi_ref || 'main' }}
+          ref: ${{ inputs.codi_ref || env.CODI_REF || 'main' }}
           path: _codi
           sparse-checkout: |
             fuentes
@@ -55,7 +61,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Descargar y procesar
         timeout-minutes: 300
-        run: python scripts/actualizar.py ${{ inputs.fuentes || env.FUENTES_CAT }}
+        run: python scripts/actualizar.py ${{ inputs.fuentes || env.FUENTES || env.FUENTES_CAT }}
       - name: Guardar resultados
         if: always()
         run: |
