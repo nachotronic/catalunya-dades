@@ -91,11 +91,11 @@
   "resum": "esperanza 30687: 66 series de 465; ej.: Badalona. Mortalidad. Esperanza de vida. Ambos sexos. 0 años. Dato base. ; Badalona. Mortalidad. Esperanza de vida. Hombres. 0 años. Dato base. ; Badalona. Mortalidad. Esperanza de vida. Mujeres. 0 años. Dato base. ; Barcelona. Mortalidad. Esperanza de vida. Ambos sexos. 0 años. Dato base. \nesperanza 77117: 12 series de 156; ej.: Mortalidad. Barcelona. Ambos sexos.; Mortalidad. Barcelona. Varones.; Mortalidad. Barcelona. Mujeres.; Mortalidad. Girona. Ambos sexos.\nDIRCE: 14 tablas; por municipio: \nop 22: 65 tablas, 1 de Barcelona: 2861 Barcelona: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Girona: 2870 Girona: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Lleida: 2878 Lleida: Población por municipios y sexo. \nop 22: 65 tablas, 1 de Tarragona: 2900 Tarragona: Población por municipios y sexo. \ntabla [2861, 2870, 2878, 2900]: 947 municipios, años 1996-2025"
  },
  "policia": {
-  "estat": "error",
-  "intent": "2026-12-02T09:32:37Z",
-  "ok": null,
+  "estat": "ok",
+  "intent": "2026-12-02T09:41:15Z",
+  "ok": "2026-12-02T09:41:15Z",
   "durada": 40,
-  "resum": "Traceback (most recent call last):\n  File \"/home/runner/work/catalunya-dades/catalunya-dades/scripts/actualizar.py\", line 186, in main\n    res = str(importlib.import_module(f\"fuentes.{n}\").ejecutar())\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/catalunya-dades/catalunya-dades/fuentes/policia.py\", line 131, in ejecutar\n    dins = g[g.intersection(limit).area > 0.05 * g.area].copy()\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/geopandas/base.py\", line 4882, in intersection\n    return _binary_geo(\"intersection\", self, other, align, grid_size=grid_size)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nshapely.errors.GEOSException: TopologyException: side location conflict at 300701.58338841115 4495051.7941496056. This can occur if the input geometry is invalid.\n"
+  "resum": "relación municipio-ABP: 956 filas, columnas ['OBJECTID', 'CODI_MUNICIPI', 'CODI_ABP_MOSSOS', 'CODI_DISTRICTE', 'NOM_DISTRICTE']\npoblación ABP (año 2026): total 8,204,407\n60 ABP en la provincia (de 60): Alt Empordà-Figueres, Alt Empordà-Roses, Baix Empordà-la Bisbal, Baix Empordà-Sant Feliu, Garrotxa, Gironès-Pla de l'Estany, Ripollès, Selva Interior, Selva Litoral, Noguera, Segarra-Urgell, Pla d'Urgell-Garrigues, Segrià, Alt Urgell, Cerdanya, Pallars Jussà-Pallars Sobirà, Vall d'Aran-Alta Ribagorça, Anoia, Bages-Moianès, Berguedà, Osona, Solsonès, Arenys de Mar, Badalona, Cerdanyola, Granollers, Mataró, Mollet del Vallès, Premià de Mar, Rubí, Sabadell, Eixample, Sants-Montjuïc, les Corts, Sarrià-Sant Gervasi, Gràcia, Horta Guinardó, Nou Barris, Santa Coloma de Gramenet, Terrassa, Ciutat Vella, Gavà, Sant Andreu, Sant Martí, Cornellà de Llobregat, Esplugues de Llobregat, Garraf, Hospitalet de Llobregat, Martorell, Prat de Llobregat, Sant Boi de Llobregat, Sant Feliu de Llobregat, Alt Penedès, Alt Camp-Conca de Barberà, Baix Camp-Priorat, Baix Penedès, Tarragonès, Baix Ebre, Montsià, Terra Alta-Ribera d'Ebre\nodio: 4457 hechos 2020-2025, Girona 470 (2020: 46, 2021: 55, 2022: 57, 2023: 73, 2024: 93, 2025: 146)\nseries mensuales: 10 regiones, 14 tipos, hasta 2026-10; 12 meses por ABP: 62 ABP\n12 meses por ABP y título: 62 ABP, 2025-11 a 2026-10\nhechos penales: años completos [2023, 2024, 2025], 62 ABP; ABP de Girona sin datos: ['alt barbera camp conca']"
  },
  "pressupostos": {
   "estat": "ok",
@@ -105,11 +105,11 @@
   "resum": "437457 filas, 947 municipios, años 2011-2025"
  },
  "salut": {
-  "estat": "ok",
-  "intent": "2026-12-02T09:33:17Z",
+  "estat": "avís",
+  "intent": "2026-12-02T09:41:55Z",
   "ok": "2026-12-02T09:33:17Z",
-  "durada": 325,
-  "resum": "379 ABS en la provincia (de 379)\nmortalidad [2021, 2022, 2023, 2024, 2025]: 379 ABS; RME Girona 100.2\natención primaria 2022-12: 21 indicadores, 372 ABS\nreceptes: 1128 files (fins 2025-10), 175 grups ATC\ninfeccions: setmanes fins 2026-11-23, 80 ABS\ncentres sanitaris: 202 ({'cap': 133, 'continuada': 24, 'mental': 16, 'sociosanitari': 12, 'hospital': 11, 'drogues': 6})"
+  "durada": 2768,
+  "resum": "379 ABS en la provincia (de 379)\nmortalidad [2021, 2022, 2023, 2024, 2025]: 379 ABS; RME Girona 100.2\natención primaria 2022-12: 21 indicadores, 372 ABS\nreceptes: 1128 files (fins 2025-10), 175 grups ATC\n_vigilancia: ERROR ReadTimeout: HTTPSConnectionPool(host='analisi.transparenciacatalunya.cat', port=443): Read timed out. (read timeout=900)\ncentres sanitaris: 1242 ({'cap': 730, 'mental': 162, 'sociosanitari': 122, 'continuada': 99, 'hospital': 70, 'drogues': 59})"
  },
  "territorio": {
   "estat": "ok",

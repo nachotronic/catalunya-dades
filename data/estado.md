@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-02 09:38 UTC
+Última ejecución: 2026-12-02 10:28 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -11,8 +11,8 @@
 | xifra — Xifra, Diputació de Girona | — | — | — | anual |
 | catastro — Catastro INSPIRE, edificis | ok | 2026-12-01 16:20 | 2026-12-01 16:20 | semestral |
 | geometria — INE, seccionat censal 2024 | ok | 2026-12-01 20:22 | 2026-12-01 20:22 | fix |
-| salut — CatSalut: àrees bàsiques de salut, receptes, infeccions i centres | ok | 2026-12-02 09:33 | 2026-12-02 09:33 | setmanal/mensual |
-| policia — Mossos d'Esquadra, fets penals i delictes d'odi | error | — | 2026-12-02 09:32 | mensual |
+| salut — CatSalut: àrees bàsiques de salut, receptes, infeccions i centres | avís | 2026-12-02 09:33 | 2026-12-02 09:41 | setmanal/mensual |
+| policia — Mossos d'Esquadra, fets penals i delictes d'odi | ok | 2026-12-02 09:41 | 2026-12-02 09:41 | mensual |
 | referencies — Valors de referència de Catalunya i Espanya | — | — | — | anual |
 | provincia — INE, sèries de la província | — | — | — | mensual |
 | emex — Idescat, El municipi en xifres | ok | 2026-12-01 15:59 | 2026-12-01 15:59 | anual |
@@ -67,30 +67,25 @@
 
 ## Detalle de la última ejecución
 
-### policia: error (40 s)
+### policia: ok (40 s)
 
 ```
-Traceback (most recent call last):
-  File "/home/runner/work/catalunya-dades/catalunya-dades/scripts/actualizar.py", line 186, in main
-    res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/catalunya-dades/catalunya-dades/fuentes/policia.py", line 131, in ejecutar
-    dins = g[g.intersection(limit).area > 0.05 * g.area].copy()
-             ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/geopandas/base.py", line 4882, in intersection
-    return _binary_geo("intersection", self, other, align, grid_size=grid_size)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-shapely.errors.GEOSException: TopologyException: side location conflict at 300701.58338841115 4495051.7941496056. This can occur if the input geometry is invalid.
-
+relación municipio-ABP: 956 filas, columnas ['OBJECTID', 'CODI_MUNICIPI', 'CODI_ABP_MOSSOS', 'CODI_DISTRICTE', 'NOM_DISTRICTE']
+población ABP (año 2026): total 8,204,407
+60 ABP en la provincia (de 60): Alt Empordà-Figueres, Alt Empordà-Roses, Baix Empordà-la Bisbal, Baix Empordà-Sant Feliu, Garrotxa, Gironès-Pla de l'Estany, Ripollès, Selva Interior, Selva Litoral, Noguera, Segarra-Urgell, Pla d'Urgell-Garrigues, Segrià, Alt Urgell, Cerdanya, Pallars Jussà-Pallars Sobirà, Vall d'Aran-Alta Ribagorça, Anoia, Bages-Moianès, Berguedà, Osona, Solsonès, Arenys de Mar, Badalona, Cerdanyola, Granollers, Mataró, Mollet del Vallès, Premià de Mar, Rubí, Sabadell, Eixample, Sants-Montjuïc, les Corts, Sarrià-Sant Gervasi, Gràcia, Horta Guinardó, Nou Barris, Santa Coloma de Gramenet, Terrassa, Ciutat Vella, Gavà, Sant Andreu, Sant Martí, Cornellà de Llobregat, Esplugues de Llobregat, Garraf, Hospitalet de Llobregat, Martorell, Prat de Llobregat, Sant Boi de Llobregat, Sant Feliu de Llobregat, Alt Penedès, Alt Camp-Conca de Barberà, Baix Camp-Priorat, Baix Penedès, Tarragonès, Baix Ebre, Montsià, Terra Alta-Ribera d'Ebre
+odio: 4457 hechos 2020-2025, Girona 470 (2020: 46, 2021: 55, 2022: 57, 2023: 73, 2024: 93, 2025: 146)
+series mensuales: 10 regiones, 14 tipos, hasta 2026-10; 12 meses por ABP: 62 ABP
+12 meses por ABP y título: 62 ABP, 2025-11 a 2026-10
+hechos penales: años completos [2023, 2024, 2025], 62 ABP; ABP de Girona sin datos: ['alt barbera camp conca']
 ```
 
-### salut: ok (325 s)
+### salut: avís (2768 s)
 
 ```
 379 ABS en la provincia (de 379)
 mortalidad [2021, 2022, 2023, 2024, 2025]: 379 ABS; RME Girona 100.2
 atención primaria 2022-12: 21 indicadores, 372 ABS
 receptes: 1128 files (fins 2025-10), 175 grups ATC
-infeccions: setmanes fins 2026-11-23, 80 ABS
-centres sanitaris: 202 ({'cap': 133, 'continuada': 24, 'mental': 16, 'sociosanitari': 12, 'hospital': 11, 'drogues': 6})
+_vigilancia: ERROR ReadTimeout: HTTPSConnectionPool(host='analisi.transparenciacatalunya.cat', port=443): Read timed out. (read timeout=900)
+centres sanitaris: 1242 ({'cap': 730, 'mental': 162, 'sociosanitari': 122, 'continuada': 99, 'hospital': 70, 'drogues': 59})
 ```
