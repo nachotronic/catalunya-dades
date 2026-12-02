@@ -22,10 +22,10 @@
  },
  "conjuntura": {
   "estat": "ok",
-  "intent": "2026-12-01T16:04:01Z",
-  "ok": "2026-12-01T16:04:01Z",
-  "durada": 41,
-  "resum": "paro 2019: 11364 filas de Girona, meses 201901-201912\nparo 2020: 10417 filas de Girona, meses 202001-202011\nparo 2021: 11364 filas de Girona, meses 202101-202112\nparo 2022: 11364 filas de Girona, meses 202201-202212\nparo 2023: 11364 filas de Girona, meses 202301-202312\nparo 2024: 11364 filas de Girona, meses 202401-202412\nparo 2025: 11364 filas de Girona, meses 202501-202512\nparo 2026: 9470 filas de Girona, meses 202601-202610\ncontratos 2020: 10417 filas de Girona, meses 202001-202011\ncontratos 2021: 11364 filas de Girona, meses 202101-202112\ncontratos 2022: 11364 filas de Girona, meses 202201-202212\ncontratos 2023: 11364 filas de Girona, meses 202301-202312\ncontratos 2024: 11364 filas de Girona, meses 202401-202412\ncontratos 2025: 11364 filas de Girona, meses 202501-202512\ncontratos 2026: 9470 filas de Girona, meses 202601-202610\ndtes 2019: 11364 filas de Girona, meses 201901-201912\ndtes 2020: 10417 filas de Girona, meses 202001-202011\ndtes 2021: 11364 filas de Girona, meses 202101-202112\ndtes 2022: 11364 filas de Girona, meses 202201-202212\ndtes 2023: 11364 filas de Girona, meses 202301-202312\ndtes 2024: 11364 filas de Girona, meses 202401-202412\ndtes 2025: 11364 filas de Girona, meses 202501-202512\ndtes 2026: 9470 filas de Girona, meses 202601-202610"
+  "intent": "2026-12-02T00:29:08Z",
+  "ok": "2026-12-02T00:29:08Z",
+  "durada": 18,
+  "resum": "paro 2019: ya guardado\nparo 2020: ya guardado\nparo 2021: ya guardado\nparo 2022: ya guardado\nparo 2023: ya guardado\nparo 2024: ya guardado\nparo 2025: ya guardado\nparo 2026: 9470 filas de Girona, meses 202601-202610\ncontratos 2020: ya guardado\ncontratos 2021: ya guardado\ncontratos 2022: ya guardado\ncontratos 2023: ya guardado\ncontratos 2024: ya guardado\ncontratos 2025: ya guardado\ncontratos 2026: 9470 filas de Girona, meses 202601-202610\ndtes 2019: ya guardado\ndtes 2020: ya guardado\ndtes 2021: ya guardado\ndtes 2022: ya guardado\ndtes 2023: ya guardado\ndtes 2024: ya guardado\ndtes 2025: ya guardado\ndtes 2026: 9470 filas de Girona, meses 202601-202610"
  },
  "dgt": {
   "estat": "avís",

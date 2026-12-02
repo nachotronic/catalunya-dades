@@ -1,13 +1,13 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-01 21:07 UTC
+Última ejecución: 2026-12-02 00:29 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
 | territorio — Municipis i comarques (Idescat) | ok | 2026-12-01 15:58 | 2026-12-01 15:58 | fix |
-| generalitat — Dades obertes de la Generalitat: lloguer, turisme, habitatges iniciats, ens locals… | — | — | — | mensual/trimestral |
-| ine — INE, Atlas de distribució de renda | ok | 2026-12-01 20:15 | 2026-12-01 20:15 | anual |
-| mitma — Ministerio de Transportes y Vivienda, Boletín Online | — | — | — | trimestral |
+| generalitat — Dades obertes de la Generalitat: lloguer, turisme, habitatges iniciats, ens locals… | ok | 2026-12-01 18:59 | 2026-12-01 18:59 | mensual/trimestral |
+| ine — INE, Atlas de distribució de renda | — | — | — | anual |
+| mitma — Ministerio de Transportes y Vivienda, Boletín Online | ok | 2026-12-01 20:15 | 2026-12-01 20:15 | trimestral |
 | xifra — Xifra, Diputació de Girona | — | — | — | anual |
 | catastro — Catastro INSPIRE, edificis | ok | 2026-12-01 16:20 | 2026-12-01 16:20 | semestral |
 | geometria — INE, seccionat censal 2024 | ok | 2026-12-01 20:22 | 2026-12-01 20:22 | fix |
@@ -19,7 +19,7 @@
 | educacio — Departament d'Educació i INE, cens 2021 | ok | 2026-12-01 19:01 | 2026-12-01 19:01 | anual |
 | nacionalitat — INE i Idescat, població per nacionalitat | ok | 2026-12-01 16:04 | 2026-12-01 16:04 | anual |
 | universitaris — Idescat, mobilitat universitària | — | — | — | anual |
-| conjuntura — SEPE, atur i contractes | ok | 2026-12-01 16:04 | 2026-12-01 16:04 | mensual |
+| conjuntura — SEPE, atur i contractes | ok | 2026-12-02 00:29 | 2026-12-02 00:29 | mensual |
 | emergencies — Bombers, Agents Rurals i incendis forestals | — | — | — | mensual (Bombers) / anual |
 | afiliacio — Idescat, afiliació a la Seguretat Social | ok | 2026-12-01 20:43 | 2026-12-01 20:43 | mensual |
 | dgt — DGT, matriculacions | avís | — | 2026-12-01 21:05 | mensual |
@@ -61,66 +61,36 @@
 | inundacio — Zones inundables (10, 100 i 500 anys), zona de flux preferent, àrees de risc i inundacions històriques (Agència Catalana de l'Aigua), creuades amb els habitatges del Cadastre | — | — | — | anual |
 | risc_incendi — Risc d'incendi forestal: perímetres cremats des del 1986, mapa de perill bàsic, municipis d'alt risc i perímetres de protecció prioritària (Departament d'Agricultura) | — | — | — | anual |
 | soroll — Mapes de soroll: mapa estratègic de l'aglomeració del Gironès i de les carreteres de la Generalitat (Direcció General de Qualitat Ambiental), carreteres de l'Estat (SICA, MITECO) i mapes de capacitat acústica | — | — | — | per fase (cada 5 anys) |
+| aigua_bany — Qualitat de les aigües de bany: classificació de cada platja i zona de bany interior des del 2008 i anàlisis de cada temporada (Agència Catalana de l'Aigua, PlatgesCat) | — | — | — | anual (anàlisis quinzenals a l'estiu) |
+| aigua — Preu de l'aigua per municipi: subministrament, clavegueram i cànon (Agència Catalana de l'Aigua) | — | — | — | anual |
+| liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries (Ministerio de Hacienda, CONPREL) | — | — | — | anual |
 
 ## Detalle de la última ejecución
 
-### aeat: ok (953 s)
+### conjuntura: ok (18 s)
 
 ```
-2022: 467 municipios
-2023: 469 municipios
-2024: 469 municipios
-1417 filas, 242 columnas
-```
-
-### afiliacio: ok (1305 s)
-
-```
-952 ámbitos, meses 2012-03-2026-10, 0 errores
-```
-
-### dgt: avís (108 s)
-
-```
-94 meses nuevos
-2023-08: 13739 vehículos en Girona
-2023-09: 14902 vehículos en Girona
-2023-10: 21057 vehículos en Girona
-2023-11: 19777 vehículos en Girona
-2023-12: 17537 vehículos en Girona
-2024-01: 16533 vehículos en Girona
-2024-02: 18199 vehículos en Girona
-2024-03: 18152 vehículos en Girona
-2024-04: 19247 vehículos en Girona
-2024-05: 19478 vehículos en Girona
-2024-06: 20302 vehículos en Girona
-2024-07: 23287 vehículos en Girona
-2024-08: 13643 vehículos en Girona
-2024-09: 17770 vehículos en Girona
-2024-10: 22900 vehículos en Girona
-2024-11: 19401 vehículos en Girona
-2024-12: 21392 vehículos en Girona
-2025-01: 17492 vehículos en Girona
-2025-02: 18805 vehículos en Girona
-2025-03: 20612 vehículos en Girona
-2025-04: 19246 vehículos en Girona
-2025-05: 23172 vehículos en Girona
-2025-06: 23961 vehículos en Girona
-2025-07: 26587 vehículos en Girona
-2025-08: 15399 vehículos en Girona
-2025-09: 21637 vehículos en Girona
-2025-10: 25818 vehículos en Girona
-2025-11: 23372 vehículos en Girona
-2025-12: 21434 vehículos en Girona
-2026-01: 18444 vehículos en Girona
-2026-02: 21741 vehículos en Girona
-2026-03: 27284 vehículos en Girona
-2026-04: 23504 vehículos en Girona
-2026-05: 24668 vehículos en Girona
-2026-06: 28681 vehículos en Girona
-2026-07: 27296 vehículos en Girona
-2026-08: 16725 vehículos en Girona
-2026-09: 24261 vehículos en Girona
-2026-10: 25249 vehículos en Girona
-2026-11: ERROR HTTPError: 404 Client Error: Not Found for url: https://www.dgt.es/microdatos/salida/2026/11/vehiculos/matricul
+paro 2019: ya guardado
+paro 2020: ya guardado
+paro 2021: ya guardado
+paro 2022: ya guardado
+paro 2023: ya guardado
+paro 2024: ya guardado
+paro 2025: ya guardado
+paro 2026: 9470 filas de Girona, meses 202601-202610
+contratos 2020: ya guardado
+contratos 2021: ya guardado
+contratos 2022: ya guardado
+contratos 2023: ya guardado
+contratos 2024: ya guardado
+contratos 2025: ya guardado
+contratos 2026: 9470 filas de Girona, meses 202601-202610
+dtes 2019: ya guardado
+dtes 2020: ya guardado
+dtes 2021: ya guardado
+dtes 2022: ya guardado
+dtes 2023: ya guardado
+dtes 2024: ya guardado
+dtes 2025: ya guardado
+dtes 2026: 9470 filas de Girona, meses 202601-202610
 ```
