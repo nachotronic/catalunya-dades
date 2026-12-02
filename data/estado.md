@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-02 00:29 UTC
+Última ejecución: 2026-12-02 09:11 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@
 | referencies — Valors de referència de Catalunya i Espanya | — | — | — | anual |
 | provincia — INE, sèries de la província | — | — | — | mensual |
 | emex — Idescat, El municipi en xifres | ok | 2026-12-01 15:59 | 2026-12-01 15:59 | anual |
-| educacio — Departament d'Educació i INE, cens 2021 | ok | 2026-12-01 19:01 | 2026-12-01 19:01 | anual |
+| educacio — Departament d'Educació i INE, cens 2021 | ok | 2026-12-02 09:10 | 2026-12-02 09:10 | anual |
 | nacionalitat — INE i Idescat, població per nacionalitat | ok | 2026-12-01 16:04 | 2026-12-01 16:04 | anual |
 | universitaris — Idescat, mobilitat universitària | — | — | — | anual |
 | conjuntura — SEPE, atur i contractes | ok | 2026-12-02 00:29 | 2026-12-02 00:29 | mensual |
@@ -67,30 +67,17 @@
 
 ## Detalle de la última ejecución
 
-### conjuntura: ok (18 s)
+### educacio: ok (39 s)
 
 ```
-paro 2019: ya guardado
-paro 2020: ya guardado
-paro 2021: ya guardado
-paro 2022: ya guardado
-paro 2023: ya guardado
-paro 2024: ya guardado
-paro 2025: ya guardado
-paro 2026: 9470 filas de Girona, meses 202601-202610
-contratos 2020: ya guardado
-contratos 2021: ya guardado
-contratos 2022: ya guardado
-contratos 2023: ya guardado
-contratos 2024: ya guardado
-contratos 2025: ya guardado
-contratos 2026: 9470 filas de Girona, meses 202601-202610
-dtes 2019: ya guardado
-dtes 2020: ya guardado
-dtes 2021: ya guardado
-dtes 2022: ya guardado
-dtes 2023: ya guardado
-dtes 2024: ya guardado
-dtes 2025: ya guardado
-dtes 2026: 9470 filas de Girona, meses 202601-202610
+censo 2021: 5083 secciones de Girona
+matrícula 2025/2026: 15261 filas (15261 de Girona); histórico 7130 filas
+centros 2026/2027: 5428 en Girona
+preinscripción: 76479 filas, cursos ['2024-2025', '2025-2026', '2026-2027']
+evaluación 6e: 165 filas, áreas ['Alt Pirineu i Aran', 'Baix Llobregat', 'Barcelona Comarques', 'Barcelonès', 'Catalunya Central', "Consorci d'Educació de Barcelona", 'Girona', 'Lleida', 'Maresme - Vallès Oriental', 'Penedès', 'Tarragona', "Terres de l'Ebre"]
+evaluación 4eso: 147 filas, áreas ['Alt Pirineu i Aran', 'Baix Llobregat', 'Barcelona Comarques', 'Barcelonès', 'Catalunya Central', "Consorci d'Educació de Barcelona", 'Garraf', 'Girona', 'Lleida', 'Maresme - Vallès Oriental', 'Penedès', 'Tarragona']
+universitarios: 947 municipios, 43 comarcas; columnas ['Codi', 'Nom', 'Estudien al mateix municipi', 'Estudien a la resta de la comarca', 'Estudien a la resta de Catalunya', 'Total alumnes residents']
+estadística de l'ensenyament 2025/2026: alumnos de Girona por etapa: llar 73542, inf 174711, pri 435944, eso 339813, batx 100366, fp 179000
+personal docente 2025/2026: 112702 en Girona
+resultados ESO 2024/2025: 341682 alumnos evaluados en Girona
 ```
