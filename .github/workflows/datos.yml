@@ -39,7 +39,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Leer la petición (ejecutar.env)
         if: github.event_name == 'push'
-        run: cat .github/ejecutar.env >> "$GITHUB_ENV"
+        run: grep -v "^#" .github/ejecutar.env | grep "=" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
         with:
           repository: nachotronic/girona-dades
@@ -86,7 +86,7 @@ jobs:
         with:
           ref: ${{ github.ref_name }}  # con los datos que acaba de guardar el trabajo anterior
       - name: Leer la petición (ejecutar.env)
-        run: cat .github/ejecutar.env >> "$GITHUB_ENV" 2>/dev/null || true
+        run: grep -v "^#" .github/ejecutar.env | grep "=" >> "$GITHUB_ENV" 2>/dev/null || true
       - uses: actions/checkout@v4
         with:
           repository: nachotronic/girona-dades
