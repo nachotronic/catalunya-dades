@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-02 14:27 UTC
+Última ejecución: 2026-12-02 15:16 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@
 | condemnats — INE, condemnats per nacionalitat, i Interior, detinguts i investigats estrangers | — | — | — | anual |
 | comerc — Generalitat, cens d'establiments comercials i ocupació comercial | — | — | — | anual |
 | turisme — Turisme: INE (ocupació, rendibilitat, despesa, telefonia mòbil), Xifra i Generalitat | — | — | — | mensual |
-| cadastre — Catastro, estadístiques per municipi i districte censal | — | — | — | anual |
+| cadastre — Catastro, estadístiques per municipi i districte censal | ok | 2026-12-02 15:08 | 2026-12-02 15:08 | anual |
 | habitatge — Generalitat: habitatges iniciats i acabats, HPO, cèdules, impost de pisos buits i mapa urbanístic | — | — | — | anual/trimestral |
 | emq — ATM Girona, Enquesta de Mobilitat Quotidiana 2024-2025 (visor Power BI) | — | — | — | per edició |
 | exportacions — Comerç exterior: AEAT (Duanes), fitxers territorials per província, país i producte | — | — | — | mensual |
@@ -67,9 +67,107 @@
 
 ## Detalle de la última ejecución
 
-### diners_publics: ok (226 s)
+### cadastre: ok (484 s)
 
 ```
-subvenciones: 23063 filas comarcales (33,124 M€), 337 ayuntamientos que conceden, hasta 2026 (año 2026)
-contratos: registro 797 ayuntamientos de Girona (17091 filas), ejercicios 1998-24; plataforma 699745 publicaciones
+2012: 3 ficheros, 7593 municipios
+2013: 3 ficheros, 7594 municipios
+2014: 3 ficheros, 7595 municipios
+2015: 3 ficheros, 7595 municipios
+2016: 3 ficheros, 7602 municipios
+2017: 3 ficheros, 7603 municipios
+2018: 3 ficheros, 7603 municipios
+2019: 3 ficheros, 7610 municipios
+2020: 3 ficheros, 7610 municipios
+2021: 3 ficheros, 7610 municipios
+2022: 3 ficheros, 7610 municipios
+2023: 3 ficheros, 7610 municipios
+2024: 3 ficheros, 7610 municipios
+2025: 3 ficheros, 7610 municipios
+2026: 3 ficheros, 7610 municipios
+Girona: 947 municipios, años 2012-2026, 77 columnas
+distritos censales: 2011 distritos, años 2013-2025
+IBI económico-financiero: 947 municipios, años 2008-2025
+histórico urbana: px/datoshistoricos/urbana/H1M108.px
+histórico urbana: px/datoshistoricos/urbana/H1M117.px
+histórico urbana: px/datoshistoricos/urbana/H1M125.px
+histórico urbana: px/datoshistoricos/urbana/H1M143.px
+histórico rustica: px/datoshistoricos/rustica/H1M208.px
+histórico rustica: px/datoshistoricos/rustica/H1M217.px
+histórico rustica: px/datoshistoricos/rustica/H1M225.px
+histórico rustica: px/datoshistoricos/rustica/H1M243.px
+histórico ibi: px/datoshistoricos/IBI/H1M308.px
+histórico ibi: px/datoshistoricos/IBI/H1M317.px
+histórico ibi: px/datoshistoricos/IBI/H1M325.px
+histórico ibi: px/datoshistoricos/IBI/H1M343.px
+titularidad 2024: 7610 municipios
+titularidad 2025: 7610 municipios
+titularidad 2026: 7610 municipios
+altas residenciales: 946 municipios, 2008-2025
+urbana trimestral 2021: T4, 7610 municipios
+urbana trimestral 2022: T4, 7610 municipios
+urbana trimestral 2023: T4, 7610 municipios
+urbana trimestral 2024: T4, 7610 municipios
+urbana trimestral 2025: T4, 7610 municipios
+urbana trimestral 2026: T3, 7610 municipios
+BICE 2024: 3202 municipios
+piscinas 2022: 6890 municipios
+piscinas 2023: 6895 municipios
+piscinas 2024: 6909 municipios
+piscinas 2025: 6914 municipios
+piscinas 2026: 6928 municipios
+AVISO cultivos 2006 02002: tamaño inesperado
+AVISO cultivos 2006 03002: tamaño inesperado
+AVISO cultivos 2006 04208: tamaño inesperado
+AVISO cultivos 2006 04217: tamaño inesperado
+AVISO cultivos 2006 04225: tamaño inesperado
+AVISO cultivos 2006 04243: tamaño inesperado
+AVISO cultivos 2007 02002: tamaño inesperado
+AVISO cultivos 2007 03002: tamaño inesperado
+AVISO cultivos 2007 04208: tamaño inesperado
+AVISO cultivos 2007 04217: tamaño inesperado
+AVISO cultivos 2007 04225: tamaño inesperado
+AVISO cultivos 2007 04243: tamaño inesperado
+AVISO cultivos 2008 02002: tamaño inesperado
+AVISO cultivos 2008 03002: tamaño inesperado
+AVISO cultivos 2008 04208: tamaño inesperado
+AVISO cultivos 2008 04217: tamaño inesperado
+AVISO cultivos 2008 04225: tamaño inesperado
+AVISO cultivos 2008 04243: tamaño inesperado
+AVISO cultivos 2009 02002: tamaño inesperado
+AVISO cultivos 2009 03002: tamaño inesperado
+AVISO cultivos 2009 04208: tamaño inesperado
+AVISO cultivos 2009 04217: tamaño inesperado
+AVISO cultivos 2009 04225: tamaño inesperado
+AVISO cultivos 2009 04243: tamaño inesperado
+AVISO cultivos 2010 02002: tamaño inesperado
+AVISO cultivos 2010 03002: tamaño inesperado
+AVISO cultivos 2010 04208: tamaño inesperado
+AVISO cultivos 2010 04217: tamaño inesperado
+AVISO cultivos 2010 04225: tamaño inesperado
+AVISO cultivos 2010 04243: tamaño inesperado
+AVISO cultivos 2011 04208: tamaño inesperado
+AVISO cultivos 2011 04217: tamaño inesperado
+AVISO cultivos 2011 04225: tamaño inesperado
+AVISO cultivos 2011 04243: tamaño inesperado
+AVISO cultivos 2013 04208: tamaño inesperado
+AVISO cultivos 2013 04217: tamaño inesperado
+AVISO cultivos 2013 04225: tamaño inesperado
+AVISO cultivos 2013 04243: tamaño inesperado
+AVISO cultivos 2014 04208: tamaño inesperado
+AVISO cultivos 2014 04217: tamaño inesperado
+AVISO cultivos 2014 04225: tamaño inesperado
+AVISO cultivos 2014 04243: tamaño inesperado
+AVISO cultivos 2015 04208: tamaño inesperado
+AVISO cultivos 2015 04217: tamaño inesperado
+AVISO cultivos 2015 04225: tamaño inesperado
+AVISO cultivos 2015 04243: tamaño inesperado
+AVISO cultivos 2016 04208: tamaño inesperado
+AVISO cultivos 2016 04217: tamaño inesperado
+AVISO cultivos 2016 04225: tamaño inesperado
+AVISO cultivos 2016 04243: tamaño inesperado
+cultivos: 947 municipios, años 2017-2026
+AVISO gravamen 08 2025: 1 municipios sin código (ej. ['Abrera', 'Aguilar de Segarra'], códigos []; Esquirol, L')
+AVISO gravamen 08 2026: 1 municipios sin código (ej. ['Abrera', 'Aguilar de Segarra'], códigos []; Esquirol, L')
+gravamen: 947 municipios, años 2006-2026
 ```

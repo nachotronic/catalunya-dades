@@ -13,6 +13,13 @@
   "durada": 1305,
   "resum": "952 ámbitos, meses 2012-03-2026-10, 0 errores"
  },
+ "cadastre": {
+  "estat": "ok",
+  "intent": "2026-12-02T15:08:00Z",
+  "ok": "2026-12-02T15:08:00Z",
+  "durada": 484,
+  "resum": "243: tamaño inesperado\nAVISO cultivos 2010 02002: tamaño inesperado\nAVISO cultivos 2010 03002: tamaño inesperado\nAVISO cultivos 2010 04208: tamaño inesperado\nAVISO cultivos 2010 04217: tamaño inesperado\nAVISO cultivos 2010 04225: tamaño inesperado\nAVISO cultivos 2010 04243: tamaño inesperado\nAVISO cultivos 2011 04208: tamaño inesperado\nAVISO cultivos 2011 04217: tamaño inesperado\nAVISO cultivos 2011 04225: tamaño inesperado\nAVISO cultivos 2011 04243: tamaño inesperado\nAVISO cultivos 2013 04208: tamaño inesperado\nAVISO cultivos 2013 04217: tamaño inesperado\nAVISO cultivos 2013 04225: tamaño inesperado\nAVISO cultivos 2013 04243: tamaño inesperado\nAVISO cultivos 2014 04208: tamaño inesperado\nAVISO cultivos 2014 04217: tamaño inesperado\nAVISO cultivos 2014 04225: tamaño inesperado\nAVISO cultivos 2014 04243: tamaño inesperado\nAVISO cultivos 2015 04208: tamaño inesperado\nAVISO cultivos 2015 04217: tamaño inesperado\nAVISO cultivos 2015 04225: tamaño inesperado\nAVISO cultivos 2015 04243: tamaño inesperado\nAVISO cultivos 2016 04208: tamaño inesperado\nAVISO cultivos 2016 04217: tamaño inesperado\nAVISO cultivos 2016 04225: tamaño inesperado\nAVISO cultivos 2016 04243: tamaño inesperado\ncultivos: 947 municipios, años 2017-2026\nAVISO gravamen 08 2025: 1 municipios sin código (ej. ['Abrera', 'Aguilar de Segarra'], códigos []; Esquirol, L')\nAVISO gravamen 08 2026: 1 municipios sin código (ej. ['Abrera', 'Aguilar de Segarra'], códigos []; Esquirol, L')\ngravamen: 947 municipios, años 2006-2026"
+ },
  "catastro": {
   "estat": "ok",
   "intent": "2026-12-01T16:20:22Z",
