@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-02 16:28 UTC
+Última ejecución: 2026-12-02 16:39 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@
 | medi_ambient — Medi ambient: qualitat de l'aire (XVPCA), clima (Meteocat), embassaments, sequera i consum d'aigua (ACA), platges, nitrats i espais protegits (MITECO) | — | — | — | diari/anual |
 | zqa — Zones de qualitat de l'aire (ZQA): municipis de cada zona (Direcció General de Qualitat Ambiental) | — | — | — | anual |
 | energia — Energia i connectivitat: certificats energètics (ICAEN), punts de recàrrega i cobertura de banda ampla (Ministeri per a la Transformació Digital) | ok | 2026-12-02 16:23 | 2026-12-02 16:23 | setmanal/anual |
-| carburants — Preus dels carburants a cada gasolinera (Ministerio para la Transición Ecológica) | error | — | 2026-12-02 16:25 | diari |
+| carburants — Preus dels carburants a cada gasolinera (Ministerio para la Transición Ecológica) | error | — | 2026-12-02 16:36 | diari |
 | diners_publics — Diners públics: subvencions i ajuts (RAISC) i contractes públics (Registre públic de contractes i Plataforma de contractació pública) | ok | 2026-12-02 14:23 | 2026-12-02 14:23 | setmanal/anual |
 | culte — Centres de culte: llocs de culte per municipi i confessió (Afers Religiosos, Generalitat) i edificis religiosos per secció (OpenStreetMap) | — | — | — | anual |
 | social — Social: serveis socials bàsics, menjador social i dependència (Departament de Drets Socials), equipaments socials (RESES) i anuncis d'Airbnb (Inside Airbnb) | ok | 2026-12-02 11:38 | 2026-12-02 11:38 | setmanal/anual |
@@ -67,15 +67,7 @@
 
 ## Detalle de la última ejecución
 
-### energia: ok (139 s)
-
-```
-certificados: 1165695 únicos, 98% con sección, hasta 2026-11-28
-recarga: 2357 puntos
-cobertura: Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%hogar: 947 municipios, 27 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%viviendas: 947 municipios, 42 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); cobertura_ba_espana_2013-2020_esp_mun_prov_ccaa_nacional_datosgob.xlsx/Municipio: 947 municipios, 106 columnas (ADSL 10Mbps, ADSL 2Mbps, Cob. 100Mbps, Cob. 10Mbps, Cob. 2Mbps, Cob. 30Mbps, Cob. 30Mbps criterio A.E., FTTH, HFC, HSPA, Inal. 2Mbps, Inal. 30Mbps, Inal. 30Mbps criterio A.E., LTE, VDSL 30Mbps)
-```
-
-### carburants: error (156 s)
+### carburants: error (159 s)
 
 ```
 Traceback (most recent call last):
