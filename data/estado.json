@@ -50,10 +50,10 @@
  },
  "diners_publics": {
   "estat": "ok",
-  "intent": "2026-12-02T11:38:27Z",
-  "ok": "2026-12-02T11:38:27Z",
-  "durada": 570,
-  "resum": "subvenciones: 23063 filas comarcales (33,124 M€), 335 ayuntamientos que conceden, hasta 2026 (año 2026)\ncontratos: registro 790 ayuntamientos de Girona (16989 filas), ejercicios 1998-24; plataforma 699745 publicaciones"
+  "intent": "2026-12-02T14:23:29Z",
+  "ok": "2026-12-02T14:23:29Z",
+  "durada": 226,
+  "resum": "subvenciones: 23063 filas comarcales (33,124 M€), 337 ayuntamientos que conceden, hasta 2026 (año 2026)\ncontratos: registro 797 ayuntamientos de Girona (17091 filas), ejercicios 1998-24; plataforma 699745 publicaciones"
  },
  "educacio": {
   "estat": "ok",
