@@ -1,0 +1,37 @@
+name: Sonda de webs (només per mirar què hi ha)
+
+on:
+  push:
+    paths: [".github/sonda.txt"]
+
+permissions:
+  contents: read
+
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar cada URL i ensenyar text i enllaços
+        run: |
+          pip install -q beautifulsoup4 lxml requests
+          python - <<'PY'
+          import requests, re
+          from bs4 import BeautifulSoup
+          for u in [l.strip() for l in open(".github/sonda.txt") if l.strip().startswith("http")]:
+              print("=" * 30, u)
+              try:
+                  r = requests.get(u, timeout=60, headers={"User-Agent": "Mozilla/5.0"})
+              except Exception as e:
+                  print("ERROR", e); continue
+              print("HTTP", r.status_code, r.headers.get("content-type"), len(r.content), r.url)
+              s = BeautifulSoup(r.content, "lxml")
+              print(re.sub(r"\s+", " ", s.get_text(" "))[:3000])
+              for t in s.find_all(["a", "iframe", "frame", "form"]):
+                  h = t.get("href") or t.get("src") or t.get("action")
+                  if h:
+                      print("LINK", t.name, h, "|", t.get_text(" ", strip=True)[:80])
+              for f in s.find_all(["select", "input"]):
+                  print("FIELD", f.name, f.get("name"), f.get("value"), len(f.find_all("option")) if f.name == "select" else "")
+          PY
