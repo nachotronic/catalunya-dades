@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-02 09:11 UTC
+Última ejecución: 2026-12-02 09:38 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -11,8 +11,8 @@
 | xifra — Xifra, Diputació de Girona | — | — | — | anual |
 | catastro — Catastro INSPIRE, edificis | ok | 2026-12-01 16:20 | 2026-12-01 16:20 | semestral |
 | geometria — INE, seccionat censal 2024 | ok | 2026-12-01 20:22 | 2026-12-01 20:22 | fix |
-| salut — CatSalut: àrees bàsiques de salut, receptes, infeccions i centres | — | — | — | setmanal/mensual |
-| policia — Mossos d'Esquadra, fets penals i delictes d'odi | — | — | — | mensual |
+| salut — CatSalut: àrees bàsiques de salut, receptes, infeccions i centres | ok | 2026-12-02 09:33 | 2026-12-02 09:33 | setmanal/mensual |
+| policia — Mossos d'Esquadra, fets penals i delictes d'odi | error | — | 2026-12-02 09:32 | mensual |
 | referencies — Valors de referència de Catalunya i Espanya | — | — | — | anual |
 | provincia — INE, sèries de la província | — | — | — | mensual |
 | emex — Idescat, El municipi en xifres | ok | 2026-12-01 15:59 | 2026-12-01 15:59 | anual |
@@ -67,17 +67,30 @@
 
 ## Detalle de la última ejecución
 
-### educacio: ok (39 s)
+### policia: error (40 s)
 
 ```
-censo 2021: 5083 secciones de Girona
-matrícula 2025/2026: 15261 filas (15261 de Girona); histórico 7130 filas
-centros 2026/2027: 5428 en Girona
-preinscripción: 76479 filas, cursos ['2024-2025', '2025-2026', '2026-2027']
-evaluación 6e: 165 filas, áreas ['Alt Pirineu i Aran', 'Baix Llobregat', 'Barcelona Comarques', 'Barcelonès', 'Catalunya Central', "Consorci d'Educació de Barcelona", 'Girona', 'Lleida', 'Maresme - Vallès Oriental', 'Penedès', 'Tarragona', "Terres de l'Ebre"]
-evaluación 4eso: 147 filas, áreas ['Alt Pirineu i Aran', 'Baix Llobregat', 'Barcelona Comarques', 'Barcelonès', 'Catalunya Central', "Consorci d'Educació de Barcelona", 'Garraf', 'Girona', 'Lleida', 'Maresme - Vallès Oriental', 'Penedès', 'Tarragona']
-universitarios: 947 municipios, 43 comarcas; columnas ['Codi', 'Nom', 'Estudien al mateix municipi', 'Estudien a la resta de la comarca', 'Estudien a la resta de Catalunya', 'Total alumnes residents']
-estadística de l'ensenyament 2025/2026: alumnos de Girona por etapa: llar 73542, inf 174711, pri 435944, eso 339813, batx 100366, fp 179000
-personal docente 2025/2026: 112702 en Girona
-resultados ESO 2024/2025: 341682 alumnos evaluados en Girona
+Traceback (most recent call last):
+  File "/home/runner/work/catalunya-dades/catalunya-dades/scripts/actualizar.py", line 186, in main
+    res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/catalunya-dades/catalunya-dades/fuentes/policia.py", line 131, in ejecutar
+    dins = g[g.intersection(limit).area > 0.05 * g.area].copy()
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/geopandas/base.py", line 4882, in intersection
+    return _binary_geo("intersection", self, other, align, grid_size=grid_size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+shapely.errors.GEOSException: TopologyException: side location conflict at 300701.58338841115 4495051.7941496056. This can occur if the input geometry is invalid.
+
+```
+
+### salut: ok (325 s)
+
+```
+379 ABS en la provincia (de 379)
+mortalidad [2021, 2022, 2023, 2024, 2025]: 379 ABS; RME Girona 100.2
+atención primaria 2022-12: 21 indicadores, 372 ABS
+receptes: 1128 files (fins 2025-10), 175 grups ATC
+infeccions: setmanes fins 2026-11-23, 80 ABS
+centres sanitaris: 202 ({'cap': 133, 'continuada': 24, 'mental': 16, 'sociosanitari': 12, 'hospital': 11, 'drogues': 6})
 ```
