@@ -22,15 +22,23 @@ jobs:
           from bs4 import BeautifulSoup
           ses = requests.Session()
           ses.headers["User-Agent"] = "Mozilla/5.0"
-          for u in [l.strip() for l in open(".github/sonda.txt") if l.strip().startswith("http")]:
+          from urllib.parse import parse_qsl
+          for l in [l.strip() for l in open(".github/sonda.txt") if l.strip().startswith(("http", "POST "))]:
+              post = l.startswith("POST ")
+              u, _, dades = (l[5:] if post else l).partition(" ")
               print("=" * 30, u)
               try:
-                  r = ses.get(u, timeout=60)
+                  r = ses.post(u, data=dict(parse_qsl(dades)), timeout=60) if post else ses.get(u, timeout=60)
               except Exception as e:
                   print("ERROR", e); continue
               print("HTTP", r.status_code, r.headers.get("content-type"), len(r.content), r.url, [h.url for h in r.history], dict(ses.cookies))
               s = BeautifulSoup(r.content, "lxml")
               print(re.sub(r"\s+", " ", s.get_text(" "))[:3000])
+              for t in s.find_all("table"):
+                  if t.find("table"):
+                      continue
+                  for tr in t.find_all("tr")[:6]:
+                      print("ROW", [c.get_text(" ", strip=True)[:40] for c in tr.find_all(["td", "th"])])
               for t in s.find_all(["a", "iframe", "frame", "form"]):
                   h = t.get("href") or t.get("src") or t.get("action")
                   if h:
