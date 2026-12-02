@@ -19,13 +19,15 @@ jobs:
           python - <<'PY'
           import requests, re
           from bs4 import BeautifulSoup
+          ses = requests.Session()
+          ses.headers["User-Agent"] = "Mozilla/5.0"
           for u in [l.strip() for l in open(".github/sonda.txt") if l.strip().startswith("http")]:
               print("=" * 30, u)
               try:
-                  r = requests.get(u, timeout=60, headers={"User-Agent": "Mozilla/5.0"})
+                  r = ses.get(u, timeout=60)
               except Exception as e:
                   print("ERROR", e); continue
-              print("HTTP", r.status_code, r.headers.get("content-type"), len(r.content), r.url)
+              print("HTTP", r.status_code, r.headers.get("content-type"), len(r.content), r.url, [h.url for h in r.history], dict(ses.cookies))
               s = BeautifulSoup(r.content, "lxml")
               print(re.sub(r"\s+", " ", s.get_text(" "))[:3000])
               for t in s.find_all(["a", "iframe", "frame", "form"]):
