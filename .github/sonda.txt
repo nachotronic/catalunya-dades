@@ -1,7 +1,6 @@
 https://www.dipta.cat/mercuri/menu_ini.asp
 https://www.dipta.cat/mercuri/menu_mun.asp
 https://www.dipta.cat/mercuri/atur/aturperiodes.asp?IdMenu=03050602&agrupat=7
-https://www.dipta.cat/mercuri/atur/aturEpe.asp?IdMenu=030500
+POST https://www.dipta.cat/mercuri/atur/aturperiodes.asp IdMenu=03050602&any1=2025&MTSA1=15&agrupat=7&any2=2026&MTSA2=15&mun_ambit=1&boton=Actualitza
 https://www.dipta.cat/mercuri/inss/inssAssal.asp?IdMenu=03050101
-https://www.ddgi.cat/xifra/atur/aturperiodes.asp?IdMenu=03060602&agrupat=7
-# 1796237066
+https://www.dipta.cat/mercuri/atur/aturEpe.asp?IdMenu=030500
