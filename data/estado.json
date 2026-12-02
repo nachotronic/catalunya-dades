@@ -180,5 +180,12 @@
   "ok": "2026-12-01T19:02:34Z",
   "durada": 2753,
   "resum": "2000: 946 municipios de Girona, 7581 de España\n2001: 946 municipios de Girona, 7585 de España\n2002: 946 municipios de Girona, 7586 de España\n2003: 946 municipios de Girona, 7586 de España\n2004: 946 municipios de Girona, 7499 de España\n2005: 945 municipios de Girona, 7452 de España\n2006: 943 municipios de Girona, 7396 de España\n2007: 946 municipios de Girona, 7474 de España\n2008: 943 municipios de Girona, 7425 de España\n2009: 946 municipios de Girona, 7528 de España\n2010: 946 municipios de Girona, 7574 de España\n2011: 944 municipios de Girona, 7536 de España\n2012: 932 municipios de Girona, 7541 de España\n2013: 944 municipios de Girona, 7567 de España\n2014: 943 municipios de Girona, 7563 de España\n2015: 946 municipios de Girona, 7591 de España\n2016: 947 municipios de Girona, 7583 de España\n2017: 946 municipios de Girona, 7596 de España\n2018: 947 municipios de Girona, 7601 de España\n2019: 947 municipios de Girona, 7607 de España\n2020: 947 municipios de Girona, 7608 de España\n2021: 947 municipios de Girona, 7608 de España\n2022: 928 municipios de Girona, 7486 de España\n2023: 928 municipios de Girona, 7491 de España\n2024: 938 municipios de Girona, 7516 de España\n2025: 924 municipios de Girona, 7399 de España\n2026: 916 municipios de Girona, 7391 de España"
+ },
+ "xifra_treball": {
+  "estat": "avís",
+  "intent": "2026-12-02T18:47:50Z",
+  "ok": null,
+  "durada": 12828,
+  "resum": "[17] atur: 87 trimestres nuevos o revisados hasta 2026T3; atur_est: 83 trimestres nuevos o revisados hasta 2026T3; contr: 83 trimestres nuevos o revisados hasta 2026T3; contr_est: 83 trimestres nuevos o revisados hasta 2026T3; contr_ett: 83 trimestres nuevos o revisados hasta 2026T3; llocs: 75 trimestres bajados hasta 2026T3 (assal 82875 valores, auton 82875 valores); ocup: 58 trimestres bajados hasta 2026T2 (ocup 38454 valores, ocup_edat 64090 valores, ocup_nac 38454 valores); atur_cat: 221 municipios, 2025 y 2026-10; pa: ERROR atur/aturepe.asp | [43] atur: 0 trimestres nuevos o revisados hasta 2026T3; atur_est: 0 trimestres nuevos o revisados hasta 2026T3; contr: 0 trimestres nuevos o revisados hasta 2026T3; contr_est: 0 trimestres nuevos o revisados hasta 2026T3; contr_ett: 0 trimestres nuevos o revisados hasta 2026T3; llocs: 0 trimestres bajados hasta 2026T3 (assal 0 valores, auton 0 valores); ocup: 0 trimestres bajados hasta 2025T3 (ocup 0 valores, ocup_edat 0 valores, ocup_nac 0 valores); atur_cat: ERROR sin datos; pa: ERROR atur/aturepe.asp"
  }
 }
