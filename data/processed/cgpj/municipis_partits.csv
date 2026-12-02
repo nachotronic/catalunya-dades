@@ -1,0 +1,948 @@
+ine,nom,pj_codi,pj_nom
+08001,Abrera,01,Martorell
+08066,Castellví de Rosanes,01,Martorell
+08069,Collbató,01,Martorell
+08076,Esparreguera,01,Martorell
+08114,Martorell,01,Martorell
+08119,Masquefa,01,Martorell
+08147,Olesa de Montserrat,01,Martorell
+08196,Sant Andreu de la Barca,01,Martorell
+08208,Sant Esteve Sesrovires,01,Martorell
+08002,Aguilar de Segarra,02,Manresa
+08010,Artés,02,Manresa
+08012,Avinyó,02,Manresa
+08018,Balsareny,02,Manresa
+08034,Calders,02,Manresa
+08038,Callús,02,Manresa
+08047,Cardona,02,Manresa
+08053,Castellbell i el Vilar,02,Manresa
+08059,Castellfollit del Boix,02,Manresa
+08061,Castellgalí,02,Manresa
+08062,Castellnou de Bages,02,Manresa
+08079,"Estany, l'",02,Manresa
+08084,Fonollosa,02,Manresa
+08090,Gaià,02,Manresa
+08098,Sant Salvador de Guardiola,02,Manresa
+08113,Manresa,02,Manresa
+08127,Monistrol de Montserrat,02,Manresa
+08128,Monistrol de Calders,02,Manresa
+08138,Moià,02,Manresa
+08139,Mura,02,Manresa
+08140,Navarcles,02,Manresa
+08141,Navàs,02,Manresa
+08178,Rajadell,02,Manresa
+08182,"Pont de Vilomara i Rocafort, el",02,Manresa
+08191,Sallent,02,Manresa
+08192,Santpedor,02,Manresa
+08212,Sant Feliu Sasserra,02,Manresa
+08213,Sant Fruitós de Bages,02,Manresa
+08218,Sant Joan de Vilatorrada,02,Manresa
+08229,Sant Mateu de Bages,02,Manresa
+08242,Marganell,02,Manresa
+08258,Santa Maria d'Oló,02,Manresa
+08262,Sant Vicenç de Castellet,02,Manresa
+08274,Súria,02,Manresa
+08277,Talamanca,02,Manresa
+08005,"Ametlla del Vallès, l'",03,Granollers
+08014,Aiguafreda,03,Granollers
+08023,Bigues i Riells del Fai,03,Granollers
+08033,Caldes de Montbui,03,Granollers
+08039,Campins,03,Granollers
+08041,Canovelles,03,Granollers
+08042,Cànoves i Samalús,03,Granollers
+08046,Cardedeu,03,Granollers
+08064,Castellterçol,03,Granollers
+08081,Fogars de Montclús,03,Granollers
+08086,"Franqueses del Vallès, les",03,Granollers
+08088,"Garriga, la",03,Granollers
+08095,Granera,03,Granollers
+08096,Granollers,03,Granollers
+08097,Gualba,03,Granollers
+08106,Llinars del Vallès,03,Granollers
+08107,Lliçà d'Amunt,03,Granollers
+08108,Lliçà de Vall,03,Granollers
+08134,Figaró-Montmany,03,Granollers
+08136,Montornès del Vallès,03,Granollers
+08137,Montseny,03,Granollers
+08181,"Roca del Vallès, la",03,Granollers
+08198,Sant Antoni de Vilamajor,03,Granollers
+08202,Sant Celoni,03,Granollers
+08207,Sant Esteve de Palautordera,03,Granollers
+08210,Sant Feliu de Codines,03,Granollers
+08234,Sant Pere de Vilamajor,03,Granollers
+08239,Sant Quirze Safaja,03,Granollers
+08248,Santa Eulàlia de Ronçana,03,Granollers
+08259,Santa Maria de Palautordera,03,Granollers
+08276,Tagamanent,03,Granollers
+08294,Vallgorguina,03,Granollers
+08296,Vallromanes,03,Granollers
+08306,Vilalba Sasserra,03,Granollers
+08902,Vilanova del Vallès,03,Granollers
+08003,Alella,04,Mataró
+08009,Argentona,04,Mataró
+08029,Cabrera de Mar,04,Mataró
+08030,Cabrils,04,Mataró
+08032,Caldes d'Estrac,04,Mataró
+08075,Dosrius,04,Mataró
+08118,"Masnou, el",04,Mataró
+08121,Mataró,04,Mataró
+08153,Òrrius,04,Mataró
+08172,Premià de Mar,04,Mataró
+08197,Sant Andreu de Llavaneres,04,Mataró
+08214,Vilassar de Dalt,04,Mataró
+08219,Vilassar de Mar,04,Mataró
+08230,Premià de Dalt,04,Mataró
+08264,Sant Vicenç de Montalt,04,Mataró
+08281,Teià,04,Mataró
+08282,Tiana,04,Mataró
+08004,Alpens,05,Vic
+08017,Balenyà,05,Vic
+08026,"Brull, el",05,Vic
+08037,Calldetenes,05,Vic
+08055,Castellcir,05,Vic
+08067,Centelles,05,Vic
+08070,Collsuspina,05,Vic
+08083,Folgueroles,05,Vic
+08100,Gurb,05,Vic
+08109,Lluçà,05,Vic
+08111,Malla,05,Vic
+08112,Manlleu,05,Vic
+08116,"Masies de Roda, les",05,Vic
+08117,"Masies de Voltregà, les",05,Vic
+08129,Muntanyola,05,Vic
+08131,Montesquiu,05,Vic
+08149,Olost,05,Vic
+08150,Orís,05,Vic
+08151,Oristà,05,Vic
+08160,Perafita,05,Vic
+08171,Prats de Lluçanès,05,Vic
+08183,Roda de Ter,05,Vic
+08195,Sant Agustí de Lluçanès,05,Vic
+08199,Sant Bartomeu del Grau,05,Vic
+08201,Sant Boi de Lluçanès,05,Vic
+08215,Sant Hipòlit de Voltregà,05,Vic
+08220,Sant Julià de Vilatorta,05,Vic
+08224,Sant Martí de Centelles,05,Vic
+08225,Sant Martí d'Albars,05,Vic
+08233,Sant Pere de Torelló,05,Vic
+08237,Sant Quirze de Besora,05,Vic
+08241,Sant Sadurní d'Osormort,05,Vic
+08243,Santa Cecília de Voltregà,05,Vic
+08246,Santa Eugènia de Berga,05,Vic
+08247,Santa Eulàlia de Riuprimer,05,Vic
+08253,Santa Maria de Besora,05,Vic
+08254,"Esquirol, l'",05,Vic
+08265,Sant Vicenç de Torelló,05,Vic
+08269,Seva,05,Vic
+08271,Sobremunt,05,Vic
+08272,Sora,05,Vic
+08275,Tavèrnoles,05,Vic
+08278,Taradell,05,Vic
+08280,Tavertet,05,Vic
+08283,Tona,05,Vic
+08285,Torelló,05,Vic
+08298,Vic,05,Vic
+08303,Vilanova de Sau,05,Vic
+08901,Rupit i Pruit,05,Vic
+08006,Arenys de Mar,06,Arenys de Mar
+08007,Arenys de Munt,06,Arenys de Mar
+08035,Calella,06,Arenys de Mar
+08040,Canet de Mar,06,Arenys de Mar
+08082,Fogars de la Selva,06,Arenys de Mar
+08110,Malgrat de Mar,06,Arenys de Mar
+08155,Palafolls,06,Arenys de Mar
+08163,Pineda de Mar,06,Arenys de Mar
+08193,Sant Iscle de Vallalta,06,Arenys de Mar
+08203,Sant Cebrià de Vallalta,06,Arenys de Mar
+08235,Sant Pol de Mar,06,Arenys de Mar
+08261,Santa Susanna,06,Arenys de Mar
+08284,Tordera,06,Arenys de Mar
+08008,Argençola,07,Igualada
+08021,Bellprat,07,Igualada
+08025,"Bruc, el",07,Igualada
+08028,Cabrera d'Anoia,07,Igualada
+08031,Calaf,07,Igualada
+08036,Calonge de Segarra,07,Igualada
+08044,Capellades,07,Igualada
+08048,Carme,07,Igualada
+08060,Castellfollit de Riubregós,07,Igualada
+08063,Castellolí,07,Igualada
+08071,Copons,07,Igualada
+08102,Igualada,07,Igualada
+08103,Jorba,07,Igualada
+08104,"Llacuna, la",07,Igualada
+08133,Montmaneu,07,Igualada
+08143,Òdena,07,Igualada
+08152,Orpí,07,Igualada
+08161,Piera,07,Igualada
+08162,"Hostalets de Pierola, els",07,Igualada
+08165,"Pobla de Claramunt, la",07,Igualada
+08170,"Prats de Rei, els",07,Igualada
+08176,Pujalt,07,Igualada
+08185,Rubió,07,Igualada
+08189,Sant Pere Sallavinera,07,Igualada
+08226,Sant Martí de Tous,07,Igualada
+08228,Sant Martí Sesgueioles,07,Igualada
+08250,Santa Margarida de Montbui,07,Igualada
+08257,Santa Maria de Miralles,07,Igualada
+08286,"Torre de Claramunt, la",07,Igualada
+08292,Vallbona d'Anoia,07,Igualada
+08297,Veciana,07,Igualada
+08302,Vilanova del Camí,07,Igualada
+08011,Avià,08,Berga
+08016,Bagà,08,Berga
+08022,Berga,08,Berga
+08024,Borredà,08,Berga
+08045,Capolat,08,Berga
+08049,Casserres,08,Berga
+08050,Castellar del Riu,08,Berga
+08052,Castellar de n'Hug,08,Berga
+08057,Castell de l'Areny,08,Berga
+08078,"Espunyola, l'",08,Berga
+08080,Fígols,08,Berga
+08092,Gironella,08,Berga
+08093,Gisclareny,08,Berga
+08099,Guardiola de Berguedà,08,Berga
+08130,Montclar,08,Berga
+08132,Montmajor,08,Berga
+08142,"Nou de Berguedà, la",08,Berga
+08144,Olvan,08,Berga
+08166,"Pobla de Lillet, la",08,Berga
+08175,Puig-reig,08,Berga
+08177,"Quar, la",08,Berga
+08188,Sagàs,08,Berga
+08190,Saldes,08,Berga
+08216,Sant Jaume de Frontanyà,08,Berga
+08255,Santa Maria de Merlès,08,Berga
+08268,Cercs,08,Berga
+08293,Vallcebre,08,Berga
+08299,Vilada,08,Berga
+08308,Viver i Serrateix,08,Berga
+08903,Sant Julià de Cerdanyola,08,Berga
+08013,Avinyonet del Penedès,09,Vilafranca del Penedès
+08027,"Cabanyes, les",09,Vilafranca del Penedès
+08065,Castellví de la Marca,09,Vilafranca del Penedès
+08085,Font-rubí,09,Vilafranca del Penedès
+08091,Gelida,09,Vilafranca del Penedès
+08094,"Granada, la",09,Vilafranca del Penedès
+08122,Mediona,09,Vilafranca del Penedès
+08145,Olèrdola,09,Vilafranca del Penedès
+08146,Olesa de Bonesvalls,09,Vilafranca del Penedès
+08154,Pacs del Penedès,09,Vilafranca del Penedès
+08164,"Pla del Penedès, el",09,Vilafranca del Penedès
+08168,Pontons,09,Vilafranca del Penedès
+08174,Puigdàlber,09,Vilafranca del Penedès
+08206,Sant Cugat Sesgarrigues,09,Vilafranca del Penedès
+08222,Sant Llorenç d'Hortons,09,Vilafranca del Penedès
+08227,Sant Martí Sarroca,09,Vilafranca del Penedès
+08232,Sant Pere de Riudebitlles,09,Vilafranca del Penedès
+08236,Sant Quintí de Mediona,09,Vilafranca del Penedès
+08240,Sant Sadurní d'Anoia,09,Vilafranca del Penedès
+08249,Santa Fe del Penedès,09,Vilafranca del Penedès
+08251,Santa Margarida i els Monjos,09,Vilafranca del Penedès
+08273,Subirats,09,Vilafranca del Penedès
+08287,Torrelavit,09,Vilafranca del Penedès
+08288,Torrelles de Foix,09,Vilafranca del Penedès
+08304,Vilobí del Penedès,09,Vilafranca del Penedès
+08305,Vilafranca del Penedès,09,Vilafranca del Penedès
+08015,Badalona,10,Badalona
+08126,Montgat,10,Badalona
+08194,Sant Adrià de Besòs,10,Badalona
+08019,Barcelona,11,Barcelona
+08200,Sant Boi de Llobregat,12,Sant Boi de Llobregat
+08204,Sant Climent de Llobregat,12,Sant Boi de Llobregat
+08244,Santa Coloma de Cervelló,12,Sant Boi de Llobregat
+08289,Torrelles de Llobregat,12,Sant Boi de Llobregat
+08051,Castellar del Vallès,13,Sabadell
+08087,Gallifa,13,Sabadell
+08156,Palau-solità i Plegamans,13,Sabadell
+08167,Polinyà,13,Sabadell
+08187,Sabadell,13,Sabadell
+08223,Sant Llorenç Savall,13,Sabadell
+08238,Sant Quirze del Vallès,13,Sabadell
+08260,Santa Perpètua de Mogoda,13,Sabadell
+08267,Sentmenat,13,Sabadell
+08043,Canyelles,14,Vilanova i la Geltrú
+08058,Castellet i la Gornal,14,Vilanova i la Geltrú
+08074,Cubelles,14,Vilanova i la Geltrú
+08148,Olivella,14,Vilanova i la Geltrú
+08231,Sant Pere de Ribes,14,Vilanova i la Geltrú
+08270,Sitges,14,Vilanova i la Geltrú
+08307,Vilanova i la Geltrú,14,Vilanova i la Geltrú
+08120,Matadepera,15,Terrassa
+08179,Rellinars,15,Terrassa
+08279,Terrassa,15,Terrassa
+08290,Ullastrell,15,Terrassa
+08291,Vacarisses,15,Terrassa
+08300,Viladecavalls,15,Terrassa
+08068,Cervelló,16,Sant Feliu de Llobregat
+08072,Corbera de Llobregat,16,Sant Feliu de Llobregat
+08123,Molins de Rei,16,Sant Feliu de Llobregat
+08157,Pallejà,16,Sant Feliu de Llobregat
+08158,"Papiol, el",16,Sant Feliu de Llobregat
+08211,Sant Feliu de Llobregat,16,Sant Feliu de Llobregat
+08217,Sant Joan Despí,16,Sant Feliu de Llobregat
+08263,Sant Vicenç dels Horts,16,Sant Feliu de Llobregat
+08295,Vallirana,16,Sant Feliu de Llobregat
+08905,"Palma de Cervelló, la",16,Sant Feliu de Llobregat
+08101,"Hospitalet de Llobregat, l'",17,"Hospitalet de Llobregat, l'"
+08245,Santa Coloma de Gramenet,18,Santa Coloma de Gramenet
+08125,Montcada i Reixac,19,Cerdanyola del Vallès
+08180,Ripollet,19,Cerdanyola del Vallès
+08252,Barberà del Vallès,19,Cerdanyola del Vallès
+08266,Cerdanyola del Vallès,19,Cerdanyola del Vallès
+08904,Badia del Vallès,19,Cerdanyola del Vallès
+08073,Cornellà de Llobregat,20,Cornellà de Llobregat
+08020,Begues,21,Gavà
+08056,Castelldefels,21,Gavà
+08089,Gavà,21,Gavà
+08301,Viladecans,21,Gavà
+08105,"Llagosta, la",22,Mollet del Vallès
+08115,Martorelles,22,Mollet del Vallès
+08124,Mollet del Vallès,22,Mollet del Vallès
+08135,Montmeló,22,Mollet del Vallès
+08159,Parets del Vallès,22,Mollet del Vallès
+08209,Sant Fost de Campsentelles,22,Mollet del Vallès
+08256,Santa Maria de Martorelles,22,Mollet del Vallès
+08077,Esplugues de Llobregat,23,Esplugues de Llobregat
+08221,Sant Just Desvern,23,Esplugues de Llobregat
+08054,Castellbisbal,24,Rubí
+08184,Rubí,24,Rubí
+08205,Sant Cugat del Vallès,24,Rubí
+08169,"Prat de Llobregat, el",25,"Prat de Llobregat, el"
+17001,Agullana,26,Figueres
+17003,Albanyà,26,Figueres
+17005,"Far d'Empordà, el",26,Figueres
+17011,"Armentera, l'",26,Figueres
+17012,Avinyonet de Puigventós,26,Figueres
+17014,"Vajol, la",26,Figueres
+17016,Bàscara,26,Figueres
+17026,Borrassà,26,Figueres
+17029,Boadella i les Escaules,26,Figueres
+17030,Cabanes,26,Figueres
+17031,Cabanelles,26,Figueres
+17032,Cadaqués,26,Figueres
+17041,Cantallops,26,Figueres
+17042,Capmany,26,Figueres
+17047,Castelló d'Empúries,26,Figueres
+17051,Cistella,26,Figueres
+17052,Siurana,26,Figueres
+17054,Colera,26,Figueres
+17060,Darnius,26,Figueres
+17062,"Escala, l'",26,Figueres
+17064,Espolla,26,Figueres
+17066,Figueres,26,Figueres
+17074,Fortià,26,Figueres
+17075,Garrigàs,26,Figueres
+17077,Garriguella,26,Figueres
+17086,"Jonquera, la",26,Figueres
+17088,Lladó,26,Figueres
+17092,Llançà,26,Figueres
+17093,Llers,26,Figueres
+17100,Masarac i Vilarnadal,26,Figueres
+17102,Maçanet de Cabrenys,26,Figueres
+17106,Mollet de Peralada,26,Figueres
+17111,Navata,26,Figueres
+17115,Ordis,26,Figueres
+17119,Palau de Santa Eulàlia,26,Figueres
+17120,Palau-saverdera,26,Figueres
+17128,Pau,26,Figueres
+17129,Pedret i Marzà,26,Figueres
+17132,Peralada,26,Figueres
+17135,Pont de Molins,26,Figueres
+17136,Pontós,26,Figueres
+17138,Portbou,26,Figueres
+17140,"Port de la Selva, el",26,Figueres
+17143,Rabós,26,Figueres
+17151,Riumors,26,Figueres
+17152,Roses,26,Figueres
+17158,Sant Climent Sescebes,26,Figueres
+17171,Sant Llorenç de la Muga,26,Figueres
+17175,Sant Miquel de Fluvià,26,Figueres
+17176,Sant Mori,26,Figueres
+17178,Sant Pere Pescador,26,Figueres
+17182,Santa Llogaia d'Àlguema,26,Figueres
+17187,"Saus, Camallera i Llampaies",26,Figueres
+17188,"Selva de Mar, la",26,Figueres
+17196,Terrades,26,Figueres
+17198,Torroella de Fluvià,26,Figueres
+17210,Ventalló,26,Figueres
+17214,Vilabertran,26,Figueres
+17217,Viladamat,26,Figueres
+17221,Vilafant,26,Figueres
+17222,Vilaür,26,Figueres
+17223,Vilajuïga,26,Figueres
+17225,Vilamacolum,26,Figueres
+17226,Vilamalla,26,Figueres
+17227,Vilamaniscle,26,Figueres
+17228,Vilanant,26,Figueres
+17230,Vila-sacra,26,Figueres
+17234,Biure,26,Figueres
+17002,Aiguaviva,27,Girona
+17015,Banyoles,27,Girona
+17020,Bescanó,27,Girona
+17025,Bordils,27,Girona
+17035,Camós,27,Girona
+17038,Campllong,27,Girona
+17040,Canet d'Adri,27,Girona
+17044,Cassà de la Selva,27,Girona
+17049,Celrà,27,Girona
+17050,Cervià de Ter,27,Girona
+17056,Cornellà del Terri,27,Girona
+17058,Crespià,27,Girona
+17065,Esponellà,27,Girona
+17067,Flaçà,27,Girona
+17071,Fontcoberta,27,Girona
+17073,Fornells de la Selva,27,Girona
+17079,Girona,27,Girona
+17087,Juià,27,Girona
+17089,Llagostera,27,Girona
+17090,Llambilles,27,Girona
+17097,Madremanya,27,Girona
+17123,Palol de Revardit,27,Girona
+17137,Porqueres,27,Girona
+17142,Quart,27,Girona
+17155,Salt,27,Girona
+17157,Sant Andreu Salou,27,Girona
+17163,Sant Gregori,27,Girona
+17166,Sant Jordi Desvalls,27,Girona
+17168,Sant Joan de Mollet,27,Girona
+17169,Sant Julià de Ramis,27,Girona
+17172,Sant Martí de Llémena,27,Girona
+17173,Sant Martí Vell,27,Girona
+17174,Sant Miquel de Campmajor,27,Girona
+17186,Sarrià de Ter,27,Girona
+17190,Serinyà,27,Girona
+17215,Vilablareix,27,Girona
+17216,Viladasens,27,Girona
+17218,Vilademuls,27,Girona
+17004,Albons,28,"Bisbal d'Empordà, la"
+17013,Begur,28,"Bisbal d'Empordà, la"
+17018,Bellcaire d'Empordà,28,"Bisbal d'Empordà, la"
+17022,"Bisbal d'Empordà, la",28,"Bisbal d'Empordà, la"
+17055,Colomers,28,"Bisbal d'Empordà, la"
+17057,Corçà,28,"Bisbal d'Empordà, la"
+17068,Foixà,28,"Bisbal d'Empordà, la"
+17070,Fontanilles,28,"Bisbal d'Empordà, la"
+17076,Garrigoles,28,"Bisbal d'Empordà, la"
+17081,Gualta,28,"Bisbal d'Empordà, la"
+17085,Jafre,28,"Bisbal d'Empordà, la"
+17110,Mont-ras,28,"Bisbal d'Empordà, la"
+17117,Palafrugell,28,"Bisbal d'Empordà, la"
+17118,Palamós i Sant Joan,28,"Bisbal d'Empordà, la"
+17121,Palau-sator,28,"Bisbal d'Empordà, la"
+17124,Pals,28,"Bisbal d'Empordà, la"
+17126,Parlavà,28,"Bisbal d'Empordà, la"
+17130,"Pera, la",28,"Bisbal d'Empordà, la"
+17144,Regencós,28,"Bisbal d'Empordà, la"
+17153,Rupià,28,"Bisbal d'Empordà, la"
+17191,Serra de Daró,28,"Bisbal d'Empordà, la"
+17195,"Tallada d'Empordà, la",28,"Bisbal d'Empordà, la"
+17197,Torrent,28,"Bisbal d'Empordà, la"
+17199,Torroella de Montgrí,28,"Bisbal d'Empordà, la"
+17203,Ultramort,28,"Bisbal d'Empordà, la"
+17204,Ullà,28,"Bisbal d'Empordà, la"
+17205,Ullastret,28,"Bisbal d'Empordà, la"
+17209,Vall-llobrega,28,"Bisbal d'Empordà, la"
+17211,Verges,28,"Bisbal d'Empordà, la"
+17232,Vilopriu,28,"Bisbal d'Empordà, la"
+17901,"Cruïlles, Monells i Sant Sadurní de l'Heura",28,"Bisbal d'Empordà, la"
+17902,Forallac,28,"Bisbal d'Empordà, la"
+17036,Campdevànol,29,Ripoll
+17037,Campelles,29,Ripoll
+17039,Camprodon,29,Ripoll
+17043,Queralbs,29,Ripoll
+17080,Gombrèn,29,Ripoll
+17091,Llanars,29,Ripoll
+17096,"Llosses, les",29,Ripoll
+17107,Molló,29,Ripoll
+17112,Ogassa,29,Ripoll
+17125,Pardines,29,Ripoll
+17134,Planoles,29,Ripoll
+17145,Ribes de Freser,29,Ripoll
+17147,Ripoll,29,Ripoll
+17167,Sant Joan de les Abadesses,29,Ripoll
+17170,Vallfogona de Ripollès,29,Ripoll
+17177,Sant Pau de Segúries,29,Ripoll
+17192,Setcases,29,Ripoll
+17201,Toses,29,Ripoll
+17212,Vidrà,29,Ripoll
+17224,Vilallonga de Ter,29,Ripoll
+17007,Amer,30,Santa Coloma de Farners
+17008,Anglès,30,Santa Coloma de Farners
+17009,Arbúcies,30,Santa Coloma de Farners
+17027,Breda,30,Santa Coloma de Farners
+17028,Brunyola i Sant Martí Sapresa,30,Santa Coloma de Farners
+17033,Caldes de Malavella,30,Santa Coloma de Farners
+17063,Espinelves,30,Santa Coloma de Farners
+17083,Hostalric,30,Santa Coloma de Farners
+17101,Massanes,30,Santa Coloma de Farners
+17103,Maçanet de la Selva,30,Santa Coloma de Farners
+17116,Osor,30,Santa Coloma de Farners
+17146,Riells i Viabrea,30,Santa Coloma de Farners
+17148,Riudarenes,30,Santa Coloma de Farners
+17150,Riudellots de la Selva,30,Santa Coloma de Farners
+17159,Sant Feliu de Buixalleu,30,Santa Coloma de Farners
+17164,Sant Hilari Sacalm,30,Santa Coloma de Farners
+17180,Santa Coloma de Farners,30,Santa Coloma de Farners
+17189,"Cellera de Ter, la",30,Santa Coloma de Farners
+17193,Sils,30,Santa Coloma de Farners
+17194,Susqueda,30,Santa Coloma de Farners
+17213,Vidreres,30,Santa Coloma de Farners
+17220,Viladrau,30,Santa Coloma de Farners
+17233,Vilobí d'Onyar,30,Santa Coloma de Farners
+17903,Sant Julià del Llor i Bonmatí,30,Santa Coloma de Farners
+17010,Argelaguer,31,Olot
+17019,Besalú,31,Olot
+17021,Beuda,31,Olot
+17046,Castellfollit de la Roca,31,Olot
+17098,Maià de Montcal,31,Olot
+17105,Mieres,31,Olot
+17109,Montagut i Oix,31,Olot
+17114,Olot,31,Olot
+17133,"Planes d'Hostoles, les",31,Olot
+17139,"Preses, les",31,Olot
+17149,Riudaura,31,Olot
+17154,Sales de Llierca,31,Olot
+17161,Sant Feliu de Pallerols,31,Olot
+17162,Sant Ferriol,31,Olot
+17165,Sant Jaume de Llierca,31,Olot
+17183,Sant Aniol de Finestres,31,Olot
+17184,Santa Pau,31,Olot
+17185,Sant Joan les Fonts,31,Olot
+17200,Tortellà,31,Olot
+17207,"Vall d'en Bas, la",31,Olot
+17208,"Vall de Bianya, la",31,Olot
+17023,Blanes,32,Blanes
+17095,Lloret de Mar,32,Blanes
+17202,Tossa de Mar,32,Blanes
+17034,Calonge i Sant Antoni,33,Sant Feliu de Guíxols
+17048,"Castell d'Aro, Platja d'Aro i s'Agaró",33,Sant Feliu de Guíxols
+17160,Sant Feliu de Guíxols,33,Sant Feliu de Guíxols
+17181,Santa Cristina d'Aro,33,Sant Feliu de Guíxols
+17006,Alp,34,Puigcerdà
+17024,Bolvir,34,Puigcerdà
+17061,Das,34,Puigcerdà
+17069,Fontanals de Cerdanya,34,Puigcerdà
+17078,Ger,34,Puigcerdà
+17082,Guils de Cerdanya,34,Puigcerdà
+17084,Isòvol,34,Puigcerdà
+17094,Llívia,34,Puigcerdà
+17099,Meranges,34,Puigcerdà
+17141,Puigcerdà,34,Puigcerdà
+17206,Urús,34,Puigcerdà
+25001,Abella de la Conca,35,Tremp
+25017,Alins,35,Tremp
+25024,Alt Àneu,35,Tremp
+25039,Baix Pallars,35,Tremp
+25043,"Vall de Boí, la",35,Tremp
+25082,Espot,35,Tremp
+25086,Esterri d'Àneu,35,Tremp
+25087,Esterri de Cardós,35,Tremp
+25089,Farrera,35,Tremp
+25098,Gavet de la Conca,35,Tremp
+25115,Isona i Conca Dellà,35,Tremp
+25123,Lladorre,35,Tremp
+25126,Llavorsí,35,Tremp
+25128,Llimiana,35,Tremp
+25161,Conca de Dalt,35,Tremp
+25171,"Pobla de Segur, la",35,Tremp
+25173,"Pont de Suert, el",35,Tremp
+25183,Rialp,35,Tremp
+25190,Salàs de Pallars,35,Tremp
+25196,Sant Esteve de la Sarga,35,Tremp
+25201,Sarroca de Bellera,35,Tremp
+25202,Senterada,35,Tremp
+25208,Soriguera,35,Tremp
+25209,Sort,35,Tremp
+25215,Talarn,35,Tremp
+25221,Tírvia,35,Tremp
+25227,"Torre de Cabdella, la",35,Tremp
+25234,Tremp,35,Tremp
+25245,Vilaller,35,Tremp
+25901,Vall de Cardós,35,Tremp
+25903,"Guingueta d'Àneu, la",35,Tremp
+25904,Castell de Mur,35,Tremp
+25002,Àger,36,Balaguer
+25003,Agramunt,36,Balaguer
+25008,Albesa,36,Balaguer
+25013,Alfarràs,36,Balaguer
+25015,Algerri,36,Balaguer
+25016,Alguaire,36,Balaguer
+25021,Almenar,36,Balaguer
+25022,Alòs de Balaguer,36,Balaguer
+25034,Artesa de Segre,36,Balaguer
+25035,"Sentiu de Sió, la",36,Balaguer
+25037,"Avellanes i Santa Linya, les",36,Balaguer
+25040,Balaguer,36,Balaguer
+25041,Barbens,36,Balaguer
+25047,Bellcaire d'Urgell,36,Balaguer
+25049,Bellmunt d'Urgell,36,Balaguer
+25052,Bellvís,36,Balaguer
+25060,Cabanabona,36,Balaguer
+25062,Camarasa,36,Balaguer
+25069,Castelló de Farfanya,36,Balaguer
+25070,Castellserà,36,Balaguer
+25079,Cubells,36,Balaguer
+25094,Foradada,36,Balaguer
+25096,"Fuliola, la",36,Balaguer
+25112,Ivars de Noguera,36,Balaguer
+25113,Ivars d'Urgell,36,Balaguer
+25122,Linyola,36,Balaguer
+25134,Menàrguens,36,Balaguer
+25138,Montgai,36,Balaguer
+25150,Oliola,36,Balaguer
+25156,Os de Balaguer,36,Balaguer
+25164,Penelles,36,Balaguer
+25168,"Poal, el",36,Balaguer
+25174,"Portella, la",36,Balaguer
+25177,Preixens,36,Balaguer
+25181,Puigverd d'Agramunt,36,Balaguer
+25220,Térmens,36,Balaguer
+25225,Tornabous,36,Balaguer
+25231,Torrelameu,36,Balaguer
+25240,Vallfogona de Balaguer,36,Balaguer
+25250,Vilanova de Meià,36,Balaguer
+25251,Vilanova de Segrià,36,Balaguer
+25027,Anglesola,37,Cervera
+25046,Belianes,37,Cervera
+25050,Bellpuig,37,Cervera
+25068,Castellnou de Seana,37,Cervera
+25072,Cervera,37,Cervera
+25074,Ciutadilla,37,Cervera
+25085,Estaràs,37,Cervera
+25103,Granyanella,37,Cervera
+25104,Granyena de Segarra,37,Cervera
+25109,Guimerà,37,Cervera
+25110,Guissona,37,Cervera
+25114,Ivorra,37,Cervera
+25130,Maldà,37,Cervera
+25132,Massoteres,37,Cervera
+25141,Montoliu de Segarra,37,Cervera
+25143,Montornès de Segarra,37,Cervera
+25145,Nalec,37,Cervera
+25152,"Oluges, les",37,Cervera
+25154,"Omells de na Gaia, els",37,Cervera
+25157,Ossó de Sió,37,Cervera
+25176,Preixana,37,Cervera
+25192,Sant Guim de Freixenet,37,Cervera
+25194,Sant Ramon,37,Cervera
+25197,Sant Guim de la Plana,37,Cervera
+25216,Talavera,37,Cervera
+25217,Tàrrega,37,Cervera
+25219,Tarroja de Segarra,37,Cervera
+25238,Vallbona de les Monges,37,Cervera
+25242,Verdú,37,Cervera
+25244,Vilagrassa,37,Cervera
+25248,Vilanova de Bellpuig,37,Cervera
+25252,Vila-sana,37,Cervera
+25902,Sant Martí de Riucorb,37,Cervera
+25905,Ribera d'Ondara,37,Cervera
+25907,Torrefeta i Florejacs,37,Cervera
+25911,"Plans de Sió, els",37,Cervera
+25004,"Alamús, els",38,Lleida
+25006,"Albagés, l'",38,Lleida
+25007,Albatàrrec,38,Lleida
+25009,"Albi, l'",38,Lleida
+25010,Alcanó,38,Lleida
+25011,Alcarràs,38,Lleida
+25012,Alcoletge,38,Lleida
+25014,Alfés,38,Lleida
+25019,Almacelles,38,Lleida
+25020,Almatret,38,Lleida
+25023,Alpicat,38,Lleida
+25029,Arbeca,38,Lleida
+25033,Artesa de Lleida,38,Lleida
+25036,Aspa,38,Lleida
+25038,Aitona,38,Lleida
+25048,Bell-lloc d'Urgell,38,Lleida
+25053,Benavent de Segrià,38,Lleida
+25056,Bovera,38,Lleida
+25058,"Borges Blanques, les",38,Lleida
+25067,Castelldans,38,Lleida
+25073,Cervià de les Garrigues,38,Lleida
+25076,"Cogul, el",38,Lleida
+25078,Corbins,38,Lleida
+25081,"Espluga Calba, l'",38,Lleida
+25092,"Floresta, la",38,Lleida
+25093,Fondarella,38,Lleida
+25097,Fulleda,38,Lleida
+25099,Golmés,38,Lleida
+25101,"Granadella, la",38,Lleida
+25102,"Granja d'Escarp, la",38,Lleida
+25105,Granyena de les Garrigues,38,Lleida
+25118,Juncosa,38,Lleida
+25119,Juneda,38,Lleida
+25120,Lleida,38,Lleida
+25125,Llardecans,38,Lleida
+25131,Massalcoreig,38,Lleida
+25133,Maials,38,Lleida
+25135,Miralcamp,38,Lleida
+25137,Mollerussa,38,Lleida
+25142,Montoliu de Lleida,38,Lleida
+25153,"Omellons, els",38,Lleida
+25158,"Palau d'Anglesola, el",38,Lleida
+25169,"Pobla de Cérvoles, la",38,Lleida
+25170,Bellaguarda,38,Lleida
+25180,Puiggròs,38,Lleida
+25182,Puigverd de Lleida,38,Lleida
+25189,Rosselló,38,Lleida
+25200,Sarroca de Lleida,38,Lleida
+25204,Seròs,38,Lleida
+25205,Sidamon,38,Lleida
+25206,"Soleràs, el",38,Lleida
+25210,Soses,38,Lleida
+25211,Sudanell,38,Lleida
+25212,Sunyer,38,Lleida
+25218,Tarrés,38,Lleida
+25224,"Torms, els",38,Lleida
+25226,Torrebesses,38,Lleida
+25228,Torrefarrera,38,Lleida
+25230,Torregrossa,38,Lleida
+25232,Torres de Segre,38,Lleida
+25233,Torre-serona,38,Lleida
+25253,"Vilosell, el",38,Lleida
+25254,Vilanova de la Barca,38,Lleida
+25255,Vinaixa,38,Lleida
+25912,Gimenells i el Pla de la Font,38,Lleida
+25005,Alàs i Cerc,39,"Seu d'Urgell, la"
+25030,"Pont de Bar, el",39,"Seu d'Urgell, la"
+25032,Arsèguel,39,"Seu d'Urgell, la"
+25051,Bellver de Cerdanya,39,"Seu d'Urgell, la"
+25061,Cabó,39,"Seu d'Urgell, la"
+25071,Cava,39,"Seu d'Urgell, la"
+25077,Coll de Nargó,39,"Seu d'Urgell, la"
+25088,Estamariu,39,"Seu d'Urgell, la"
+25127,Lles de Cerdanya,39,"Seu d'Urgell, la"
+25139,Montellà i Martinet,39,"Seu d'Urgell, la"
+25140,Montferrer i Castellbò,39,"Seu d'Urgell, la"
+25155,Organyà,39,"Seu d'Urgell, la"
+25175,Prats i Sansor,39,"Seu d'Urgell, la"
+25179,Prullans,39,"Seu d'Urgell, la"
+25185,Ribera d'Urgellet,39,"Seu d'Urgell, la"
+25203,"Seu d'Urgell, la",39,"Seu d'Urgell, la"
+25239,"Valls de Valira, les",39,"Seu d'Urgell, la"
+25906,"Valls d'Aguilar, les",39,"Seu d'Urgell, la"
+25908,Fígols i Alinyà,39,"Seu d'Urgell, la"
+25909,"Vansa i Fórnols, la",39,"Seu d'Urgell, la"
+25910,Josa i Tuixén,39,"Seu d'Urgell, la"
+25913,Riu de Cerdanya,39,"Seu d'Urgell, la"
+25025,Naut Aran,40,Vielha e Mijaran
+25031,Arres,40,Vielha e Mijaran
+25045,Bausen,40,Vielha e Mijaran
+25057,"Bòrdes, Es",40,Vielha e Mijaran
+25059,Bossòst,40,Vielha e Mijaran
+25063,Canejan,40,Vielha e Mijaran
+25121,Les,40,Vielha e Mijaran
+25243,Vielha e Mijaran,40,Vielha e Mijaran
+25247,Vilamòs,40,Vielha e Mijaran
+25042,"Baronia de Rialb, la",41,Solsona
+25044,Bassella,41,Solsona
+25055,Biosca,41,Solsona
+25064,Castellar de la Ribera,41,Solsona
+25075,Clariana de Cardener,41,Solsona
+25100,Gósol,41,Solsona
+25111,Guixers,41,Solsona
+25124,Lladurs,41,Solsona
+25129,Llobera,41,Solsona
+25136,"Molsosa, la",41,Solsona
+25146,Navès,41,Solsona
+25148,Odèn,41,Solsona
+25149,Oliana,41,Solsona
+25151,Olius,41,Solsona
+25163,"Coma i la Pedra, la",41,Solsona
+25165,Peramola,41,Solsona
+25166,Pinell de Solsonès,41,Solsona
+25167,Pinós,41,Solsona
+25172,Ponts,41,Solsona
+25186,Riner,41,Solsona
+25191,Sanaüja,41,Solsona
+25193,Sant Llorenç de Morunys,41,Solsona
+25207,Solsona,41,Solsona
+25222,Tiurana,41,Solsona
+25223,Torà,41,Solsona
+25249,Vilanova de l'Aguda,41,Solsona
+43001,Aiguamúrcia,42,"Vendrell, el"
+43002,Albinyana,42,"Vendrell, el"
+43012,Altafulla,42,"Vendrell, el"
+43016,"Arboç, l'",42,"Vendrell, el"
+43020,Banyeres del Penedès,42,"Vendrell, el"
+43024,Bellvei,42,"Vendrell, el"
+43028,"Bisbal del Penedès, la",42,"Vendrell, el"
+43030,Bonastre,42,"Vendrell, el"
+43037,Calafell,42,"Vendrell, el"
+43050,Creixell,42,"Vendrell, el"
+43051,Cunit,42,"Vendrell, el"
+43074,Llorenç del Penedès,42,"Vendrell, el"
+43079,Masllorenç,42,"Vendrell, el"
+43089,Montferri,42,"Vendrell, el"
+43090,"Montmell, el",42,"Vendrell, el"
+43097,"Nou de Gaià, la",42,"Vendrell, el"
+43111,"Pobla de Montornès, la",42,"Vendrell, el"
+43126,"Riera de Gaià, la",42,"Vendrell, el"
+43131,Roda de Berà,42,"Vendrell, el"
+43135,Salomó,42,"Vendrell, el"
+43137,Sant Jaume dels Domenys,42,"Vendrell, el"
+43140,Santa Oliva,42,"Vendrell, el"
+43153,Torredembarra,42,"Vendrell, el"
+43163,"Vendrell, el",42,"Vendrell, el"
+43164,Vespella de Gaià,42,"Vendrell, el"
+43003,"Albiol, l'",43,Reus
+43007,"Aleixar, l'",43,Reus
+43009,Alforja,43,Reus
+43011,Almoster,43,Reus
+43015,Arbolí,43,Reus
+43017,"Argentera, l'",43,Reus
+43031,"Borges del Camp, les",43,Reus
+43033,Botarell,43,Reus
+43038,Cambrils,43,Reus
+43039,Capafonts,43,Reus
+43042,Castellvell del Camp,43,Reus
+43045,Colldejou,43,Reus
+43053,Duesaigües,43,Reus
+43057,"Febró, la",43,Reus
+43081,Maspujols,43,Reus
+43088,Montbrió del Camp,43,Reus
+43092,Mont-roig del Camp,43,Reus
+43116,Prades,43,Reus
+43118,Pratdip,43,Reus
+43123,Reus,43,Reus
+43127,Riudecanyes,43,Reus
+43128,Riudecols,43,Reus
+43129,Riudoms,43,Reus
+43145,"Selva del Camp, la",43,Reus
+43162,Vandellòs i l'Hospitalet de l'Infant,43,Reus
+43167,Vilanova d'Escornalbou,43,Reus
+43169,Vilaplana,43,Reus
+43178,Vinyols i els Arcs,43,Reus
+43004,Alcanar,44,Amposta
+43014,Amposta,44,Amposta
+43044,"Sénia, la",44,Amposta
+43062,Freginals,44,Amposta
+43063,"Galera, la",44,Amposta
+43068,Godall,44,Amposta
+43077,Mas de Barberans,44,Amposta
+43078,Masdenverge,44,Amposta
+43136,"Ràpita, la",44,Amposta
+43138,Santa Bàrbara,44,Amposta
+43156,Ulldecona,44,Amposta
+43902,Sant Jaume d'Enveja,44,Amposta
+43005,Alcover,45,Valls
+43010,Alió,45,Valls
+43021,Barberà de la Conca,45,Valls
+43029,Blancafort,45,Valls
+43034,Bràfim,45,Valls
+43036,Cabra del Camp,45,Valls
+43046,Conesa,45,Valls
+43054,"Espluga de Francolí, l'",45,Valls
+43059,Figuerola del Camp,45,Valls
+43061,Forès,45,Valls
+43066,"Garidells, els",45,Valls
+43073,Llorac,45,Valls
+43080,"Masó, la",45,Valls
+43083,"Milà, el",45,Valls
+43086,Montblanc,45,Valls
+43091,Mont-ral,45,Valls
+43098,Nulles,45,Valls
+43101,Passanant i Belltall,45,Valls
+43105,"Piles, les",45,Valls
+43107,Pira,45,Valls
+43108,"Pla de Santa Maria, el",45,Valls
+43113,"Pont d'Armentera, el",45,Valls
+43119,Puigpelat,45,Valls
+43120,Querol,45,Valls
+43124,"Riba, la",45,Valls
+43130,Rocafort de Queralt,45,Valls
+43132,Rodonyà,45,Valls
+43139,Santa Coloma de Queralt,45,Valls
+43141,Pontils,45,Valls
+43142,Sarral,45,Valls
+43143,Savallà del Comtat,45,Valls
+43146,Senan,45,Valls
+43147,Solivella,45,Valls
+43158,Vallclara,45,Valls
+43159,Vallfogona de Riucorb,45,Valls
+43160,Vallmoll,45,Valls
+43161,Valls,45,Valls
+43165,Vilabella,45,Valls
+43166,Vilallonga del Camp,45,Valls
+43168,Vilanova de Prades,45,Valls
+43170,Vila-rodona,45,Valls
+43172,Vilaverd,45,Valls
+43176,Vimbodí i Poblet,45,Valls
+43018,Arnes,46,Gandesa
+43019,Ascó,46,Gandesa
+43022,Batea,46,Gandesa
+43026,Benissanet,46,Gandesa
+43032,Bot,46,Gandesa
+43041,Caseres,46,Gandesa
+43048,Corbera d'Ebre,46,Gandesa
+43056,"Fatarella, la",46,Gandesa
+43064,Gandesa,46,Gandesa
+43067,Ginestar,46,Gandesa
+43071,Horta de Sant Joan,46,Gandesa
+43084,Miravet,46,Gandesa
+43093,Móra d'Ebre,46,Gandesa
+43106,"Pinell de Brai, el",46,Gandesa
+43110,"Pobla de Massaluca, la",46,Gandesa
+43117,Prat de Comte,46,Gandesa
+43121,Rasquera,46,Gandesa
+43175,Vilalba dels Arcs,46,Gandesa
+43043,"Catllar, el",47,Tarragona
+43047,Constantí,47,Tarragona
+43095,"Morell, el",47,Tarragona
+43100,"Pallaresos, els",47,Tarragona
+43103,Perafort,47,Tarragona
+43109,"Pobla de Mafumet, la",47,Tarragona
+43122,Renau,47,Tarragona
+43134,"Rourell, el",47,Tarragona
+43144,"Secuita, la",47,Tarragona
+43148,Tarragona,47,Tarragona
+43171,Vila-seca,47,Tarragona
+43905,Salou,47,Tarragona
+43907,"Canonja, la",47,Tarragona
+43006,Aldover,48,Tortosa
+43008,Alfara de Carles,48,Tortosa
+43013,"Ametlla de Mar, l'",48,Tortosa
+43025,Benifallet,48,Tortosa
+43052,Xerta,48,Tortosa
+43102,Paüls,48,Tortosa
+43104,"Perelló, el",48,Tortosa
+43133,Roquetes,48,Tortosa
+43149,Tivenys,48,Tortosa
+43155,Tortosa,48,Tortosa
+43901,Deltebre,48,Tortosa
+43903,Camarles,48,Tortosa
+43904,"Aldea, l'",48,Tortosa
+43906,"Ampolla, l'",48,Tortosa
+43023,Bellmunt del Priorat,49,Falset
+43027,"Bisbal de Montsant, la",49,Falset
+43035,Cabacés,49,Falset
+43040,Capçanes,49,Falset
+43049,Cornudella de Montsant,49,Falset
+43055,Falset,49,Falset
+43058,"Figuera, la",49,Falset
+43060,Flix,49,Falset
+43065,Garcia,49,Falset
+43069,Gratallops,49,Falset
+43070,"Guiamets, els",49,Falset
+43072,"Lloar, el",49,Falset
+43075,Margalef,49,Falset
+43076,Marçà,49,Falset
+43082,"Masroig, el",49,Falset
+43085,"Molar, el",49,Falset
+43094,Móra la Nova,49,Falset
+43096,"Morera de Montsant, la",49,Falset
+43099,"Palma d'Ebre, la",49,Falset
+43112,Poboleda,49,Falset
+43114,Porrera,49,Falset
+43115,Pradell de la Teixeta,49,Falset
+43125,Riba-roja d'Ebre,49,Falset
+43150,Tivissa,49,Falset
+43151,"Torre de Fontaubella, la",49,Falset
+43152,"Torre de l'Espanyol, la",49,Falset
+43154,Torroja del Priorat,49,Falset
+43157,Ulldemolins,49,Falset
+43173,"Vilella Alta, la",49,Falset
+43174,"Vilella Baixa, la",49,Falset
+43177,Vinebre,49,Falset
