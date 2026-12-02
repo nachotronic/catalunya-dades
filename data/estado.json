@@ -48,6 +48,13 @@
   "durada": 108,
   "resum": "s nuevos\n2023-08: 13739 vehículos en Girona\n2023-09: 14902 vehículos en Girona\n2023-10: 21057 vehículos en Girona\n2023-11: 19777 vehículos en Girona\n2023-12: 17537 vehículos en Girona\n2024-01: 16533 vehículos en Girona\n2024-02: 18199 vehículos en Girona\n2024-03: 18152 vehículos en Girona\n2024-04: 19247 vehículos en Girona\n2024-05: 19478 vehículos en Girona\n2024-06: 20302 vehículos en Girona\n2024-07: 23287 vehículos en Girona\n2024-08: 13643 vehículos en Girona\n2024-09: 17770 vehículos en Girona\n2024-10: 22900 vehículos en Girona\n2024-11: 19401 vehículos en Girona\n2024-12: 21392 vehículos en Girona\n2025-01: 17492 vehículos en Girona\n2025-02: 18805 vehículos en Girona\n2025-03: 20612 vehículos en Girona\n2025-04: 19246 vehículos en Girona\n2025-05: 23172 vehículos en Girona\n2025-06: 23961 vehículos en Girona\n2025-07: 26587 vehículos en Girona\n2025-08: 15399 vehículos en Girona\n2025-09: 21637 vehículos en Girona\n2025-10: 25818 vehículos en Girona\n2025-11: 23372 vehículos en Girona\n2025-12: 21434 vehículos en Girona\n2026-01: 18444 vehículos en Girona\n2026-02: 21741 vehículos en Girona\n2026-03: 27284 vehículos en Girona\n2026-04: 23504 vehículos en Girona\n2026-05: 24668 vehículos en Girona\n2026-06: 28681 vehículos en Girona\n2026-07: 27296 vehículos en Girona\n2026-08: 16725 vehículos en Girona\n2026-09: 24261 vehículos en Girona\n2026-10: 25249 vehículos en Girona\n2026-11: ERROR HTTPError: 404 Client Error: Not Found for url: https://www.dgt.es/microdatos/salida/2026/11/vehiculos/matricul"
  },
+ "diners_publics": {
+  "estat": "ok",
+  "intent": "2026-12-02T11:38:27Z",
+  "ok": "2026-12-02T11:38:27Z",
+  "durada": 570,
+  "resum": "subvenciones: 23063 filas comarcales (33,124 M€), 335 ayuntamientos que conceden, hasta 2026 (año 2026)\ncontratos: registro 790 ayuntamientos de Girona (16989 filas), ejercicios 1998-24; plataforma 699745 publicaciones"
+ },
  "educacio": {
   "estat": "ok",
   "intent": "2026-12-02T09:10:27Z",
@@ -124,6 +131,13 @@
   "ok": "2026-12-02T09:33:17Z",
   "durada": 2768,
   "resum": "379 ABS en la provincia (de 379)\nmortalidad [2021, 2022, 2023, 2024, 2025]: 379 ABS; RME Girona 100.2\natención primaria 2022-12: 21 indicadores, 372 ABS\nreceptes: 1128 files (fins 2025-10), 175 grups ATC\n_vigilancia: ERROR ReadTimeout: HTTPSConnectionPool(host='analisi.transparenciacatalunya.cat', port=443): Read timed out. (read timeout=900)\ncentres sanitaris: 1242 ({'cap': 730, 'mental': 162, 'sociosanitari': 122, 'continuada': 99, 'hospital': 70, 'drogues': 59})"
+ },
+ "social": {
+  "estat": "ok",
+  "intent": "2026-12-02T11:38:22Z",
+  "ok": "2026-12-02T11:38:22Z",
+  "durada": 5,
+  "resum": "RESES: 6874 servicios, 100% con municipio, 128,739 plazas\nservicios sociales: ssb_ateses 744 filas hasta 2024; menjador 744 filas hasta 2024; dependencia_grau 422 filas hasta 2024; teleassistencia 465 filas hasta 2025; ajuda_domicili 465 filas hasta 2025; prestacio_cuidador 465 filas hasta 2025; cuidadores 176,162 en Cataluña\nAirbnb: instantánea 2026-09-25 (nueva), 20470 anuncios, columnas ['id', 'name', 'host_id', 'host_profile_id', 'host_name', 'neighbourhood_group', 'neighbourhood', 'latitude', 'longitude', 'room_type', 'price', 'minimum_nights', 'number_of_reviews', 'last_review', 'reviews_per_month', 'calculated_host_listings_count', 'availability_365', 'number_of_reviews_ltm']"
  },
  "territorio": {
   "estat": "ok",
