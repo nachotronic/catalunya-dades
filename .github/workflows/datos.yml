@@ -11,7 +11,7 @@ on:
         description: "Rama o commit de nachotronic/girona-dades con el código"
         required: false
         default: "main"
-  # Mientras no haya rama main, cada cambio en ejecutar.env lanza una ejecución con las fuentes que dice
+  # Cada cambio en ejecutar.env lanza una ejecución con las fuentes que dice
   push:
     paths: [".github/ejecutar.env"]
   schedule:
