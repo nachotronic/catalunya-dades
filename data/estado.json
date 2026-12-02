@@ -111,6 +111,13 @@
   "durada": 53,
   "resum": "5117 secciones, 947 municipios (CRS origen EPSG:25830)\n1394251 de 1394514 edificios asignados a 5117 secciones"
  },
+ "llistes_espera": {
+  "estat": "ok",
+  "intent": "2026-12-02T16:45:36Z",
+  "ok": "2026-12-02T16:45:36Z",
+  "durada": 223,
+  "resum": "quirurgiques: 94 mesos baixats, últim 2026-10\nexternes: 94 mesos baixats, últim 2026-10\ndiagnostiques: 94 mesos baixats, últim 2026-10"
+ },
  "mitma": {
   "estat": "ok",
   "intent": "2026-12-01T20:15:40Z",

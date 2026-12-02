@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-02 16:39 UTC
+Última ejecución: 2026-12-02 16:49 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -33,7 +33,7 @@
 | padro — INE, padró i empreses (DIRCE) | ok | 2026-12-01 15:58 | 2026-12-01 15:58 | anual |
 | pressupostos — Generalitat, liquidació dels pressupostos municipals | ok | 2026-12-01 19:02 | 2026-12-01 19:02 | anual |
 | tributs — Ministerio de Hacienda, tipus impositius municipals | ok | 2026-12-01 19:02 | 2026-12-01 19:02 | anual |
-| llistes_espera — CatSalut, llistes d'espera per hospital | — | — | — | mensual |
+| llistes_espera — CatSalut, llistes d'espera per hospital | ok | 2026-12-02 16:45 | 2026-12-02 16:45 | mensual |
 | cgpj — CGPJ, estadística judicial per partit judicial | ok | 2026-12-02 11:52 | 2026-12-02 11:52 | trimestral |
 | interior — Ministerio del Interior, Balance de Criminalidad | — | — | — | trimestral |
 | condemnats — INE, condemnats per nacionalitat, i Interior, detinguts i investigats estrangers | — | — | — | anual |
@@ -67,20 +67,10 @@
 
 ## Detalle de la última ejecución
 
-### carburants: error (159 s)
+### llistes_espera: ok (223 s)
 
 ```
-Traceback (most recent call last):
-  File "/home/runner/work/catalunya-dades/catalunya-dades/scripts/actualizar.py", line 186, in main
-    res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/catalunya-dades/catalunya-dades/fuentes/carburants.py", line 124, in ejecutar
-    ara = pd.concat([_df(_json(f"{CARB}/EstacionesTerrestres/FiltroProvincia/{p}"), avui.isoformat()) for p in AMBITO], ignore_index=True)
-                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/catalunya-dades/catalunya-dades/fuentes/carburants.py", line 86, in _json
-    raise RuntimeError("; ".join(errs[-3:]))
-RuntimeError: requests: SSLError HTTPSConnectionPool(host='sedeaplicaciones.minetur.gob.es', port=443): Max retries exceeded with url: /ServiciosRESTCarb; tls12: JSONDecodeError Expecting value: line 1 column 1 (char 0); curl: RuntimeError curl 22: curl: (22) The requested URL returned error: 503
-curl: (22) The requested URL returned error: 503
-curl: (22) Th
-
+quirurgiques: 94 mesos baixats, últim 2026-10
+externes: 94 mesos baixats, últim 2026-10
+diagnostiques: 94 mesos baixats, últim 2026-10
 ```
