@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-02 15:16 UTC
+Última ejecución: 2026-12-02 16:28 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -48,8 +48,8 @@
 | cultura — Cultura: biblioteques públiques (DadesBib), equipaments, entitats, arxius, llibreries, Programa.cat i agenda cultural | avís | — | 2026-12-02 11:54 | anual |
 | medi_ambient — Medi ambient: qualitat de l'aire (XVPCA), clima (Meteocat), embassaments, sequera i consum d'aigua (ACA), platges, nitrats i espais protegits (MITECO) | — | — | — | diari/anual |
 | zqa — Zones de qualitat de l'aire (ZQA): municipis de cada zona (Direcció General de Qualitat Ambiental) | — | — | — | anual |
-| energia — Energia i connectivitat: certificats energètics (ICAEN), punts de recàrrega i cobertura de banda ampla (Ministeri per a la Transformació Digital) | — | — | — | setmanal/anual |
-| carburants — Preus dels carburants a cada gasolinera (Ministerio para la Transición Ecológica) | — | — | — | diari |
+| energia — Energia i connectivitat: certificats energètics (ICAEN), punts de recàrrega i cobertura de banda ampla (Ministeri per a la Transformació Digital) | ok | 2026-12-02 16:23 | 2026-12-02 16:23 | setmanal/anual |
+| carburants — Preus dels carburants a cada gasolinera (Ministerio para la Transición Ecológica) | error | — | 2026-12-02 16:25 | diari |
 | diners_publics — Diners públics: subvencions i ajuts (RAISC) i contractes públics (Registre públic de contractes i Plataforma de contractació pública) | ok | 2026-12-02 14:23 | 2026-12-02 14:23 | setmanal/anual |
 | culte — Centres de culte: llocs de culte per municipi i confessió (Afers Religiosos, Generalitat) i edificis religiosos per secció (OpenStreetMap) | — | — | — | anual |
 | social — Social: serveis socials bàsics, menjador social i dependència (Departament de Drets Socials), equipaments socials (RESES) i anuncis d'Airbnb (Inside Airbnb) | ok | 2026-12-02 11:38 | 2026-12-02 11:38 | setmanal/anual |
@@ -67,107 +67,28 @@
 
 ## Detalle de la última ejecución
 
-### cadastre: ok (484 s)
+### energia: ok (139 s)
 
 ```
-2012: 3 ficheros, 7593 municipios
-2013: 3 ficheros, 7594 municipios
-2014: 3 ficheros, 7595 municipios
-2015: 3 ficheros, 7595 municipios
-2016: 3 ficheros, 7602 municipios
-2017: 3 ficheros, 7603 municipios
-2018: 3 ficheros, 7603 municipios
-2019: 3 ficheros, 7610 municipios
-2020: 3 ficheros, 7610 municipios
-2021: 3 ficheros, 7610 municipios
-2022: 3 ficheros, 7610 municipios
-2023: 3 ficheros, 7610 municipios
-2024: 3 ficheros, 7610 municipios
-2025: 3 ficheros, 7610 municipios
-2026: 3 ficheros, 7610 municipios
-Girona: 947 municipios, años 2012-2026, 77 columnas
-distritos censales: 2011 distritos, años 2013-2025
-IBI económico-financiero: 947 municipios, años 2008-2025
-histórico urbana: px/datoshistoricos/urbana/H1M108.px
-histórico urbana: px/datoshistoricos/urbana/H1M117.px
-histórico urbana: px/datoshistoricos/urbana/H1M125.px
-histórico urbana: px/datoshistoricos/urbana/H1M143.px
-histórico rustica: px/datoshistoricos/rustica/H1M208.px
-histórico rustica: px/datoshistoricos/rustica/H1M217.px
-histórico rustica: px/datoshistoricos/rustica/H1M225.px
-histórico rustica: px/datoshistoricos/rustica/H1M243.px
-histórico ibi: px/datoshistoricos/IBI/H1M308.px
-histórico ibi: px/datoshistoricos/IBI/H1M317.px
-histórico ibi: px/datoshistoricos/IBI/H1M325.px
-histórico ibi: px/datoshistoricos/IBI/H1M343.px
-titularidad 2024: 7610 municipios
-titularidad 2025: 7610 municipios
-titularidad 2026: 7610 municipios
-altas residenciales: 946 municipios, 2008-2025
-urbana trimestral 2021: T4, 7610 municipios
-urbana trimestral 2022: T4, 7610 municipios
-urbana trimestral 2023: T4, 7610 municipios
-urbana trimestral 2024: T4, 7610 municipios
-urbana trimestral 2025: T4, 7610 municipios
-urbana trimestral 2026: T3, 7610 municipios
-BICE 2024: 3202 municipios
-piscinas 2022: 6890 municipios
-piscinas 2023: 6895 municipios
-piscinas 2024: 6909 municipios
-piscinas 2025: 6914 municipios
-piscinas 2026: 6928 municipios
-AVISO cultivos 2006 02002: tamaño inesperado
-AVISO cultivos 2006 03002: tamaño inesperado
-AVISO cultivos 2006 04208: tamaño inesperado
-AVISO cultivos 2006 04217: tamaño inesperado
-AVISO cultivos 2006 04225: tamaño inesperado
-AVISO cultivos 2006 04243: tamaño inesperado
-AVISO cultivos 2007 02002: tamaño inesperado
-AVISO cultivos 2007 03002: tamaño inesperado
-AVISO cultivos 2007 04208: tamaño inesperado
-AVISO cultivos 2007 04217: tamaño inesperado
-AVISO cultivos 2007 04225: tamaño inesperado
-AVISO cultivos 2007 04243: tamaño inesperado
-AVISO cultivos 2008 02002: tamaño inesperado
-AVISO cultivos 2008 03002: tamaño inesperado
-AVISO cultivos 2008 04208: tamaño inesperado
-AVISO cultivos 2008 04217: tamaño inesperado
-AVISO cultivos 2008 04225: tamaño inesperado
-AVISO cultivos 2008 04243: tamaño inesperado
-AVISO cultivos 2009 02002: tamaño inesperado
-AVISO cultivos 2009 03002: tamaño inesperado
-AVISO cultivos 2009 04208: tamaño inesperado
-AVISO cultivos 2009 04217: tamaño inesperado
-AVISO cultivos 2009 04225: tamaño inesperado
-AVISO cultivos 2009 04243: tamaño inesperado
-AVISO cultivos 2010 02002: tamaño inesperado
-AVISO cultivos 2010 03002: tamaño inesperado
-AVISO cultivos 2010 04208: tamaño inesperado
-AVISO cultivos 2010 04217: tamaño inesperado
-AVISO cultivos 2010 04225: tamaño inesperado
-AVISO cultivos 2010 04243: tamaño inesperado
-AVISO cultivos 2011 04208: tamaño inesperado
-AVISO cultivos 2011 04217: tamaño inesperado
-AVISO cultivos 2011 04225: tamaño inesperado
-AVISO cultivos 2011 04243: tamaño inesperado
-AVISO cultivos 2013 04208: tamaño inesperado
-AVISO cultivos 2013 04217: tamaño inesperado
-AVISO cultivos 2013 04225: tamaño inesperado
-AVISO cultivos 2013 04243: tamaño inesperado
-AVISO cultivos 2014 04208: tamaño inesperado
-AVISO cultivos 2014 04217: tamaño inesperado
-AVISO cultivos 2014 04225: tamaño inesperado
-AVISO cultivos 2014 04243: tamaño inesperado
-AVISO cultivos 2015 04208: tamaño inesperado
-AVISO cultivos 2015 04217: tamaño inesperado
-AVISO cultivos 2015 04225: tamaño inesperado
-AVISO cultivos 2015 04243: tamaño inesperado
-AVISO cultivos 2016 04208: tamaño inesperado
-AVISO cultivos 2016 04217: tamaño inesperado
-AVISO cultivos 2016 04225: tamaño inesperado
-AVISO cultivos 2016 04243: tamaño inesperado
-cultivos: 947 municipios, años 2017-2026
-AVISO gravamen 08 2025: 1 municipios sin código (ej. ['Abrera', 'Aguilar de Segarra'], códigos []; Esquirol, L')
-AVISO gravamen 08 2026: 1 municipios sin código (ej. ['Abrera', 'Aguilar de Segarra'], códigos []; Esquirol, L')
-gravamen: 947 municipios, años 2006-2026
+certificados: 1165695 únicos, 98% con sección, hasta 2026-11-28
+recarga: 2357 puntos
+cobertura: Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%hogar: 947 municipios, 27 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%viviendas: 947 municipios, 42 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); cobertura_ba_espana_2013-2020_esp_mun_prov_ccaa_nacional_datosgob.xlsx/Municipio: 947 municipios, 106 columnas (ADSL 10Mbps, ADSL 2Mbps, Cob. 100Mbps, Cob. 10Mbps, Cob. 2Mbps, Cob. 30Mbps, Cob. 30Mbps criterio A.E., FTTH, HFC, HSPA, Inal. 2Mbps, Inal. 30Mbps, Inal. 30Mbps criterio A.E., LTE, VDSL 30Mbps)
+```
+
+### carburants: error (156 s)
+
+```
+Traceback (most recent call last):
+  File "/home/runner/work/catalunya-dades/catalunya-dades/scripts/actualizar.py", line 186, in main
+    res = str(importlib.import_module(f"fuentes.{n}").ejecutar())
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/catalunya-dades/catalunya-dades/fuentes/carburants.py", line 124, in ejecutar
+    ara = pd.concat([_df(_json(f"{CARB}/EstacionesTerrestres/FiltroProvincia/{p}"), avui.isoformat()) for p in AMBITO], ignore_index=True)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/catalunya-dades/catalunya-dades/fuentes/carburants.py", line 86, in _json
+    raise RuntimeError("; ".join(errs[-3:]))
+RuntimeError: requests: SSLError HTTPSConnectionPool(host='sedeaplicaciones.minetur.gob.es', port=443): Max retries exceeded with url: /ServiciosRESTCarb; tls12: JSONDecodeError Expecting value: line 1 column 1 (char 0); curl: RuntimeError curl 22: curl: (22) The requested URL returned error: 503
+curl: (22) The requested URL returned error: 503
+curl: (22) Th
+
 ```
