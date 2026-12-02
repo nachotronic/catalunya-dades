@@ -1,6 +1,7 @@
 name: Sonda de webs (només per mirar què hi ha)
 
 on:
+  workflow_dispatch:
   push:
     paths: [".github/sonda.txt"]
 
