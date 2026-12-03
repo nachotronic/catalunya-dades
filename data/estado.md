@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-02 22:21 UTC
+Última ejecución: 2026-12-03 01:46 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@
 | social — Social: serveis socials bàsics, menjador social i dependència (Departament de Drets Socials), equipaments socials (RESES) i anuncis d'Airbnb (Inside Airbnb) | ok | 2026-12-02 11:38 | 2026-12-02 11:38 | setmanal/anual |
 | urbans — INE, Indicadors urbans (Urban Audit): ciutats de més de 20.000 habitants, àrea urbana funcional i conurbació de Girona | — | — | — | anual |
 | notariado — Consell General del Notariat: herències, testaments, donacions, poders, hipoteques i societats per província | — | — | — | mensual/trimestral |
-| xifra_treball — Xifra, Diputació de Girona: mercat de treball per municipi (població activa i taxa d'atur registral, atur, contractes, llocs de treball i ocupats), trimestral | avís | — | 2026-12-02 18:47 | mensual |
+| xifra_treball — Xifra, Diputació de Girona: mercat de treball per municipi (població activa i taxa d'atur registral, atur, contractes, llocs de treball i ocupats), trimestral | avís | — | 2026-12-03 00:02 | mensual |
 | xifra_municipal — Xifra, Diputació de Girona: policia local, lloc de naixement, cens d'habitatges 2021, romanent, resultat pressupostari, cost efectiu dels serveis i turisme per comarca | — | — | — | mensual |
 | insolacio — Sol i potencial fotovoltaic: hores de sol, irradiació i producció d'una placa (PVGIS, Comissió Europea) i irradiació mesurada (Meteocat) | — | — | — | fix (mitjanes climàtiques) |
 | inundacio — Zones inundables (10, 100 i 500 anys), zona de flux preferent, àrees de risc i inundacions històriques (Agència Catalana de l'Aigua), creuades amb els habitatges del Cadastre | — | — | — | anual |
@@ -64,11 +64,12 @@
 | aigua_bany — Qualitat de les aigües de bany: classificació de cada platja i zona de bany interior des del 2008 i anàlisis de cada temporada (Agència Catalana de l'Aigua, PlatgesCat) | — | — | — | anual (anàlisis quinzenals a l'estiu) |
 | aigua — Preu de l'aigua per municipi: subministrament, clavegueram i cànon (Agència Catalana de l'Aigua) | — | — | — | anual |
 | liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries (Ministerio de Hacienda, CONPREL) | — | — | — | anual |
+| ine_cens — INE, cens anual, índex de preus del lloguer, divorcis i nacionalitzacions | — | — | — | anual |
 
 ## Detalle de la última ejecución
 
-### xifra_treball: avís (12828 s)
+### xifra_treball: avís (6224 s)
 
 ```
-[17] atur: 87 trimestres nuevos o revisados hasta 2026T3; atur_est: 83 trimestres nuevos o revisados hasta 2026T3; contr: 83 trimestres nuevos o revisados hasta 2026T3; contr_est: 83 trimestres nuevos o revisados hasta 2026T3; contr_ett: 83 trimestres nuevos o revisados hasta 2026T3; llocs: 75 trimestres bajados hasta 2026T3 (assal 82875 valores, auton 82875 valores); ocup: 58 trimestres bajados hasta 2026T2 (ocup 38454 valores, ocup_edat 64090 valores, ocup_nac 38454 valores); atur_cat: 221 municipios, 2025 y 2026-10; pa: ERROR atur/aturepe.asp | [43] atur: 0 trimestres nuevos o revisados hasta 2026T3; atur_est: 0 trimestres nuevos o revisados hasta 2026T3; contr: 0 trimestres nuevos o revisados hasta 2026T3; contr_est: 0 trimestres nuevos o revisados hasta 2026T3; contr_ett: 0 trimestres nuevos o revisados hasta 2026T3; llocs: 0 trimestres bajados hasta 2026T3 (assal 0 valores, auton 0 valores); ocup: 0 trimestres bajados hasta 2025T3 (ocup 0 valores, ocup_edat 0 valores, ocup_nac 0 valores); atur_cat: ERROR sin datos; pa: ERROR atur/aturepe.asp
+[17] atur: 2 trimestres nuevos o revisados hasta 2026T3; atur_est: 2 trimestres nuevos o revisados hasta 2026T3; contr: 2 trimestres nuevos o revisados hasta 2026T3; contr_est: 2 trimestres nuevos o revisados hasta 2026T3; contr_ett: 2 trimestres nuevos o revisados hasta 2026T3; llocs: 2 trimestres bajados hasta 2026T3 (assal 2210 valores, auton 2210 valores); ocup: 2 trimestres bajados hasta 2026T2 (ocup 1326 valores, ocup_edat 2210 valores, ocup_nac 1326 valores); atur_cat: al día (2026-10); pa: ERROR atur/aturepe.asp | [43] atur: 87 trimestres nuevos o revisados hasta 2026T3; atur_est: 83 trimestres nuevos o revisados hasta 2026T3; contr: 83 trimestres nuevos o revisados hasta 2026T3; contr_est: 83 trimestres nuevos o revisados hasta 2026T3; contr_ett: 83 trimestres nuevos o revisados hasta 2026T3; llocs: 87 trimestres bajados hasta 2026T3 (assal 79875 valores, auton 79920 valores); ocup: 55 trimestres bajados hasta 2025T3 (ocup 30360 valores, ocup_edat 50600 valores, ocup_nac 30360 valores); atur_cat: 184 municipios, 2025 y 2026-10; pa: ERROR atur/aturepe.asp
 ```
