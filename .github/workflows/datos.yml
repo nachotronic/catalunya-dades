@@ -29,7 +29,7 @@ concurrency:
 env:
   AMBITO: "08,17,25,43"
   # Fuentes que ya funcionan para cualquier provincia catalana
-  FUENTES_CAT: "territorio geometria padro emex conjuntura nacionalitat catastro ine generalitat mitma educacio eleccions pressupostos tributs aeat afiliacio dgt salut policia cgpj cultura social diners_publics cadastre energia llistes_espera xifra_treball"
+  FUENTES_CAT: "territorio geometria padro emex conjuntura nacionalitat catastro ine generalitat mitma educacio eleccions pressupostos tributs aeat afiliacio dgt salut policia cgpj cultura social diners_publics cadastre energia llistes_espera xifra_treball vehicles"
 
 jobs:
   actualizar:
