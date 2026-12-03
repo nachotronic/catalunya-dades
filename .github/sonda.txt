@@ -1,3 +1,4 @@
-https://api.gbif.org/v1/species/search?datasetKey=c7873d63-4c63-419f-8d84-a7a6cb29c5e8&q=Carpobrotus&limit=2
-https://api.gbif.org/v1/species/search?datasetKey=c7873d63-4c63-419f-8d84-a7a6cb29c5e8&q=Ailanthus&limit=1
-https://api.gbif.org/v1/dataset/c7873d63-4c63-419f-8d84-a7a6cb29c5e8
+https://api.gbif.org/v1/species/160950968/speciesProfiles
+https://api.gbif.org/v1/species/160950968/distributions
+https://api.gbif.org/v1/species/160951035/distributions
+https://api.gbif.org/v1/species/160950968/descriptions
