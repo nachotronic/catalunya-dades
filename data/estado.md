@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-03 04:18 UTC
+Última ejecución: 2026-12-03 08:44 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@
 | aena — Aena, passatgers de l'aeroport | — | — | — | mensual |
 | eleccions — Generalitat, processos electorals | ok | 2026-12-01 19:00 | 2026-12-01 19:00 | per elecció |
 | mapaelectoral — Mapa Electoral, resultats històrics (1933-2009) | — | — | — | per elecció |
-| vehicles — DGT, parc de vehicles per municipi | — | — | — | anual |
+| vehicles — DGT, parc de vehicles per municipi | ok | 2026-12-03 08:43 | 2026-12-03 08:43 | anual |
 | aeat — Agencia Tributaria, IRPF per municipis | ok | 2026-12-01 20:27 | 2026-12-01 20:27 | anual |
 | anuari_aeat — Agencia Tributaria, anuari estadístic: IRPF, salaris i pensions | — | — | — | anual |
 | padro — INE, padró i empreses (DIRCE) | ok | 2026-12-01 15:58 | 2026-12-01 15:58 | anual |
@@ -68,8 +68,14 @@
 
 ## Detalle de la última ejecución
 
-### xifra_treball: ok (8536 s)
+### vehicles: ok (24 s)
 
 ```
-[17] atur: 2 trimestres nuevos o revisados hasta 2026T3; atur_est: 2 trimestres nuevos o revisados hasta 2026T3; contr: 2 trimestres nuevos o revisados hasta 2026T3; contr_est: 2 trimestres nuevos o revisados hasta 2026T3; contr_ett: 2 trimestres nuevos o revisados hasta 2026T3; llocs: 2 trimestres bajados hasta 2026T3 (assal 2210 valores, auton 2210 valores); ocup: 2 trimestres bajados hasta 2026T2 (ocup 1326 valores, ocup_edat 2210 valores, ocup_nac 1326 valores); atur_cat: al día (2026-10); pa: 33/74 trimestres completos hasta 2026T2 (8 tocados en esta ejecución) | [43] atur: 87 trimestres nuevos o revisados hasta 2026T3; atur_est: 83 trimestres nuevos o revisados hasta 2026T3; contr: 2 trimestres nuevos o revisados hasta 2026T3; contr_est: 2 trimestres nuevos o revisados hasta 2026T3; contr_ett: 2 trimestres nuevos o revisados hasta 2026T3; llocs: 2 trimestres bajados hasta 2026T3 (assal 1840 valores, auton 1840 valores); ocup: 2 trimestres bajados hasta 2025T3 (ocup 1104 valores, ocup_edat 1840 valores, ocup_nac 1104 valores); atur_cat: al día (2026-10); pa: 13/60 trimestres completos hasta 2022T4 (4 tocados en esta ejecución)
+2020: 947 municipios, parque del ámbito 5651996, Cataluña 5651996, España 36656957
+2021: 947 municipios, parque del ámbito 5624611, Cataluña 5624611, España 37046864
+2022: 947 municipios, parque del ámbito 5626952, Cataluña 5626952, España 37510944
+2023: 947 municipios, parque del ámbito 5643692, Cataluña 5643692, España 37890861
+2024: 947 municipios, parque del ámbito 5597285, Cataluña 5597285, España 37862492
+2025: 947 municipios, parque del ámbito 5698722, Cataluña 5698722, España 38641163
+2026: todavía no publicado
 ```
