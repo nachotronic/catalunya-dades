@@ -1,11 +1,8 @@
-https://api.gbif.org/v1/occurrence/search?kingdomKey=6&limit=0&gadmGid=ESP.6_1&hasCoordinate=true&hasGeospatialIssue=false&coordinateUncertaintyInMeters=0,750&facet=datasetKey&facetLimit=8
-https://api.gbif.org/v1/occurrence/search?kingdomKey=6&limit=0&gadmGid=ESP.6_1&hasCoordinate=true&hasGeospatialIssue=false&coordinateUncertaintyInMeters=751,1500&facet=datasetKey&facetLimit=8
-https://api.gbif.org/v1/occurrence/search?kingdomKey=6&limit=0&gadmGid=ESP.6_1&hasCoordinate=true&hasGeospatialIssue=false&coordinateUncertaintyInMeters=1501,7500&facet=datasetKey&facetLimit=8
-https://api.gbif.org/v1/occurrence/search?kingdomKey=6&limit=0&gadmGid=ESP.6_1&hasCoordinate=true&hasGeospatialIssue=false&coordinateUncertaintyInMeters=7501,15000&facet=datasetKey&facetLimit=8
-https://api.gbif.org/v1/occurrence/search?kingdomKey=6&limit=0&gadmGid=ESP.6_1&hasCoordinate=true&hasGeospatialIssue=false&coordinateUncertaintyInMeters=15001,*&facet=datasetKey&facetLimit=8
-https://api.gbif.org/v1/occurrence/search?kingdomKey=6&limit=0&gadmGid=ESP.6_1&hasCoordinate=true&hasGeospatialIssue=false&coordinateUncertaintyInMeters=0,*
-https://api.gbif.org/v1/occurrence/search?kingdomKey=6&limit=1&gadmGid=ESP.6_1&datasetKey=a4b7c71e-fc73-434e-a008-d63c222179d0&coordinateUncertaintyInMeters=0,*
-https://api.gbif.org/v1/occurrence/search?kingdomKey=6&limit=0&gadmGid=ESP.6_1&datasetKey=a4b7c71e-fc73-434e-a008-d63c222179d0&facet=decimalLatitude&facetLimit=5
-https://api.gbif.org/v1/occurrence/search?kingdomKey=6&limit=0&gadmGid=ESP.6_1&facet=taxonRank&facet=occurrenceStatus
-https://api.gbif.org/v1/species/search?datasetKey=c7873d63-4c63-419f-8d84-a7a6cb29c5e8&kingdom=Plantae&limit=2
-https://api.gbif.org/v1/species/search?datasetKey=c7873d63-4c63-419f-8d84-a7a6cb29c5e8&limit=0&facet=kingdomKey&facet=threat
+https://www.dipta.cat/mercuri/menu_ini.asp
+https://www.dipta.cat/mercuri/menu_mun.asp
+https://www.dipta.cat/mercuri/atur/aturperiodes.asp?IdMenu=03050602&agrupat=9
+POST https://www.dipta.cat/mercuri/atur/aturperiodes.asp IdMenu=03050602&any1=2025&MTSA1=15&agrupat=9&any2=2026&MTSA2=15&mun_ambit=1&boton=Actualitza
+https://www.dipta.cat/mercuri/atur/aturEpe.asp?IdMenu=030500
+POST https://www.dipta.cat/mercuri/atur/aturepe.asp IdMenu=030500&mun_ambit=43001Aiguamúrcia&any=2025&trimestre=2&dades=0&boton=Actualitzar
+https://www.ddgi.cat/xifra/atur/aturEpe.asp?IdMenu=030600
+POST https://www.ddgi.cat/xifra/atur/aturepe.asp IdMenu=030600&mun_ambit=17001Agullana&any=2025&trimestre=2&dades=0&boton=Actualitzar
