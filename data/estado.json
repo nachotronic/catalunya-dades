@@ -118,6 +118,13 @@
   "durada": 139,
   "resum": "certificados: 1165695 únicos, 98% con sección, hasta 2026-11-28\nrecarga: 2357 puntos\ncobertura: Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%hogar: 947 municipios, 27 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); Cobertura_BA_España_2021-2025_MUN_PROV_CCAA_Nacional_datosgob_DEF.xlsx/Municipio_%viviendas: 947 municipios, 42 columnas (4G, 5G, 5G-Banda 3,5GHz, Cob. 100Mbps, Cob. 100Mbps condiciones máxima demanda, Cob. 1Gbps descarga condiciones máxima demanda, Cob. 30Mbps, Cob. 30Mbps condiciones máxima demanda, FTTH, HFC, Inalámbrico fijo); cobertura_ba_espana_2013-2020_esp_mun_prov_ccaa_nacional_datosgob.xlsx/Municipio: 947 municipios, 106 columnas (ADSL 10Mbps, ADSL 2Mbps, Cob. 100Mbps, Cob. 10Mbps, Cob. 2Mbps, Cob. 30Mbps, Cob. 30Mbps criterio A.E., FTTH, HFC, HSPA, Inal. 2Mbps, Inal. 30Mbps, Inal. 30Mbps criterio A.E., LTE, VDSL 30Mbps)"
  },
+ "gbif": {
+  "estat": "avís",
+  "intent": "2026-12-03T12:35:21Z",
+  "ok": null,
+  "durada": 2992,
+  "resum": "municipios: 947, 506731 registros precisos (≤1000 m), 0 con la lista de especies cortada\nsecciones: 5116, 370812 registros precisos (≤100 m)\námbito: 3672784 registros, 1000 especies; precisos 505358\nnombres: 618 especies, 352 con nombre en catalán, 411 en castellano\nERROR en 1 polígonos: 0812104005: HTTPError 429 Client Error: Too Many Requests for url: https://api.gbif.org/v1/occurrence/search?kingdomKey=6&"
+ },
  "generalitat": {
   "estat": "ok",
   "intent": "2026-12-01T18:59:15Z",
