@@ -13,6 +13,20 @@
   "durada": 1305,
   "resum": "952 ámbitos, meses 2012-03-2026-10, 0 errores"
  },
+ "aigua": {
+  "estat": "ok",
+  "intent": "2026-12-03T11:49:19Z",
+  "ok": "2026-12-03T11:49:19Z",
+  "durada": 3,
+  "resum": "9471 files, 222 municipis de Girona, anys 2017-2026"
+ },
+ "aigua_bany": {
+  "estat": "ok",
+  "intent": "2026-12-03T11:46:25Z",
+  "ok": "2026-12-03T11:46:25Z",
+  "durada": 174,
+  "resum": "253 zones de bany a Catalunya, 253 a l'àmbit (13 interiors); classificació 2007-2026 (4620 files); 12906 mostres a l'àmbit"
+ },
  "cadastre": {
   "estat": "ok",
   "intent": "2026-12-02T15:08:00Z",
@@ -83,6 +97,13 @@
   "durada": 80,
   "resum": "A20101: 171636 filas de votos, participación {'SE': 5020, 'MU': 950, 'CA': 1}\nM20111: 64303 filas de votos, participación {'SE': 5019, 'MU': 947, 'CA': 1}\nG20111: 75863 filas de votos, participación {'SE': 5025, 'MU': 951, 'CA': 1}\nA20121: 96034 filas de votos, participación {'SE': 5050, 'MU': 951, 'CA': 1}\nE20141: 234156 filas de votos, participación {'SE': 5052, 'MU': 951, 'CA': 1}\nM20151: 58453 filas de votos, participación {'SE': 5051, 'MU': 947, 'CA': 1}\nA20151: 56894 filas de votos, participación {'SE': 5052, 'MU': 951, 'CA': 1}\nG20151: 67394 filas de votos, participación {'SE': 5052, 'MU': 951, 'CA': 1}\nG20161: 55394 filas de votos, participación {'SE': 5050, 'MU': 951, 'CA': 1}\nA20171: 61405 filas de votos, participación {'SE': 5051, 'MU': 951, 'CA': 1}\nG20191: 83733 filas de votos, participación {'SE': 5075, 'MU': 951, 'CA': 1}\nM20191: 63566 filas de votos, participación {'SE': 5061, 'MU': 947, 'CA': 1}\nE20191: 192544 filas de votos, participación {'SE': 5065, 'MU': 951, 'CA': 1}\nG20192: 92084 filas de votos, participación {'SE': 5066, 'MU': 951, 'CA': 1}\nA20211: 96908 filas de votos, participación {'SE': 5087, 'MU': 951, 'CA': 1}\nM20231: 64250 filas de votos, participación {'SE': 5115, 'MU': 947, 'CA': 1}\nG20231: 74932 filas de votos, participación {'SE': 5119, 'MU': 951, 'CA': 1}\nA20241: 97248 filas de votos, participación {'SE': 5121, 'MU': 951, 'CA': 1}\nE20241: 206890 filas de votos, participación {'SE': 5133, 'MU': 951, 'CA': 1}"
  },
+ "emergencies": {
+  "estat": "ok",
+  "intent": "2026-12-03T09:39:02Z",
+  "ok": "2026-12-03T09:39:02Z",
+  "durada": 30,
+  "resum": "entral': 172, 'Girona': 208, 'Lleida': 147, 'Tarragona': 132, \"Terres de l'Ebre\": 52}\n40 áreas básicas de Agents Rurals en la provincia: Alt Urgell, Alta Ribagorça, Cerdanya, Pallars Jussà, Pallars Sobirà, Alt Penedès, Baix Llobregat, Barcelonès, Garraf, Maresme, Vallès Occidental, Vallès Oriental, Anoia, Bages - Moianès, Berguedà, Osona - Lluçanès, Solsonès, Alt Empordà, Baix Empordà, Garrotxa, Gironès, Pla de l'Estany, Ripollès, Selva, Garrigues, Noguera, Pla d'Urgell, Segarra, Segrià, Urgell, Alt Camp, Baix Camp, Baix Penedès, Conca de Barberà, Priorat, Tarragonès, Baix Ebre, Montsià, Ribera d'Ebre, Terra Alta; municipios sin área: ['25025', '25031', '25045', '25057', '25059', '25063', '25121', '25243', '25247']\nactuaciones Bombers: 88805 filas; códigos de ejemplo ['08223', '08200', '25023']; grupos ['activitat no urgent', 'altres urgents', 'assistència tècnica', 'dispositiu preventiu', 'fuites perilloses', 'incendi urbà', 'incendi vegetació', 'mobilitat', 'pràctiques', 'salvaments', 'simulacres', 'suport tècnic']\nactuaciones Bombers mensuales (ámbito): 366851 filas, último mes 2026-08\naños: 2023 2023-01-01→2023-12-26 (81796); 2024 2024-01-01→2024-12-31 (65153); 2025 2025-01-01→2025-12-29 (67948); 2026 2026-01-01→2026-08-17 (62536)\nincendios forestales: 8010 (2011-2025); códigos de ejemplo ['431299', '430483', '170545']; columnas ['data_incendi', 'codi_comarca', 'comarca', 'codi_municipi', 'termemunic', 'haarbrades', 'hanoarbrad', 'hanoforest', 'haforestal', 'font', 'any']"
+ },
  "emex": {
   "estat": "ok",
   "intent": "2026-12-01T15:59:07Z",
@@ -111,12 +132,33 @@
   "durada": 53,
   "resum": "5117 secciones, 947 municipios (CRS origen EPSG:25830)\n1394251 de 1394514 edificios asignados a 5117 secciones"
  },
+ "inundacio": {
+  "estat": "ok",
+  "intent": "2026-12-03T09:56:58Z",
+  "ok": "2026-12-03T09:56:58Z",
+  "durada": 6568,
+  "resum": "5117 secciones, 947 municipios; t10: 10583 polígonos, 49318 viv; t100: 30386 polígonos, 186251 viv; t500: 45805 polígonos, 316503 viv; zfp: 8393 polígonos, 49161 viv; geo: 3525 polígonos, 209744 viv; gloria: 3069 viv; arpsi: 15 cuencas, 44 pluviales; históricas: 66 municipios"
+ },
+ "liquidacions": {
+  "estat": "ok",
+  "intent": "2026-12-03T11:49:23Z",
+  "ok": "2026-12-03T11:49:23Z",
+  "durada": 2616,
+  "resum": "anys 2010-2025 (avanç); 849 ajuntaments el 2025, 752 amb taxa d'escombraries"
+ },
  "llistes_espera": {
   "estat": "ok",
   "intent": "2026-12-02T16:45:36Z",
   "ok": "2026-12-02T16:45:36Z",
   "durada": 223,
   "resum": "quirurgiques: 94 mesos baixats, últim 2026-10\nexternes: 94 mesos baixats, últim 2026-10\ndiagnostiques: 94 mesos baixats, últim 2026-10"
+ },
+ "medi_ambient": {
+  "estat": "ok",
+  "intent": "2026-12-03T09:39:32Z",
+  "ok": "2026-12-03T09:39:32Z",
+  "durada": 969,
+  "resum": "aire: 128 estaciones (75 activas), 6938 filas anuales, hasta 2026-12-03\nmeteo: 245 estaciones, 1988-2026, 20751 filas anuales\naigua: embalses 2000-01-01-2026-12-02 (29497 filas), sequía 634 municipios (último cambio 2025-05-16), consumo 2012-2025, 597 playas\nzvn: 71 polígonos de lpk-Zonas_Vulnerables_dic2024.zip, 700 municipios tocan; n2000: 174 polígonos de n2000_2025_shp.zip, 702 municipios tocan; enp: 295 polígonos de Enp2025_shp.zip, 730 municipios tocan"
  },
  "mitma": {
   "estat": "ok",
@@ -152,6 +194,13 @@
   "ok": "2026-12-01T19:02:19Z",
   "durada": 15,
   "resum": "437457 filas, 947 municipios, años 2011-2025"
+ },
+ "risc_incendi": {
+  "estat": "ok",
+  "intent": "2026-12-03T09:55:46Z",
+  "ok": "2026-12-03T09:55:46Z",
+  "durada": 72,
+  "resum": "t16(3): np.int64(149873), np.int16(4): np.int64(212445), np.int16(5): np.int64(380606), np.int16(6): np.int64(366393), np.int16(7): np.int64(327059), np.int16(8): np.int64(157788), np.int16(9): np.int64(96143), np.int16(10): np.int64(116148)}\ninterfaz: 3,725,692 viviendas en 1,118,702 edificios; 598,061 a ≤100 m del bosque (16.1%), 114,661 dentro, 2,509,805 a ≤500 m; edificios sin sección: 230\nDecret 64/1995: 946 municipios de la provincia, 565 de alto riesgo\nPPP: 34 perímetros en la provincia (B1 Montserrat, B10 Moianès-Lluçanès, B2 Sant Llorenç de Munt-Cingles del Bertí, B3 Serres del Montnegre i Corredor, B4 Conreria-Sant Mateu-Céllecs, B5 Serra de Collserola, B6 Muntanyes de l'Ordal, B7 Massís del Garraf, B8 Jorba-Rubió-Rajadell, B9 Castelladral-Montmajor-Viver-Serrateix, BG1 Massís del Montseny, BL1 Pinós-el Miracle-Castelltallat-Cardona, BT1 Ancosa-Montagut-Miralles-Queralt, BT2 el Montmell-Pontons-Mediona, E1 Berrús-la Fatarella-Riba-roja, E2 Serres de Pàndols i Cavalls, E3 Ports de Tortosa-Besseit, E4 Serres de Cardó-Boix, E5 Serra del Montsià, ET1 Priorat-Serra del Montsant, ET2 Tivissa-Vandellòs-Llaberia-Pradell, G1 Massís de l'Albera, G2 Cap de Creus, G3 el Montgrí-Muntanya Gran, G4 les Gavarres, G5 Muntanyes de Begur, G6 Massís de Cadiretes, L1 Montsec d'Ares, L2 Montsec de Rúbies-Sant Mamet, L3 Rialb-Serra d'Aubenç, L4 Biosca-Bassella-Pinell de Solsonès, L5 Alt Solsonès, L6 Montclús-Serra Llarga, T3 Muntanyes de Prades-Bosc de Poblet); 433 municipios tocan alguno"
  },
  "salut": {
   "estat": "avís",
@@ -194,5 +243,12 @@
   "ok": "2026-12-03T01:55:56Z",
   "durada": 8536,
   "resum": "[17] atur: 2 trimestres nuevos o revisados hasta 2026T3; atur_est: 2 trimestres nuevos o revisados hasta 2026T3; contr: 2 trimestres nuevos o revisados hasta 2026T3; contr_est: 2 trimestres nuevos o revisados hasta 2026T3; contr_ett: 2 trimestres nuevos o revisados hasta 2026T3; llocs: 2 trimestres bajados hasta 2026T3 (assal 2210 valores, auton 2210 valores); ocup: 2 trimestres bajados hasta 2026T2 (ocup 1326 valores, ocup_edat 2210 valores, ocup_nac 1326 valores); atur_cat: al día (2026-10); pa: 33/74 trimestres completos hasta 2026T2 (8 tocados en esta ejecución) | [43] atur: 87 trimestres nuevos o revisados hasta 2026T3; atur_est: 83 trimestres nuevos o revisados hasta 2026T3; contr: 2 trimestres nuevos o revisados hasta 2026T3; contr_est: 2 trimestres nuevos o revisados hasta 2026T3; contr_ett: 2 trimestres nuevos o revisados hasta 2026T3; llocs: 2 trimestres bajados hasta 2026T3 (assal 1840 valores, auton 1840 valores); ocup: 2 trimestres bajados hasta 2025T3 (ocup 1104 valores, ocup_edat 1840 valores, ocup_nac 1104 valores); atur_cat: al día (2026-10); pa: 13/60 trimestres completos hasta 2022T4 (4 tocados en esta ejecución)"
+ },
+ "zqa": {
+  "estat": "ok",
+  "intent": "2026-12-03T09:55:41Z",
+  "ok": "2026-12-03T09:55:41Z",
+  "durada": 5,
+  "resum": "WFS 14 zonas, 14 con nombre; ZQA: 947 municipios en 14 zonas; ámbito 938 ({'Terres de Ponent': 147, 'Comarques de Girona': 117, 'Catalunya Central': 114, 'Empordà': 85, \"Terres de l'Ebre\": 80, 'Pirineu Oriental': 74, 'Penedès - Garraf': 70, 'Vallès - Baix Llobregat': 62, 'Camp de Tarragona': 49, 'Plana de Vic': 38, 'Maresme': 33, 'Prepirineu': 26, 'Pirineu Occidental': 24, 'Àrea de Barcelona': 19}); faltan 9 ['25025', '25031', '25045', '25057', '25059', '25063', '25121', '25243', '25247']"
  }
 }

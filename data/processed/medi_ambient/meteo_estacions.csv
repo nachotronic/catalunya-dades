@@ -1,0 +1,246 @@
+codi_estacio,nom_estacio,nom_municipi,codi_municipi,nom_comarca,altitud,latitud,longitud,data_inici,data_fi,nom_estat_ema
+WJ,el Masroig,El Masroig,430825,Priorat,143,41.1223,0.72182,2000-06-20T00:00:00.000,,Operativa
+YP,Palafrugell,Palafrugell,171175,Baix Empordà,35,41.90694,3.16073,2021-12-02T00:00:00.000,,Operativa
+ZB,Salòria (2.451 m),Alins,250175,Pallars Sobirà,2451,42.51939,1.36597,2004-09-30T00:00:00.000,,Operativa
+X2,Barcelona - Zoo,Barcelona,80193,Barcelonès,7,41.38943,2.18847,2006-09-22T00:00:00.000,2024-10-03T00:00:00.000,Desmantellada
+YL,Riudecanyes,Riudecanyes,431270,Baix Camp,171,41.12267,0.96958,2019-02-06T00:00:00.000,,Operativa
+UP,Cabrils,Cabrils,80305,Maresme,81,41.51773,2.37702,1995-11-27T00:00:00.000,,Operativa
+VQ,Constantí,Constantí,430477,Tarragonès,113,41.1713,1.16774,1990-05-29T00:00:00.000,,Operativa
+DO,Castell d'Aro,"Castell d'Aro, Platja d'Aro i s'Agaró",170486,Baix Empordà,14,41.80855,3.03241,2001-05-10T00:00:00.000,,Operativa
+Y6,Tivissa,Tivissa,431508,Ribera d'Ebre,317,41.04342,0.74029,2015-03-26T00:00:00.000,,Operativa
+UQ,Dosrius - PN Montnegre Corredor,Dosrius,80752,Maresme,462,41.61991,2.44532,1996-08-09T00:00:00.000,,Operativa
+YG,Tírvia,Tírvia,252213,Pallars Sobirà,955,42.51881,1.24244,2018-01-11T00:00:00.000,,Operativa
+WG,Algerri,Algerri,250156,Noguera,301,41.80106,0.64801,2000-12-13T00:00:00.000,,Operativa
+WE,Vilanova del Vallès,Vilanova del Vallès,89024,Vallès Oriental,126,41.5444,2.30014,2000-07-05T00:00:00.000,2025-05-05T00:00:00.000,Desmantellada
+UN,Cassà de la Selva,Cassà de la Selva,170448,Gironès,178,41.87448,2.92695,1993-03-08T00:00:00.000,,Operativa
+WD,Batea - Granja de Pere el Sec,Batea,430228,Terra Alta,382,41.08671,0.31884,1999-12-23T00:00:00.000,2025-07-31T00:00:00.000,Desmantellada
+UO,Fornells de la Selva,Fornells de la Selva,170736,Gironès,97,41.91461,2.82071,1998-11-10T00:00:00.000,,Operativa
+KP,Fogars de la Selva,Fogars de la Selva,80826,Selva,42,41.73892,2.69438,1996-01-05T00:00:00.000,,Operativa
+Z3,Malniu (2.229 m),Meranges,170998,Cerdanya,2229,42.46605,1.7785,1999-11-03T00:00:00.000,,Operativa
+WW,Artés,Artés,80109,Bages,287,41.79424,1.93683,2006-02-16T00:00:00.000,,Operativa
+MR,Pantà de Siurana,Cornudella de Montsant,430496,Priorat,503,41.2508,0.91063,2010-11-08T00:00:00.000,,Operativa
+XW,Lleida - la Bordeta,Lleida,251207,Segrià,165,41.59822,0.64855,2013-07-24T00:00:00.000,2018-10-17T00:00:00.000,Desmantellada
+D2,Vacarisses,Vacarisses,82917,Vallès Occidental,343,41.59251,1.91499,1996-02-15T00:00:00.000,,Operativa
+V6,Viladrau - Aigües de Viladrau,Arbúcies,170097,Selva,871,41.84256,2.42636,1995-10-03T00:00:00.000,2005-03-29T00:00:00.000,Desmantellada
+M6,Sant Joan de les Abadesses,Sant Joan de les Abadesses,171674,Ripollès,736,42.22187,2.24267,1996-01-13T00:00:00.000,,Operativa
+CH,Falset - Escola,Falset,430555,Priorat,350,41.15076,0.82357,1995-12-01T00:00:00.000,2005-07-05T00:00:00.000,Desmantellada
+WQ,Montsec d'Ares (1.571 m),Sant Esteve de la Sarga,251961,Pallars Jussà,1571,42.0513,0.72952,2003-06-17T00:00:00.000,,Operativa
+X8,Barcelona - Zona Universitària,Barcelona,80193,Barcelonès,82,41.37922,2.10537,2008-04-17T00:00:00.000,,Operativa
+YS,Cabanes,Cabanes,170307,Alt Empordà,35,42.32038,2.956401,2024-05-13T00:00:00.000,,Operativa
+CJ,Organyà,Organyà,251556,Alt Urgell,568,42.21622,1.33133,1996-01-16T00:00:00.000,,Operativa
+D3,Vallirana,Vallirana,82956,Baix Llobregat,255,41.38199,1.93565,1995-10-28T00:00:00.000,,Operativa
+U1,Cabanes - Mas de la Rajoleria,Cabanes,170307,Alt Empordà,31,42.30648,2.95481,1991-06-11T00:00:00.000,2024-05-10T00:00:00.000,Desmantellada
+US,les Cases d'Alcanar,Alcanar,430043,Montsià,25,40.55788,0.52329,1991-05-06T00:00:00.000,,Operativa
+VE,Aitona,Aitona,250387,Segrià,97,41.48692,0.46058,1998-03-12T00:00:00.000,2022-04-12T00:00:00.000,Desmantellada
+WR,Torroja del Priorat,Torroja del Priorat,431541,Priorat,301,41.21629,0.79745,2003-11-27T00:00:00.000,,Operativa
+X9,Caldes de Montbui,Caldes de Montbui,80333,Vallès Oriental,177,41.61264,2.1683,2007-03-08T00:00:00.000,,Operativa
+MQ,Cardona,Cardona,80478,Bages,402,41.92044,1.69586,2003-01-16T00:00:00.000,,Operativa
+U3,Sant Martí Sarroca,Sant Martí Sarroca,82270,Alt Penedès,257,41.37492,1.6303,1997-05-24T00:00:00.000,,Operativa
+AN,Barcelona - Av. Lluís Companys,Barcelona,80193,Barcelonès,7.5,41.39004,2.18091,1992-05-11T00:00:00.000,2002-10-29T00:00:00.000,Desmantellada
+WX,Camarasa,Camarasa,250621,Noguera,669,41.9178,0.88175,2006-03-07T00:00:00.000,,Operativa
+CL,Sant Salvador de Guardiola,Sant Salvador de Guardiola,80983,Bages,347,41.67403,1.76797,1996-02-02T00:00:00.000,,Operativa
+VO,Lladurs,Lladurs,251240,Solsonès,786,42.08745,1.42792,1998-05-05T00:00:00.000,,Operativa
+H1,Òdena,Òdena,81430,Anoia,333,41.5864,1.65308,1999-05-31T00:00:00.000,,Operativa
+UR,Malgrat de Mar - Cooperativa,Malgrat de Mar,81108,Maresme,2,41.64908,2.75209,1990-01-09T00:00:00.000,2005-05-04T00:00:00.000,Desmantellada
+UH,el Montmell,El Montmell,430901,Baix Penedès,547,41.34172,1.48769,1995-07-13T00:00:00.000,,Operativa
+XO,Vic,Vic,82981,Osona,500,41.93498,2.23984,2011-12-22T00:00:00.000,,Operativa
+DE,Botarell,Botarell,430332,Baix Camp,231,41.15404,0.99772,1998-01-16T00:00:00.000,2007-01-16T00:00:00.000,Desmantellada
+VA,Ascó,Ascó,430192,Ribera d'Ebre,258,41.1964,0.51101,1998-06-15T00:00:00.000,,Operativa
+YT,Bonabé (1.691 m),Alt Àneu,250241,Pallars Sobirà,1691,42.75094,1.07527,2024-09-19T00:00:00.000,,Operativa
+W3,Ventalló,Ventalló,172109,Alt Empordà,4,42.15006,3.06494,2000-03-14T00:00:00.000,2015-01-12T00:00:00.000,Desmantellada
+VW,Caldes de Montbui - Torre Marimon,Caldes de Montbui,80333,Vallès Oriental,164.5,41.61235,2.17099,1990-12-23T00:00:00.000,2007-03-08T00:00:00.000,Desmantellada
+CM,Montmeló,Montmeló,81350,Vallès Oriental,75.2,41.54911,2.24546,1996-01-23T00:00:00.000,2006-03-22T00:00:00.000,Desmantellada
+Z1,Bonaigua (2.262 m),Alt Àneu,250241,Pallars Sobirà,2262,42.64691,0.98486,1997-11-06T00:00:00.000,,Operativa
+ZC,Ulldeter (2.413 m),Setcases,171925,Ripollès,2413,42.42102,2.24593,2011-09-28T00:00:00.000,,Operativa
+VI,Lleida,Lleida,251207,Segrià,190,41.62918,0.59622,1990-03-30T00:00:00.000,2000-06-15T00:00:00.000,Desmantellada
+V5,Perafita,Perafita,81607,Lluçanès,777,42.03947,2.11993,1995-07-03T00:00:00.000,,Operativa
+UE,Torroella de Montgrí,Torroella de Montgrí,171997,Baix Empordà,4,42.02306,3.15719,1999-06-09T00:00:00.000,,Operativa
+CW,l'Espluga de Francolí,L'Espluga de Francolí,430542,Conca de Barberà,446,41.39242,1.09895,1996-02-23T00:00:00.000,,Operativa
+WT,Malgrat de Mar,Malgrat de Mar,81108,Maresme,3,41.64706,2.75659,2005-05-04T00:00:00.000,,Operativa
+XM,els Alamús,Els Alamús,250045,Segrià,231,41.59514,0.73515,2011-06-22T00:00:00.000,,Operativa
+YQ,Port de Barcelona - ZAL Prat,El Prat de Llobregat,81691,Baix Llobregat,5,41.31928,2.1372,2021-12-02T00:00:00.000,,Operativa
+Z2,Boí (2.537 m),La Vall de Boí,250432,Alta Ribagorça,2537,42.46603,0.88403,1998-11-13T00:00:00.000,,Operativa
+CZ,Ulldemolins - Zona Esportiva,Ulldemolins,431573,Priorat,631,41.3191,0.87868,1996-03-04T00:00:00.000,2008-04-15T00:00:00.000,Desmantellada
+DG,Núria (1.971 m),Queralbs,170433,Ripollès,1971,42.39848,2.15517,1998-05-15T00:00:00.000,,Operativa
+MW,Navès,Navès,251462,Solsonès,549,42.00707,1.65239,2010-03-22T00:00:00.000,,Operativa
+CN,Guardiola de Berguedà - Escola,Guardiola de Berguedà,80996,Berguedà,719.8,42.22903,1.87672,1996-02-20T00:00:00.000,2005-03-21T00:00:00.000,Desmantellada
+XT,Solsona,Solsona,252075,Solsonès,692,41.98762,1.51159,2012-07-12T00:00:00.000,,Operativa
+DN,Anglès,Anglès,170084,Selva,151,41.96093,2.6311,2001-05-10T00:00:00.000,,Operativa
+Z6,Sasseuva (2.226 m),Arres,250313,Val d'Aran,2226,42.77011,0.73198,2001-09-20T00:00:00.000,,Operativa
+CS,Viladrau - centre,Viladrau,172207,Osona,777,41.84502,2.3881,1995-12-05T00:00:00.000,2004-06-08T00:00:00.000,Desmantellada
+YO,Sant Sadurní d'Anoia,Sant Sadurní d'Anoia,82401,Alt Penedès,155,41.4353,1.79322,2021-05-07T00:00:00.000,,Operativa
+VJ,Lleida - pla de Lleida,Lleida,251207,Segrià,161,41.59957,0.6478,1997-09-16T00:00:00.000,2013-07-24T00:00:00.000,Desmantellada
+DK,Torredembarra,Torredembarra,431536,Tarragonès,2,41.14675,1.41843,1999-11-24T00:00:00.000,,Operativa
+U7,Aldover,Aldover,430069,Baix Ebre,53,40.85936,0.50525,1994-12-31T00:00:00.000,,Operativa
+YM,Granollers,Granollers,80961,Vallès Oriental,211,41.60929,2.29847,2019-09-17T00:00:00.000,,Operativa
+XK,Puig Sesolles (1.666 m),Fogars de Montclús,80811,Vallès Oriental,1666,41.77362,2.43774,2010-09-22T00:00:00.000,,Operativa
+WM,Santuari de Queralt,Berga,80229,Berguedà,1169,42.10736,1.8267,2002-01-23T00:00:00.000,,Operativa
+DF,la Bisbal d'Empordà,La Bisbal d'Empordà,170221,Baix Empordà,30,41.97752,3.03551,1998-03-25T00:00:00.000,,Operativa
+XY,Alcarràs,Alcarràs,250117,Segrià,125,41.56505,0.55029,2013-07-31T00:00:00.000,,Operativa
+YD,les Borges Blanques,Les Borges Blanques,250582,Garrigues,283,41.51124,0.8561,2017-01-25T00:00:00.000,,Operativa
+WB,Albesa,Albesa,250083,Noguera,268,41.76034,0.67022,1999-06-21T00:00:00.000,,Operativa
+XH,Sort,Sort,252094,Pallars Sobirà,677,42.40537,1.12997,2009-07-31T00:00:00.000,,Operativa
+VP,Pinós,Pinós,251673,Solsonès,660,41.80483,1.53853,1995-07-03T00:00:00.000,,Operativa
+XQ,Tremp,Tremp,252347,Pallars Jussà,474,42.16255,0.88811,2012-10-22T00:00:00.000,,Operativa
+WP,Canaletes,Mediona,81228,Alt Penedès,325,41.48518,1.69341,2002-05-17T00:00:00.000,,Operativa
+U5,Prades - los Hortals,Prades,431166,Baix Camp,969,41.31349,0.99611,1995-12-12T00:00:00.000,2013-01-31T00:00:00.000,Desmantellada
+XX,Anglesola - Tornabous,Anglesola,250273,Urgell,292,41.68834,1.04477,2013-08-06T00:00:00.000,,Operativa
+XS,Santa Coloma de Farners,Santa Coloma de Farners,171805,Selva,165,41.86491,2.66444,2013-03-26T00:00:00.000,,Operativa
+DI,Font-rubí,Font-rubí,80850,Alt Penedès,414,41.4329,1.62386,1998-07-16T00:00:00.000,,Operativa
+UX,Ulldecona - els Valentins,Ulldecona,431567,Montsià,211,40.62653,0.3711,1990-11-15T00:00:00.000,,Operativa
+W6,Riudoms,Riudoms,431299,Baix Camp,158,41.13738,1.0187,1999-10-19T00:00:00.000,2019-02-06T00:00:00.000,Desmantellada
+DD,Vilassar de Mar,Vilassar de Mar,82191,Maresme,44.5,41.51175,2.38674,1998-05-04T00:00:00.000,2015-01-16T00:00:00.000,Desmantellada
+Y7,Port de Barcelona - Bocana Sud,El Prat de Llobregat,81691,Baix Llobregat,3,41.31726,2.16539,2015-04-08T00:00:00.000,,Operativa
+CR,la Quar,La Quar,81770,Berguedà,872,42.08032,1.96244,1996-03-13T00:00:00.000,,Operativa
+WU,Badalona - Museu,Badalona,80155,Barcelonès,42,41.45215,2.24757,2005-09-21T00:00:00.000,,Operativa
+D8,Horta de Sant Joan,Horta de Sant Joan,430712,Terra Alta,517,40.95134,0.30563,1998-01-28T00:00:00.000,,Operativa
+CG,Molló - Fabert,Molló,171077,Ripollès,1405,42.37718,2.41452,1996-06-06T00:00:00.000,,Operativa
+CB,les Llosses,Les Llosses,170963,Ripollès,700,42.15085,2.19914,1995-11-30T00:00:00.000,2003-06-02T00:00:00.000,Desmantellada
+WL,Sant Martí de Riucorb,Sant Martí de Riucorb,259025,Urgell,414,41.57236,1.0882,2002-02-05T00:00:00.000,,Operativa
+C8,Cervera,Cervera,250729,Segarra,556,41.67556,1.2961,1995-10-27T00:00:00.000,,Operativa
+W4,Vilafranca del Penedès - la Granada,Vilafranca del Penedès,83054,Alt Penedès,240,41.36619,1.72859,1999-12-25T00:00:00.000,,Operativa
+W2,Torroella de Fluvià,Torroella de Fluvià,171984,Alt Empordà,7,42.18259,3.05783,2000-03-14T00:00:00.000,2014-04-08T00:00:00.000,Desmantellada
+V7,Embassament de Sau,Vilanova de Sau,83036,Osona,435,41.97554,2.39837,1997-05-20T00:00:00.000,2006-05-02T00:00:00.000,Desmantellada
+UM,la Granadella,La Granadella,251018,Garrigues,507,41.35991,0.66789,1992-01-30T00:00:00.000,,Operativa
+D1,Margalef,Margalef,430751,Priorat,404,41.28522,0.75387,1996-01-14T00:00:00.000,,Operativa
+XZ,Torroella de Fluvià,Torroella de Fluvià,171984,Alt Empordà,7,42.18138,3.06207,2014-04-08T00:00:00.000,2026-10-22T00:00:00.000,Desmantellada
+DB,el Perelló,El Perelló,431042,Baix Ebre,180,40.87289,0.71577,1998-02-05T00:00:00.000,,Operativa
+WS,Viladrau,Viladrau,172207,Osona,956,41.84008,2.41877,2005-03-17T00:00:00.000,,Operativa
+VB,Benissanet,Benissanet,430265,Ribera d'Ebre,34,41.06303,0.6355,1993-07-14T00:00:00.000,,Operativa
+YK,Terrassa,Terrassa,82798,Vallès Occidental,314,41.55363,1.99006,2018-12-20T00:00:00.000,,Operativa
+D7,Vinebre,Vinebre,431779,Ribera d'Ebre,51,41.18498,0.59374,1998-01-22T00:00:00.000,,Operativa
+WV,Guardiola de Berguedà,Guardiola de Berguedà,80996,Berguedà,787,42.23414,1.87485,2005-11-28T00:00:00.000,,Operativa
+CP,Sant Romà d'Abella,Isona i Conca Dellà,251155,Pallars Jussà,689,42.13922,1.03894,1996-05-20T00:00:00.000,,Operativa
+WO,la Bisbal del Penedès,La Bisbal del Penedès,430287,Baix Penedès,185,41.27151,1.46717,2002-05-16T00:00:00.000,,Operativa
+D4,Roses,Roses,171523,Alt Empordà,23,42.27068,3.18147,1996-02-07T00:00:00.000,,Operativa
+WN,Montserrat - Sant Dimes,Monistrol de Montserrat,81271,Bages,918,41.59539,1.8375,2003-01-02T00:00:00.000,,Operativa
+Z4,Ulldeter (2.364 m),Setcases,171925,Ripollès,2364,42.42205,2.2524,2000-11-08T00:00:00.000,2011-09-20T00:00:00.000,Desmantellada
+V9,Miralcamp,Miralcamp,251351,Pla d'Urgell,256,41.61333,0.87608,1997-09-26T00:00:00.000,2010-02-01T00:00:00.000,Desmantellada
+WZ,Cunit,Cunit,430516,Baix Penedès,18,41.20187,1.63346,2006-06-27T00:00:00.000,,Operativa
+Y4,Alinyà,Fígols i Alinyà,259084,Alt Urgell,1161,42.17427,1.42769,2014-07-01T00:00:00.000,,Operativa
+XU,Canyelles,Canyelles,80431,Garraf,150,41.288,1.72201,2013-07-16T00:00:00.000,,Operativa
+UY,Os de Balaguer - el Monestir d'Avellanes,Os de Balaguer,251569,Noguera,577,41.87912,0.76103,1995-07-07T00:00:00.000,,Operativa
+YJ,Lleida - la Femosa,Lleida,251207,Segrià,170,41.58449,0.64217,2018-08-21T00:00:00.000,,Operativa
+C6,Castellnou de Seana,Castellnou de Seana,250680,Pla d'Urgell,264,41.65662,0.95172,1995-12-16T00:00:00.000,,Operativa
+XD,Ulldemolins,Ulldemolins,431573,Priorat,687,41.31999,0.8857,2008-04-17T00:00:00.000,,Operativa
+J5,Pantà de Darnius - Boadella,Darnius,170600,Alt Empordà,159,42.34214,2.83425,1996-01-05T00:00:00.000,,Operativa
+X6,Baldomar,Artesa de Segre,250349,Noguera,366,41.92173,1.02901,2006-10-24T00:00:00.000,,Operativa
+CT,el Pont de Suert,El Pont de Suert,251734,Alta Ribagorça,824,42.39809,0.74364,1996-02-14T00:00:00.000,,Operativa
+YC,la Pobla de Segur,La Pobla de Segur,251713,Pallars Jussà,508,42.24385,0.96801,2016-11-18T00:00:00.000,,Operativa
+UD,Serra de Daró,Serra de Daró,171910,Baix Empordà,12,42.02895,3.06227,1999-06-09T00:00:00.000,2013-06-01T00:00:00.000,Desmantellada
+W9,la Vall d'en Bas,La Vall d'en Bas,172076,Garrotxa,461,42.14557,2.4545,2000-03-16T00:00:00.000,,Operativa
+CV,la Pobla de Segur - Bombers,La Pobla de Segur,251713,Pallars Jussà,513.3,42.23939,0.96434,1995-12-22T00:00:00.000,2016-11-18T00:00:00.000,Desmantellada
+W5,Oliana,Oliana,251497,Alt Urgell,491,42.07683,1.31489,2000-06-22T00:00:00.000,,Operativa
+YX,Batea,Batea,430228,Terra Alta,403,41.08318,0.31694,2025-07-31T00:00:00.000,,Operativa
+DQ,Vila-rodona,Vila-rodona,431704,Alt Camp,286,41.30727,1.3626,2005-07-29T00:00:00.000,,Operativa
+DL,Illa de Buda,Sant Jaume d'Enveja,439023,Montsià,1,40.70717,0.83447,1999-07-14T00:00:00.000,,Operativa
+ZE,el Port del Comte (2.288 m),La Coma i la Pedra,251636,Solsonès,2288,42.19084,1.53213,2023-09-21T00:00:00.000,,Operativa
+VH,Gimenells,Gimenells i el Pla de la Font,259123,Segrià,260,41.65825,0.3932,1996-12-10T00:00:00.000,,Operativa
+VK,Raimat,Lleida,251207,Segrià,286,41.68325,0.44871,1988-08-31T00:00:00.000,,Operativa
+VY,Nulles,Nulles,430982,Alt Camp,239,41.25095,1.29863,2000-09-18T00:00:00.000,,Operativa
+U9,l'Aldea,L'Aldea,439044,Baix Ebre,64,40.76946,0.61635,1991-06-03T00:00:00.000,,Operativa
+CD,la Seu d'Urgell - Bellestar,La Seu d'Urgell,252038,Alt Urgell,849,42.37083,1.43279,1996-01-16T00:00:00.000,,Operativa
+VS,Lac Redon (2.245 m),Vielha e Mijaran,252430,Val d'Aran,2245,42.63836,0.7789,1999-07-15T00:00:00.000,,Operativa
+VT,Cerdanyola del Vallès,Cerdanyola del Vallès,82665,Vallès Occidental,84,41.48401,2.12745,1998-05-15T00:00:00.000,2014-01-03T00:00:00.000,Desmantellada
+UA,l'Ametlla de Mar,L'Ametlla de Mar,430136,Baix Ebre,94,40.9091,0.76943,1995-08-29T00:00:00.000,,Operativa
+DJ,Banyoles,Banyoles,170157,Pla de l'Estany,178,42.11655,2.78971,1999-10-11T00:00:00.000,,Operativa
+U4,Castellnou de Bages,Castellnou de Bages,80620,Bages,507,41.83094,1.84699,1998-01-22T00:00:00.000,,Operativa
+CA,Clariana de Cardener,Clariana de Cardener,250753,Solsonès,693,41.95378,1.5851,1996-05-02T00:00:00.000,2012-07-10T00:00:00.000,Desmantellada
+UV,Mas de Barberans - Mitanplana,Mas de Barberans,430770,Montsià,205,40.71727,0.41633,1992-11-17T00:00:00.000,2011-01-03T00:00:00.000,Desmantellada
+U8,Punta del Fangar,Deltebre,439018,Baix Ebre,0,40.78653,0.74264,1992-04-30T00:00:00.000,2009-02-19T00:00:00.000,Desmantellada
+XR,Prades,Prades,431166,Baix Camp,927,41.31481,0.98161,2013-01-31T00:00:00.000,,Operativa
+CI,Sant Pau de Segúries,Sant Pau de Segúries,171772,Ripollès,853,42.25835,2.36426,1995-11-24T00:00:00.000,,Operativa
+WF,Vilablareix,Vilablareix,172155,Gironès,108,41.95425,2.77578,2001-04-11T00:00:00.000,2015-10-01T00:00:00.000,Desmantellada
+VL,Seròs - la Creu,Seròs,252043,Segrià,100,41.46014,0.40562,1998-01-05T00:00:00.000,2011-12-15T00:00:00.000,Desmantellada
+XA,la Panadella,Montmaneu,81332,Anoia,783,41.60257,1.4007,2008-12-18T00:00:00.000,,Operativa
+V4,Montesquiu,Montesquiu,81311,Osona,683,42.11479,2.21481,1998-12-02T00:00:00.000,,Operativa
+CQ,Vilanova de Meià,Vilanova de Meià,252509,Noguera,594,41.99546,1.02569,1996-04-01T00:00:00.000,,Operativa
+VV,Sant Llorenç Savall,Sant Llorenç Savall,82233,Vallès Occidental,530,41.68136,2.02655,1998-03-25T00:00:00.000,,Operativa
+VU,Rellinars,Rellinars,81799,Vallès Occidental,429,41.63285,1.91718,1998-02-18T00:00:00.000,,Operativa
+YE,Massoteres,Massoteres,251327,Segarra,512,41.79405,1.30575,2017-05-17T00:00:00.000,,Operativa
+DH,Badalona - Mas Ram,Badalona,80155,Barcelonès,126,41.47638,2.25213,1998-03-23T00:00:00.000,2005-09-08T00:00:00.000,Desmantellada
+CU,Vielha,Vielha e Mijaran,252430,Val d'Aran,1002,42.69856,0.79397,1996-02-15T00:00:00.000,2022-06-01T00:00:00.000,Desmantellada
+D5,Barcelona - Observatori Fabra,Barcelona,80193,Barcelonès,410,41.41864,2.12379,1995-11-03T00:00:00.000,,Operativa
+YU,Cantonigròs,l'Esquirol,82541,Osona,927,42.04264,2.40474,2025-02-18T00:00:00.000,,Operativa
+VD,el Canós,Els Plans de Sió,259118,Segarra,430,41.68938,1.20383,1988-10-22T00:00:00.000,,Operativa
+WI,Maials,Maials,251333,Segrià,350,41.35741,0.4809,2000-12-20T00:00:00.000,,Operativa
+DM,Girona - Bombers,Girona,170792,Gironès,90,41.96012,2.80696,2001-05-10T00:00:00.000,2010-09-15T00:00:00.000,Desmantellada
+MV,Guixers - Valls,Guixers,251116,Solsonès,845,42.13595,1.67297,2015-06-17T00:00:00.000,,Operativa
+CF,Lloret de Mar,Lloret de Mar,170950,Selva,63.3,41.72346,2.84282,1996-02-05T00:00:00.000,2003-06-16T00:00:00.000,Desmantellada
+VZ,Espolla,Espolla,170643,Alt Empordà,84,42.38443,3.00739,2000-06-07T00:00:00.000,,Operativa
+CC,Orís,Orís,81509,Osona,627,42.07397,2.20865,1995-11-15T00:00:00.000,,Operativa
+XV,Sant Cugat del Vallès - CAR,Sant Cugat del Vallès,82055,Vallès Occidental,157,41.48318,2.07947,2013-08-08T00:00:00.000,,Operativa
+XC,Castellbisbal,Castellbisbal,80543,Vallès Occidental,146,41.47892,1.97546,2008-03-18T00:00:00.000,,Operativa
+UT,Port de les Cases d'Alcanar,Alcanar,430043,Montsià,3,40.55219,0.53252,1993-08-31T00:00:00.000,2001-11-11T00:00:00.000,Desmantellada
+Z7,Espot (2.519 m),Espot,250827,Pallars Sobirà,2519,42.5341,1.05474,2002-03-01T00:00:00.000,,Operativa
+XP,Gandesa,Gandesa,430640,Terra Alta,351,41.06564,0.43006,2011-11-30T00:00:00.000,,Operativa
+XI,Mollerussa,Mollerussa,251370,Pla d'Urgell,246,41.61817,0.87182,2010-01-20T00:00:00.000,,Operativa
+CE,els Hostalets de Pierola,Els Hostalets de Pierola,81629,Anoia,318,41.53107,1.80814,1996-03-31T00:00:00.000,,Operativa
+XN,Seròs,Seròs,252043,Segrià,89,41.46373,0.42766,2011-12-15T00:00:00.000,,Operativa
+UC,Monells,"Cruïlles, Monells i Sant Sadurní de l'Heura",179011,Baix Empordà,60,41.97726,2.99705,1998-03-04T00:00:00.000,2021-06-15T00:00:00.000,Desmantellada
+YY,Viladecans - les Filipines,Viladecans,83015,Baix Llobregat,2,41.28797,2.04487,2026-02-11T00:00:00.000,,Operativa
+U2,Sant Pere Pescador,Sant Pere Pescador,171788,Alt Empordà,3,42.17716,3.0968,1989-05-01T00:00:00.000,,Operativa
+CX,Vic - 1,Vic,82981,Osona,497.8,41.93582,2.23857,1996-01-18T00:00:00.000,2003-01-01T00:00:00.000,Desmantellada
+UW,els Alfacs,La Ràpita,431362,Montsià,1,40.62725,0.6592,1994-07-06T00:00:00.000,,Operativa
+DP,Das - Aeròdrom,Das,170617,Cerdanya,1096,42.38603,1.86639,2001-05-22T00:00:00.000,,Operativa
+XJ,Girona,Girona,170792,Gironès,72,41.98215,2.80552,2010-09-15T00:00:00.000,,Operativa
+Y9,Port de Barcelona - ZAL Prat (ca l'Arana),El Prat de Llobregat,81691,Baix Llobregat,4,41.31723,2.13091,2015-06-26T00:00:00.000,2021-11-30T00:00:00.000,Desmantellada
+D9,el Vendrell,El Vendrell,431634,Baix Penedès,59,41.21554,1.52117,1999-06-11T00:00:00.000,,Operativa
+YR,Vilanova i la Geltrú,Vilanova i la Geltrú,83073,Garraf,32,41.23578,1.73141,2023-04-13T00:00:00.000,,Operativa
+YN,Vielha - Elipòrt,Vielha e Mijaran,252430,Val d'Aran,1029,42.69737,0.80197,2021-03-11T00:00:00.000,,Operativa
+R1,el Pont de Vilomara,El Pont de Vilomara i Rocafort,81825,Bages,210,41.70637,1.87276,2000-03-02T00:00:00.000,2019-11-01T00:00:00.000,Desmantellada
+V8,el Poal,El Poal,251689,Pla d'Urgell,224,41.6728,0.87743,1989-09-14T00:00:00.000,,Operativa
+ZD,la Tosa d'Alp (2.478 m),Alp,170062,Cerdanya,2478,42.32213,1.89716,2014-09-04T00:00:00.000,,Operativa
+YA,Puigcerdà,Puigcerdà,171411,Cerdanya,1214,42.44013,1.93482,2016-03-22T00:00:00.000,,Operativa
+KE,Pantà de Sau,Vilanova de Sau,83036,Osona,436,41.96861,2.41409,1996-01-05T00:00:00.000,,Operativa
+X7,Torres de Segre,Torres de Segre,252326,Segrià,215,41.51908,0.55316,2007-07-02T00:00:00.000,,Operativa
+Y5,Navata,Navata,171117,Alt Empordà,152,42.22792,2.86242,2014-08-26T00:00:00.000,,Operativa
+XG,Parets del Vallès,Parets del Vallès,81593,Vallès Oriental,118,41.5673,2.22615,2008-10-30T00:00:00.000,,Operativa
+X3,Alguaire,Alguaire,250169,Segrià,371,41.7428,0.53578,2006-06-02T00:00:00.000,,Operativa
+X1,Falset,Falset,430555,Priorat,358,41.15374,0.81952,2006-12-20T00:00:00.000,,Operativa
+VF,Alcarràs - Torrent d'Alcarràs,Alcarràs,250117,Segrià,122,41.56482,0.54999,1997-09-17T00:00:00.000,2013-07-31T00:00:00.000,Desmantellada
+WC,Golmés,Golmés,250997,Pla d'Urgell,260,41.63641,0.92445,2000-08-08T00:00:00.000,,Operativa
+Z9,Cadí Nord (2.145 m) - Prat d'Aguiló,Montellà i Martinet,251399,Cerdanya,2145,42.29265,1.71498,2003-11-06T00:00:00.000,,Operativa
+WK,Alfarràs,Alfarràs,250138,Segrià,269,41.81952,0.57767,1997-09-17T00:00:00.000,,Operativa
+D6,Portbou - coll dels Belitres,Portbou,171387,Alt Empordà,198,42.43514,3.16619,1998-03-25T00:00:00.000,,Operativa
+VN,Vilobí d'Onyar,Vilobí d'Onyar,172333,Selva,117,41.88244,2.74262,1998-11-10T00:00:00.000,2024-09-10T00:00:00.000,Desmantellada
+XE,Tarragona - Complex Educatiu,Tarragona,431482,Tarragonès,6,41.10392,1.201,2009-02-05T00:00:00.000,,Operativa
+XF,Sabadell - Parc Agrari,Sabadell,81878,Vallès Occidental,259,41.56568,2.06955,2008-10-23T00:00:00.000,,Operativa
+X4,Barcelona - el Raval,Barcelona,80193,Barcelonès,33,41.38386,2.16774,2006-10-11T00:00:00.000,,Operativa
+V3,Gurb,Gurb,81000,Osona,509,41.95224,2.23271,1999-03-31T00:00:00.000,2022-11-15T00:00:00.000,Desmantellada
+UL,Castelldans,Castelldans,250674,Garrigues,228,41.52911,0.75303,1997-09-16T00:00:00.000,2017-02-21T00:00:00.000,Desmantellada
+CO,Torres de Segre - Depuradora,Torres de Segre,252326,Segrià,143.6,41.52603,0.52711,1995-11-23T00:00:00.000,2006-05-25T00:00:00.000,Desmantellada
+UI,Gisclareny,Gisclareny,80930,Berguedà,1388,42.26478,1.76216,1999-03-12T00:00:00.000,,Operativa
+C9,Mas de Barberans,Mas de Barberans,430770,Montsià,241,40.71822,0.39986,1997-04-11T00:00:00.000,,Operativa
+C7,Tàrrega,Tàrrega,252173,Urgell,429,41.66696,1.16229,1995-11-06T00:00:00.000,,Operativa
+UB,la Tallada d'Empordà,La Tallada d'Empordà,171959,Baix Empordà,15,42.05394,3.06198,1989-05-01T00:00:00.000,,Operativa
+X5,PN dels Ports,Roquetes,431331,Baix Ebre,1056,40.79705,0.31822,2007-01-04T00:00:00.000,,Operativa
+W8,Blancafort,Blancafort,430290,Conca de Barberà,437,41.44237,1.15998,2000-01-18T00:00:00.000,,Operativa
+WA,Oliola,Oliola,251500,Noguera,444,41.87694,1.1541,2001-03-26T00:00:00.000,,Operativa
+YH,Pujalt,Pujalt,81764,Anoia,748,41.71735,1.42404,2018-04-06T00:00:00.000,,Operativa
+VR,Tornabous - Montargull,Tornabous,252252,Urgell,291,41.68994,1.04401,1997-09-17T00:00:00.000,2013-08-06T00:00:00.000,Desmantellada
+MS,Castellar de n'Hug - el Clot del Moro,Castellar de n'Hug,80522,Berguedà,940,42.25943,1.9761,2010-01-26T00:00:00.000,,Operativa
+XL,el Prat de Llobregat,El Prat de Llobregat,81691,Baix Llobregat,7,41.34054,2.08019,2011-03-22T00:00:00.000,,Operativa
+VM,Vilanova de Segrià,Vilanova de Segrià,252516,Segrià,223,41.71448,0.62838,1997-09-17T00:00:00.000,,Operativa
+WH,Bellvís,Bellvís,250523,Pla d'Urgell,196,41.67342,0.8129,1997-09-17T00:00:00.000,2004-11-17T00:00:00.000,Desmantellada
+CK,Santa Coloma de Farners,Santa Coloma de Farners,171805,Selva,163,41.86472,2.66451,1996-02-05T00:00:00.000,2004-06-08T00:00:00.000,Desmantellada
+VX,Tagamanent - PN del Montseny,Tagamanent,82763,Vallès Oriental,1030,41.7476,2.3029,1996-01-04T00:00:00.000,,Operativa
+YV,Mataró,Mataró,81213,Maresme,88,41.54518,2.43322,2025-06-11T00:00:00.000,,Operativa
+U6,Vinyols i els Arcs - Cambrils,Vinyols i els Arcs,431785,Baix Camp,30,41.08015,1.06661,1989-05-17T00:00:00.000,,Operativa
+WY,Sant Sadurní d'Anoia - el Clot de les Comes,Sant Sadurní d'Anoia,82401,Alt Penedès,164,41.43386,1.79429,2006-04-11T00:00:00.000,2021-05-07T00:00:00.000,Desmantellada
+CY,Muntanyola,Muntanyola,81290,Osona,816,41.8781,2.17875,1996-01-12T00:00:00.000,,Operativa
+W1,Castelló d'Empúries,Castelló d'Empúries,170470,Alt Empordà,5,42.24726,3.09022,2000-03-14T00:00:00.000,,Operativa
+DA,Vila-rodona - Escola,Vila-rodona,431704,Alt Camp,278,41.30839,1.3622,1998-01-23T00:00:00.000,2005-07-28T00:00:00.000,Desmantellada
+Z5,Certascan (2.398 m),Lladorre,251235,Pallars Sobirà,2398,42.7003,1.272,2000-11-11T00:00:00.000,,Operativa
+VC,Pantà de Riba-roja,Riba-roja d'Ebre,431251,Ribera d'Ebre,77,41.2441,0.4327,1996-11-18T00:00:00.000,,Operativa
+DC,Olot - pla de Baix,Olot,171143,Garrotxa,421.5,42.19144,2.48263,1998-04-24T00:00:00.000,2016-07-21T00:00:00.000,Desmantellada
+UF,PN del Garraf - el Rascler,Begues,80207,Baix Llobregat,573,41.28833,1.90773,1996-02-29T00:00:00.000,,Operativa
+Z8,el Port del Comte (2.316 m),La Coma i la Pedra,251636,Solsonès,2316,42.18254,1.52407,2002-10-03T00:00:00.000,2024-09-17T00:00:00.000,Desmantellada
+UU,Amposta,Amposta,430141,Montsià,3,40.70776,0.63211,1992-02-06T00:00:00.000,,Operativa
+KX,la Roca del Vallès - ETAP Cardedeu,La Roca del Vallès,81810,Vallès Oriental,164,41.61865,2.36114,1996-01-05T00:00:00.000,,Operativa
+V1,Vallfogona de Balaguer,Vallfogona de Balaguer,252402,Noguera,239,41.78487,0.82939,1990-10-17T00:00:00.000,,Operativa
+XB,la Llacuna,La Llacuna,81043,Anoia,585,41.47785,1.53527,2008-03-19T00:00:00.000,,Operativa
+YB,Olot,Olot,171143,Garrotxa,435,42.18811,2.47094,2016-07-21T00:00:00.000,,Operativa
+UK,Sant Pere de Ribes - PN del Garraf,Sant Pere de Ribes,82310,Garraf,164,41.27861,1.80478,1999-05-11T00:00:00.000,,Operativa
+YF,Miami Platja,Mont-roig del Camp,430923,Baix Camp,43,41.02066,0.9345,2017-12-20T00:00:00.000,,Operativa
+UJ,Santa Coloma de Queralt,Santa Coloma de Queralt,431397,Conca de Barberà,709,41.52879,1.3683,1996-11-19T00:00:00.000,,Operativa
