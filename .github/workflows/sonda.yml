@@ -44,5 +44,5 @@ jobs:
                   if h:
                       print("LINK", t.name, h, "|", t.get_text(" ", strip=True)[:80])
               for f in s.find_all(["select", "input"]):
-                  print("FIELD", f.name, f.get("name"), f.get("value"), len(f.find_all("option")) if f.name == "select" else "")
+                  print("FIELD", f.name, f.get("name"), f.get("value"), [(o.get("value"), o.get_text(" ", strip=True)[:30]) for o in f.find_all("option")][:12] if f.name == "select" else "")
           PY
