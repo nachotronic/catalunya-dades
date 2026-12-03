@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-03 01:46 UTC
+Última ejecución: 2026-12-03 04:18 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@
 | social — Social: serveis socials bàsics, menjador social i dependència (Departament de Drets Socials), equipaments socials (RESES) i anuncis d'Airbnb (Inside Airbnb) | ok | 2026-12-02 11:38 | 2026-12-02 11:38 | setmanal/anual |
 | urbans — INE, Indicadors urbans (Urban Audit): ciutats de més de 20.000 habitants, àrea urbana funcional i conurbació de Girona | — | — | — | anual |
 | notariado — Consell General del Notariat: herències, testaments, donacions, poders, hipoteques i societats per província | — | — | — | mensual/trimestral |
-| xifra_treball — Xifra, Diputació de Girona: mercat de treball per municipi (població activa i taxa d'atur registral, atur, contractes, llocs de treball i ocupats), trimestral | avís | — | 2026-12-03 00:02 | mensual |
+| xifra_treball — Xifra, Diputació de Girona: mercat de treball per municipi (població activa i taxa d'atur registral, atur, contractes, llocs de treball i ocupats), trimestral | ok | 2026-12-03 01:55 | 2026-12-03 01:55 | mensual |
 | xifra_municipal — Xifra, Diputació de Girona: policia local, lloc de naixement, cens d'habitatges 2021, romanent, resultat pressupostari, cost efectiu dels serveis i turisme per comarca | — | — | — | mensual |
 | insolacio — Sol i potencial fotovoltaic: hores de sol, irradiació i producció d'una placa (PVGIS, Comissió Europea) i irradiació mesurada (Meteocat) | — | — | — | fix (mitjanes climàtiques) |
 | inundacio — Zones inundables (10, 100 i 500 anys), zona de flux preferent, àrees de risc i inundacions històriques (Agència Catalana de l'Aigua), creuades amb els habitatges del Cadastre | — | — | — | anual |
@@ -68,8 +68,8 @@
 
 ## Detalle de la última ejecución
 
-### xifra_treball: avís (6224 s)
+### xifra_treball: ok (8536 s)
 
 ```
-[17] atur: 2 trimestres nuevos o revisados hasta 2026T3; atur_est: 2 trimestres nuevos o revisados hasta 2026T3; contr: 2 trimestres nuevos o revisados hasta 2026T3; contr_est: 2 trimestres nuevos o revisados hasta 2026T3; contr_ett: 2 trimestres nuevos o revisados hasta 2026T3; llocs: 2 trimestres bajados hasta 2026T3 (assal 2210 valores, auton 2210 valores); ocup: 2 trimestres bajados hasta 2026T2 (ocup 1326 valores, ocup_edat 2210 valores, ocup_nac 1326 valores); atur_cat: al día (2026-10); pa: ERROR atur/aturepe.asp | [43] atur: 87 trimestres nuevos o revisados hasta 2026T3; atur_est: 83 trimestres nuevos o revisados hasta 2026T3; contr: 83 trimestres nuevos o revisados hasta 2026T3; contr_est: 83 trimestres nuevos o revisados hasta 2026T3; contr_ett: 83 trimestres nuevos o revisados hasta 2026T3; llocs: 87 trimestres bajados hasta 2026T3 (assal 79875 valores, auton 79920 valores); ocup: 55 trimestres bajados hasta 2025T3 (ocup 30360 valores, ocup_edat 50600 valores, ocup_nac 30360 valores); atur_cat: 184 municipios, 2025 y 2026-10; pa: ERROR atur/aturepe.asp
+[17] atur: 2 trimestres nuevos o revisados hasta 2026T3; atur_est: 2 trimestres nuevos o revisados hasta 2026T3; contr: 2 trimestres nuevos o revisados hasta 2026T3; contr_est: 2 trimestres nuevos o revisados hasta 2026T3; contr_ett: 2 trimestres nuevos o revisados hasta 2026T3; llocs: 2 trimestres bajados hasta 2026T3 (assal 2210 valores, auton 2210 valores); ocup: 2 trimestres bajados hasta 2026T2 (ocup 1326 valores, ocup_edat 2210 valores, ocup_nac 1326 valores); atur_cat: al día (2026-10); pa: 33/74 trimestres completos hasta 2026T2 (8 tocados en esta ejecución) | [43] atur: 87 trimestres nuevos o revisados hasta 2026T3; atur_est: 83 trimestres nuevos o revisados hasta 2026T3; contr: 2 trimestres nuevos o revisados hasta 2026T3; contr_est: 2 trimestres nuevos o revisados hasta 2026T3; contr_ett: 2 trimestres nuevos o revisados hasta 2026T3; llocs: 2 trimestres bajados hasta 2026T3 (assal 1840 valores, auton 1840 valores); ocup: 2 trimestres bajados hasta 2025T3 (ocup 1104 valores, ocup_edat 1840 valores, ocup_nac 1104 valores); atur_cat: al día (2026-10); pa: 13/60 trimestres completos hasta 2022T4 (4 tocados en esta ejecución)
 ```
