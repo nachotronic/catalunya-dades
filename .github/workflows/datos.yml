@@ -29,7 +29,7 @@ concurrency:
 env:
   AMBITO: "08,17,25,43"
   # Fuentes que ya funcionan para cualquier provincia catalana
-  FUENTES_CAT: "territorio geometria padro emex conjuntura nacionalitat catastro ine generalitat mitma educacio eleccions pressupostos tributs aeat afiliacio dgt salut policia cgpj cultura social diners_publics cadastre energia llistes_espera xifra_treball vehicles"
+  FUENTES_CAT: "territorio geometria padro emex conjuntura nacionalitat catastro ine generalitat mitma educacio eleccions pressupostos tributs aeat afiliacio dgt salut policia cgpj cultura social diners_publics cadastre energia llistes_espera xifra_treball vehicles emergencies medi_ambient zqa risc_incendi inundacio aigua_bany aigua liquidacions"
 
 jobs:
   actualizar:
@@ -37,6 +37,8 @@ jobs:
     timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
+      # Access de Hisenda (fuente liquidacions: tasa de basura); si falla, solo esa fuente da error
+      - run: for i in 1 2 3; do sudo apt-get update -q && sudo apt-get install -y -q mdbtools && break; sleep 30; done; true
       - name: Leer la petición (ejecutar.env)
         if: github.event_name == 'push'
         run: grep -v "^#" .github/ejecutar.env | grep "=" >> "$GITHUB_ENV"
@@ -117,7 +119,8 @@ jobs:
           path: web
   publicar:
     needs: web
-    if: always() && needs.web.result == 'success'
+    # Solo se publica desde main: las ramas de prueba guardan los datos sin tocar la web
+    if: always() && needs.web.result == 'success' && github.ref_name == 'main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
