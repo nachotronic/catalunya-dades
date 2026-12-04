@@ -139,6 +139,13 @@
   "durada": 53,
   "resum": "5117 secciones, 947 municipios (CRS origen EPSG:25830)\n1394251 de 1394514 edificios asignados a 5117 secciones"
  },
+ "imv": {
+  "estat": "avís",
+  "intent": "2026-12-04T12:01:45Z",
+  "ok": null,
+  "durada": 32,
+  "resum": "IMV: 34 dosieres (202401–202610), 34 meses nuevos, 34 en total\nGirona 2026-10: 12,367 hogares, 42,654 personas\npoblación: ERROR SSLError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /jaxiT3/files/t/es/csv_bdsc/56947.csv (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED]"
+ },
  "inundacio": {
   "estat": "ok",
   "intent": "2026-12-03T09:56:58Z",

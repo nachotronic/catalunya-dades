@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-03 13:25 UTC
+Última ejecución: 2026-12-04 12:02 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -66,15 +66,14 @@
 | liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries (Ministerio de Hacienda, CONPREL) | ok | 2026-12-03 11:49 | 2026-12-03 11:49 | anual |
 | ine_cens — INE, cens anual, índex de preus del lloguer, divorcis i nacionalitzacions | — | — | — | anual |
 | gbif — GBIF: registres de plantes per municipi i secció censal (FloraCAT, iNaturalist, Pl@ntNet, Anthos i altres) | avís | — | 2026-12-03 12:35 | mensual |
+| imv — Seguridad Social (INSS), Ingrés Mínim Vital: dossier mensual per comunitat i província | avís | — | 2026-12-04 12:01 | mensual |
 
 ## Detalle de la última ejecución
 
-### gbif: avís (2992 s)
+### imv: avís (32 s)
 
 ```
-municipios: 947, 506731 registros precisos (≤1000 m), 0 con la lista de especies cortada
-secciones: 5116, 370812 registros precisos (≤100 m)
-ámbito: 3672784 registros, 1000 especies; precisos 505358
-nombres: 618 especies, 352 con nombre en catalán, 411 en castellano
-ERROR en 1 polígonos: 0812104005: HTTPError 429 Client Error: Too Many Requests for url: https://api.gbif.org/v1/occurrence/search?kingdomKey=6&
+IMV: 34 dosieres (202401–202610), 34 meses nuevos, 34 en total
+Girona 2026-10: 12,367 hogares, 42,654 personas
+población: ERROR SSLError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /jaxiT3/files/t/es/csv_bdsc/56947.csv (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED]
 ```
