@@ -55,12 +55,33 @@
   "durada": 119,
   "resum": "rzosa medidas proteccion menores | Expedientes de dominio | Expedientes relativos a patria potestad (Ejercicio inadecuado/desacuerdo) | Extraccion de organos de donantes vivos | Guarda, Custodia o Alimentos de hijos no matrimoniales menores o con discapacidad con medidas de apoyo de progenitores,  no consensuada | Guarda, Custodia o Alimentos de hijos no matrimoniales menores o con discapacidad con medidas de apoyo de progenitores, consensuadas | INCIDENTES EN PROCESOS FAMILIA, INFANCIA Y CAPACIDAD. TOTAL | INCIDENTES TOTAL CIVIL | INTERNAMIENTOS | INTERNAMIENTOS DE LARGA DURACION SUJETOS A SEGUIMIENTO Y CONTROL | Incidentes Concursales (Civil) | Incidentes del Art. 241.1 LOPJ (Civil) | Incidentes del Art. 241.1 LO\nOUJII021 (llancaments): años 2013-2025, partidos de Girona 49, procedimientos 4: Consecuencia proc. Ejecucion hipotecaria | Consecuencia proc. Ley Arrendamientos Urbanos | Otros | TOTAL LANZAMIENTOS PRACTICADOS\nOUJII012 (impagament): años 2021-2025, partidos de Girona 49, procedimientos 5: Decreto final por archivo para ejecucion (art. 440.3 pf.5 LEC) | Decreto final por enervacion (art. 22.4 LEC) | Decreto final por entrega de posesion (art.440.3 pf.6 LEC) | Decreto final por otras causas (arts. 22.1 y 242.1 LEC) | Total\nOUJII009 (concursos): años 2016-2025, partidos de Girona 48, procedimientos 1: Numero\nOUSCN002 (scn): años 2012-2025, partidos de Girona 39, procedimientos 4: DILIGENCIAS EN COMISION. TOTAL | EMBARGOS | LANZAMIENTOS | OTRAS DILIGENCIAS EN COMISION"
  },
+ "comerc": {
+  "estat": "ok",
+  "intent": "2026-12-04T08:44:08Z",
+  "ok": "2026-12-04T08:44:08Z",
+  "durada": 3754,
+  "resum": "CECC 4735 files, anys 2017,2018,2019,2021,2023, 944 municipis de Girona; Sectors per municipi (API): 4536 consultes, 4536 municipi-any; 59 municipi-any sense establiments (l'API no en té fitxa); l'API no té 125 municipi-any antics: Hospitalet de Llobregat, l' 2021, Prat de Llobregat, el 2021, Vendrell, el 2021, Masnou, el 2021, Franqueses del Vallès, les 2021, Garriga, la 2021, Llagosta, la 2021, Seu d'Urgell, la 2021, Bisbal d'Empordà, la 2021, Roca del Vallès, la 2021, Escala, l' 2021, Ametlla del Vallès, l' 2021, Ametlla de; Mapa del Comerç 2022: 67 ciutats, 67 de Girona; IATC: 34 zones a Catalunya, 34 a Girona (Barcelona, Girona, Lleida, Tarragona); Llicències comercials: 260 a Girona; Mapa Comercial 2024: 8 files, columnes ciutat, poblaci, rea_total_km2, total_actius, actius_km2, mercats_municipals, habitants_mercat, eixos_prime, habitants_eixos_prime, iatc, iac, idc"
+ },
+ "condemnats": {
+  "estat": "avís",
+  "intent": "2026-12-04T08:42:29Z",
+  "ok": null,
+  "durada": 49,
+  "resum": "INE condenados: 585 filas (2013-2025), origen 520, tipos 61\nERROR _poblacio: SSLError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /jaxiT3/files/t/es/csv_bdsc/56947.csv (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED]\nInterior detenciones: 14080 filas (2010-2025), países 52"
+ },
  "conjuntura": {
   "estat": "ok",
   "intent": "2026-12-02T00:29:08Z",
   "ok": "2026-12-02T00:29:08Z",
   "durada": 18,
   "resum": "paro 2019: ya guardado\nparo 2020: ya guardado\nparo 2021: ya guardado\nparo 2022: ya guardado\nparo 2023: ya guardado\nparo 2024: ya guardado\nparo 2025: ya guardado\nparo 2026: 9470 filas de Girona, meses 202601-202610\ncontratos 2020: ya guardado\ncontratos 2021: ya guardado\ncontratos 2022: ya guardado\ncontratos 2023: ya guardado\ncontratos 2024: ya guardado\ncontratos 2025: ya guardado\ncontratos 2026: 9470 filas de Girona, meses 202601-202610\ndtes 2019: ya guardado\ndtes 2020: ya guardado\ndtes 2021: ya guardado\ndtes 2022: ya guardado\ndtes 2023: ya guardado\ndtes 2024: ya guardado\ndtes 2025: ya guardado\ndtes 2026: 9470 filas de Girona, meses 202601-202610"
+ },
+ "culte": {
+  "estat": "ok",
+  "intent": "2026-12-04T08:43:18Z",
+  "ok": "2026-12-04T08:43:18Z",
+  "durada": 50,
+  "resum": "Generalitat: 36582 filas (2020-2024), 7260 centros en 2024; OSM: 4763 de 4763 edificios religiosos con sección"
  },
  "cultura": {
   "estat": "avís",
@@ -138,6 +159,20 @@
   "ok": "2026-12-01T20:22:36Z",
   "durada": 53,
   "resum": "5117 secciones, 947 municipios (CRS origen EPSG:25830)\n1394251 de 1394514 edificios asignados a 5117 secciones"
+ },
+ "habitatge": {
+  "estat": "ok",
+  "intent": "2026-12-04T08:38:28Z",
+  "ok": "2026-12-04T08:38:28Z",
+  "durada": 97,
+  "resum": "iniciats i acabats 1990-2025 (Girona 2025: 15589 iniciats, 16562 acabats); HPO 2002-2025; cèdules 1919-2026, Girona 2026: 86868; 717957 punts 2021-2026 a 5117 seccions; IHB 2018-2025: 754 municipis; Girona 2025: 1495 pisos; àrees de política d'habitatge: 947 municipis, 271 en zona tensionada; mapa urbanístic 2012-2025; sectors: 7545 a Girona, 832297 habitatges previstos, 630629 pendents; població de Catalunya 1996-2021; MUC per secció: 15002 polígons, columna «CODI_CLAS_MUC», classes ['SNC', 'SND', 'SNU', 'SUC', 'SUD'], 5117 seccions; columnes ['id', 'ID', 'CODI_CLAS_MUC', 'DESC_CLAS_MUC', 'CODI_CLAS_AJUNT', 'DESC_CLAS_AJUNT', 'CODI_INE']"
+ },
+ "ine_cens": {
+  "estat": "ok",
+  "intent": "2026-12-04T08:40:05Z",
+  "ok": "2026-12-04T08:40:05Z",
+  "durada": 144,
+  "resum": "cens_sitprof (69993): 36900 files, anys 2021-2024, 615 àmbits; dimensions {'Sexo': ['Hombres', 'Mujeres', 'Total'], 'SITUACIÓN PROFESIONAL': ['Total', 'Trabajador por cuenta ajena fijo o indefinido, y otra situación', 'Trabajador por cuenta ajena temporal', 'Trabajador por cuenta propia que emplea personal', 'Trabajador por cuenta propia que no emplea personal'], 'Tipo de dato': ['Dato base'], 'Relación con la actividad': ['Ocupado/a']}\nipva_mun (59060): 3346 files, anys 2011-2024, 126 àmbits; dimensions {'Tamaño de la vivienda': ['Total'], 'Tipo de dato': ['Variación anual', 'Índice']}\nipva_prov (59058): 405 files, anys 2011-2024, 5 àmbits; dimensions {'Tamaño de la vivienda': ['Total'], 'Tipo de dato': ['Variación anual', 'Índice'], 'Tipo de vivienda': ['Vivienda colectiva', 'Vivienda unifamiliar']}\ndivorcis (20173): 250 files, anys 2013-2025, 5 àmbits; dimensions {'Tipo de disolución matrimonial': ['Divorcios', 'Nulidades', 'Separaciones', 'Total'], 'Tipo de dato': ['Dato base']}\nnacionalitat_esp (70011): 234 files, anys 2013-2025, 2 àmbits; dimensions {'Sexo': ['Hombres', 'Mujeres', 'Total'], 'Tipo de dato': ['Dato base'], 'Modo de adquisición de la nacionalidad': ['Otros', 'Residencia', 'Total']}"
  },
  "inundacio": {
   "estat": "ok",

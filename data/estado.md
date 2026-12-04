@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-03 13:25 UTC
+Última ejecución: 2026-12-04 09:46 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -36,11 +36,11 @@
 | llistes_espera — CatSalut, llistes d'espera per hospital | ok | 2026-12-02 16:45 | 2026-12-02 16:45 | mensual |
 | cgpj — CGPJ, estadística judicial per partit judicial | ok | 2026-12-02 11:52 | 2026-12-02 11:52 | trimestral |
 | interior — Ministerio del Interior, Balance de Criminalidad | — | — | — | trimestral |
-| condemnats — INE, condemnats per nacionalitat, i Interior, detinguts i investigats estrangers | — | — | — | anual |
-| comerc — Generalitat, cens d'establiments comercials i ocupació comercial | — | — | — | anual |
+| condemnats — INE, condemnats per nacionalitat, i Interior, detinguts i investigats estrangers | avís | — | 2026-12-04 08:42 | anual |
+| comerc — Generalitat, cens d'establiments comercials i ocupació comercial | ok | 2026-12-04 08:44 | 2026-12-04 08:44 | anual |
 | turisme — Turisme: INE (ocupació, rendibilitat, despesa, telefonia mòbil), Xifra i Generalitat | — | — | — | mensual |
 | cadastre — Catastro, estadístiques per municipi i districte censal | ok | 2026-12-02 15:08 | 2026-12-02 15:08 | anual |
-| habitatge — Generalitat: habitatges iniciats i acabats, HPO, cèdules, impost de pisos buits i mapa urbanístic | — | — | — | anual/trimestral |
+| habitatge — Generalitat: habitatges iniciats i acabats, HPO, cèdules, impost de pisos buits i mapa urbanístic | ok | 2026-12-04 08:38 | 2026-12-04 08:38 | anual/trimestral |
 | emq — ATM Girona, Enquesta de Mobilitat Quotidiana 2024-2025 (visor Power BI) | — | — | — | per edició |
 | exportacions — Comerç exterior: AEAT (Duanes), fitxers territorials per província, país i producte | — | — | — | mensual |
 | demografia — Naixements, defuncions i causes de mort (INE), defuncions per ABS (CatSalut) i noms dels nadons (Idescat) | — | — | — | setmanal/mensual |
@@ -51,7 +51,7 @@
 | energia — Energia i connectivitat: certificats energètics (ICAEN), punts de recàrrega i cobertura de banda ampla (Ministeri per a la Transformació Digital) | ok | 2026-12-02 16:23 | 2026-12-02 16:23 | setmanal/anual |
 | carburants — Preus dels carburants a cada gasolinera (Ministerio para la Transición Ecológica) | error | — | 2026-12-02 16:36 | diari |
 | diners_publics — Diners públics: subvencions i ajuts (RAISC) i contractes públics (Registre públic de contractes i Plataforma de contractació pública) | ok | 2026-12-02 14:23 | 2026-12-02 14:23 | setmanal/anual |
-| culte — Centres de culte: llocs de culte per municipi i confessió (Afers Religiosos, Generalitat) i edificis religiosos per secció (OpenStreetMap) | — | — | — | anual |
+| culte — Centres de culte: llocs de culte per municipi i confessió (Afers Religiosos, Generalitat) i edificis religiosos per secció (OpenStreetMap) | ok | 2026-12-04 08:43 | 2026-12-04 08:43 | anual |
 | social — Social: serveis socials bàsics, menjador social i dependència (Departament de Drets Socials), equipaments socials (RESES) i anuncis d'Airbnb (Inside Airbnb) | ok | 2026-12-02 11:38 | 2026-12-02 11:38 | setmanal/anual |
 | urbans — INE, Indicadors urbans (Urban Audit): ciutats de més de 20.000 habitants, àrea urbana funcional i conurbació de Girona | — | — | — | anual |
 | notariado — Consell General del Notariat: herències, testaments, donacions, poders, hipoteques i societats per província | — | — | — | mensual/trimestral |
@@ -64,17 +64,43 @@
 | aigua_bany — Qualitat de les aigües de bany: classificació de cada platja i zona de bany interior des del 2008 i anàlisis de cada temporada (Agència Catalana de l'Aigua, PlatgesCat) | ok | 2026-12-03 11:46 | 2026-12-03 11:46 | anual (anàlisis quinzenals a l'estiu) |
 | aigua — Preu de l'aigua per municipi: subministrament, clavegueram i cànon (Agència Catalana de l'Aigua) | ok | 2026-12-03 11:49 | 2026-12-03 11:49 | anual |
 | liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries (Ministerio de Hacienda, CONPREL) | ok | 2026-12-03 11:49 | 2026-12-03 11:49 | anual |
-| ine_cens — INE, cens anual, índex de preus del lloguer, divorcis i nacionalitzacions | — | — | — | anual |
+| ine_cens — INE, cens anual, índex de preus del lloguer, divorcis i nacionalitzacions | ok | 2026-12-04 08:40 | 2026-12-04 08:40 | anual |
 | gbif — GBIF: registres de plantes per municipi i secció censal (FloraCAT, iNaturalist, Pl@ntNet, Anthos i altres) | avís | — | 2026-12-03 12:35 | mensual |
 
 ## Detalle de la última ejecución
 
-### gbif: avís (2992 s)
+### habitatge: ok (97 s)
 
 ```
-municipios: 947, 506731 registros precisos (≤1000 m), 0 con la lista de especies cortada
-secciones: 5116, 370812 registros precisos (≤100 m)
-ámbito: 3672784 registros, 1000 especies; precisos 505358
-nombres: 618 especies, 352 con nombre en catalán, 411 en castellano
-ERROR en 1 polígonos: 0812104005: HTTPError 429 Client Error: Too Many Requests for url: https://api.gbif.org/v1/occurrence/search?kingdomKey=6&
+iniciats i acabats 1990-2025 (Girona 2025: 15589 iniciats, 16562 acabats); HPO 2002-2025; cèdules 1919-2026, Girona 2026: 86868; 717957 punts 2021-2026 a 5117 seccions; IHB 2018-2025: 754 municipis; Girona 2025: 1495 pisos; àrees de política d'habitatge: 947 municipis, 271 en zona tensionada; mapa urbanístic 2012-2025; sectors: 7545 a Girona, 832297 habitatges previstos, 630629 pendents; població de Catalunya 1996-2021; MUC per secció: 15002 polígons, columna «CODI_CLAS_MUC», classes ['SNC', 'SND', 'SNU', 'SUC', 'SUD'], 5117 seccions; columnes ['id', 'ID', 'CODI_CLAS_MUC', 'DESC_CLAS_MUC', 'CODI_CLAS_AJUNT', 'DESC_CLAS_AJUNT', 'CODI_INE']
+```
+
+### ine_cens: ok (144 s)
+
+```
+cens_sitprof (69993): 36900 files, anys 2021-2024, 615 àmbits; dimensions {'Sexo': ['Hombres', 'Mujeres', 'Total'], 'SITUACIÓN PROFESIONAL': ['Total', 'Trabajador por cuenta ajena fijo o indefinido, y otra situación', 'Trabajador por cuenta ajena temporal', 'Trabajador por cuenta propia que emplea personal', 'Trabajador por cuenta propia que no emplea personal'], 'Tipo de dato': ['Dato base'], 'Relación con la actividad': ['Ocupado/a']}
+ipva_mun (59060): 3346 files, anys 2011-2024, 126 àmbits; dimensions {'Tamaño de la vivienda': ['Total'], 'Tipo de dato': ['Variación anual', 'Índice']}
+ipva_prov (59058): 405 files, anys 2011-2024, 5 àmbits; dimensions {'Tamaño de la vivienda': ['Total'], 'Tipo de dato': ['Variación anual', 'Índice'], 'Tipo de vivienda': ['Vivienda colectiva', 'Vivienda unifamiliar']}
+divorcis (20173): 250 files, anys 2013-2025, 5 àmbits; dimensions {'Tipo de disolución matrimonial': ['Divorcios', 'Nulidades', 'Separaciones', 'Total'], 'Tipo de dato': ['Dato base']}
+nacionalitat_esp (70011): 234 files, anys 2013-2025, 2 àmbits; dimensions {'Sexo': ['Hombres', 'Mujeres', 'Total'], 'Tipo de dato': ['Dato base'], 'Modo de adquisición de la nacionalidad': ['Otros', 'Residencia', 'Total']}
+```
+
+### condemnats: avís (49 s)
+
+```
+INE condenados: 585 filas (2013-2025), origen 520, tipos 61
+ERROR _poblacio: SSLError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /jaxiT3/files/t/es/csv_bdsc/56947.csv (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED]
+Interior detenciones: 14080 filas (2010-2025), países 52
+```
+
+### culte: ok (50 s)
+
+```
+Generalitat: 36582 filas (2020-2024), 7260 centros en 2024; OSM: 4763 de 4763 edificios religiosos con sección
+```
+
+### comerc: ok (3754 s)
+
+```
+CECC 4735 files, anys 2017,2018,2019,2021,2023, 944 municipis de Girona; Sectors per municipi (API): 4536 consultes, 4536 municipi-any; 59 municipi-any sense establiments (l'API no en té fitxa); l'API no té 125 municipi-any antics: Hospitalet de Llobregat, l' 2021, Prat de Llobregat, el 2021, Vendrell, el 2021, Masnou, el 2021, Franqueses del Vallès, les 2021, Garriga, la 2021, Llagosta, la 2021, Seu d'Urgell, la 2021, Bisbal d'Empordà, la 2021, Roca del Vallès, la 2021, Escala, l' 2021, Ametlla del Vallès, l' 2021, Ametlla de; Mapa del Comerç 2022: 67 ciutats, 67 de Girona; IATC: 34 zones a Catalunya, 34 a Girona (Barcelona, Girona, Lleida, Tarragona); Llicències comercials: 260 a Girona; Mapa Comercial 2024: 8 files, columnes ciutat, poblaci, rea_total_km2, total_actius, actius_km2, mercats_municipals, habitants_mercat, eixos_prime, habitants_eixos_prime, iatc, iac, idc
 ```
