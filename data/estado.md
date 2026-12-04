@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-04 12:02 UTC
+Última ejecución: 2026-12-04 15:37 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -67,13 +67,31 @@
 | ine_cens — INE, cens anual, índex de preus del lloguer, divorcis i nacionalitzacions | — | — | — | anual |
 | gbif — GBIF: registres de plantes per municipi i secció censal (FloraCAT, iNaturalist, Pl@ntNet, Anthos i altres) | avís | — | 2026-12-03 12:35 | mensual |
 | imv — Seguridad Social (INSS), Ingrés Mínim Vital: dossier mensual per comunitat i província | avís | — | 2026-12-04 12:01 | mensual |
+| eurostat — Eurostat: PIB, valor afegit, ocupació, turisme i població de les regions europees (NUTS 3) | — | — | — | anual |
+| banca — Banco de España (crèdits i dipòsits per província) i Banc Central Europeu (Euríbor) | — | — | — | trimestral/mensual |
+| pensions — Seguridad Social: pensions contributives en vigor per província, classe, sexe i import | — | — | — | mensual |
+| hospitals — Ministerio de Sanidad, Catàleg Nacional d'Hospitals: llits, gestió i equips per hospital | — | — | — | anual |
+| sinistralitat — Idescat (Departament d'Empresa i Treball): accidents de treball amb baixa per comarca i província | — | — | — | anual |
+| comparativa — Catalunya davant d'Espanya: pobresa i desigualtat (INE, ECV), salaris (EAES), cost laboral (ETCL), comerç al detall (ICM), població trimestral per província (ECP), deute de la Generalitat (Banco de España) i llistes d'espera per comunitat (Ministerio de Sanidad, SISLE) | ok | 2026-12-04 15:36 | 2026-12-04 15:36 | mensual/trimestral/semestral |
 
 ## Detalle de la última ejecución
 
-### imv: avís (32 s)
+### comparativa: ok (53 s)
 
 ```
-IMV: 34 dosieres (202401–202610), 34 meses nuevos, 34 en total
-Girona 2026-10: 12,367 hogares, 42,654 personas
-población: ERROR SSLError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /jaxiT3/files/t/es/csv_bdsc/56947.csv (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED]
+INE 76847 (ecv_arope): 96 valores, 2014–2025
+INE 76846 (ecv_desig): 144 valores, 2008–2025
+INE 9972 (ecv_carencia): 380 valores, 2004–2025
+INE 9990 (ecv_finmes): 291 valores, 2004–2025
+INE 28191 (eaes): 612 valores, 2008–2024
+INE 79662 (etcl): 1036 valores, 2008T1–2026T2
+INE 75808 (icm): 2360 valores, 2000-01–2026-10
+INE 59589 (ecp): 620 valores, último 2026-10-01
+BdE deuda de las CCAA: 486 valores, último 2026-06
+SISLE por comunidad: 20 semestres, 2016-12–2026-06
+SISLE 2012-12: sin datos de Cataluña
+SISLE 2013-12: sin datos de Cataluña
+SISLE 2014-12: sin datos de Cataluña
+SISLE 2015-12: sin datos de Cataluña
+SISLE 2016-06: sin datos de Cataluña
 ```
