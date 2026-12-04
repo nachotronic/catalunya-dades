@@ -16,6 +16,7 @@ on:
     paths: [".github/ejecutar.env"]
   schedule:
     - cron: "30 3 * * 2"  # martes a las 03:30 UTC (Girona se actualiza los lunes)
+    - cron: "30 4 6 * *"  # día 6 de cada mes: las fuentes lentas (FUENTES_LENTES)
 
 permissions:
   contents: write
@@ -29,7 +30,9 @@ concurrency:
 env:
   AMBITO: "08,17,25,43"
   # Fuentes que ya funcionan para cualquier provincia catalana
-  FUENTES_CAT: "territorio geometria padro emex conjuntura nacionalitat catastro ine generalitat mitma educacio eleccions pressupostos tributs aeat afiliacio dgt salut policia cgpj cultura social diners_publics cadastre energia llistes_espera xifra_treball vehicles gbif emergencies medi_ambient zqa risc_incendi inundacio aigua_bany aigua liquidacions"
+  FUENTES_CAT: "territorio geometria padro emex conjuntura nacionalitat catastro ine generalitat mitma educacio eleccions pressupostos tributs aeat afiliacio dgt salut policia cgpj cultura social diners_publics cadastre energia llistes_espera xifra_treball vehicles gbif emergencies medi_ambient zqa risc_incendi inundacio aigua_bany aigua liquidacions habitatge ine_cens condemnats culte transit urbans demografia"
+  # Fuentes que tardan horas (una consulta por municipio o por sección): una vez al mes
+  FUENTES_LENTES: "comerc turisme insolacio"
 
 jobs:
   actualizar:
@@ -66,7 +69,7 @@ jobs:
       - name: Descargar y procesar
         timeout-minutes: 300
         if: (inputs.fuentes || env.FUENTES || env.FUENTES_CAT) != 'cap'
-        run: python scripts/actualizar.py ${{ inputs.fuentes || env.FUENTES || env.FUENTES_CAT }}
+        run: python scripts/actualizar.py ${{ inputs.fuentes || env.FUENTES || (github.event.schedule == '30 4 6 * *' && env.FUENTES_LENTES) || env.FUENTES_CAT }}
       - name: Guardar resultados
         if: always()
         run: |
