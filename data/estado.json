@@ -55,20 +55,6 @@
   "durada": 119,
   "resum": "rzosa medidas proteccion menores | Expedientes de dominio | Expedientes relativos a patria potestad (Ejercicio inadecuado/desacuerdo) | Extraccion de organos de donantes vivos | Guarda, Custodia o Alimentos de hijos no matrimoniales menores o con discapacidad con medidas de apoyo de progenitores,  no consensuada | Guarda, Custodia o Alimentos de hijos no matrimoniales menores o con discapacidad con medidas de apoyo de progenitores, consensuadas | INCIDENTES EN PROCESOS FAMILIA, INFANCIA Y CAPACIDAD. TOTAL | INCIDENTES TOTAL CIVIL | INTERNAMIENTOS | INTERNAMIENTOS DE LARGA DURACION SUJETOS A SEGUIMIENTO Y CONTROL | Incidentes Concursales (Civil) | Incidentes del Art. 241.1 LOPJ (Civil) | Incidentes del Art. 241.1 LO\nOUJII021 (llancaments): años 2013-2025, partidos de Girona 49, procedimientos 4: Consecuencia proc. Ejecucion hipotecaria | Consecuencia proc. Ley Arrendamientos Urbanos | Otros | TOTAL LANZAMIENTOS PRACTICADOS\nOUJII012 (impagament): años 2021-2025, partidos de Girona 49, procedimientos 5: Decreto final por archivo para ejecucion (art. 440.3 pf.5 LEC) | Decreto final por enervacion (art. 22.4 LEC) | Decreto final por entrega de posesion (art.440.3 pf.6 LEC) | Decreto final por otras causas (arts. 22.1 y 242.1 LEC) | Total\nOUJII009 (concursos): años 2016-2025, partidos de Girona 48, procedimientos 1: Numero\nOUSCN002 (scn): años 2012-2025, partidos de Girona 39, procedimientos 4: DILIGENCIAS EN COMISION. TOTAL | EMBARGOS | LANZAMIENTOS | OTRAS DILIGENCIAS EN COMISION"
  },
- "comerc": {
-  "estat": "ok",
-  "intent": "2026-12-04T08:44:08Z",
-  "ok": "2026-12-04T08:44:08Z",
-  "durada": 3754,
-  "resum": "CECC 4735 files, anys 2017,2018,2019,2021,2023, 944 municipis de Girona; Sectors per municipi (API): 4536 consultes, 4536 municipi-any; 59 municipi-any sense establiments (l'API no en té fitxa); l'API no té 125 municipi-any antics: Hospitalet de Llobregat, l' 2021, Prat de Llobregat, el 2021, Vendrell, el 2021, Masnou, el 2021, Franqueses del Vallès, les 2021, Garriga, la 2021, Llagosta, la 2021, Seu d'Urgell, la 2021, Bisbal d'Empordà, la 2021, Roca del Vallès, la 2021, Escala, l' 2021, Ametlla del Vallès, l' 2021, Ametlla de; Mapa del Comerç 2022: 67 ciutats, 67 de Girona; IATC: 34 zones a Catalunya, 34 a Girona (Barcelona, Girona, Lleida, Tarragona); Llicències comercials: 260 a Girona; Mapa Comercial 2024: 8 files, columnes ciutat, poblaci, rea_total_km2, total_actius, actius_km2, mercats_municipals, habitants_mercat, eixos_prime, habitants_eixos_prime, iatc, iac, idc"
- },
- "condemnats": {
-  "estat": "avís",
-  "intent": "2026-12-04T08:42:29Z",
-  "ok": null,
-  "durada": 49,
-  "resum": "INE condenados: 585 filas (2013-2025), origen 520, tipos 61\nERROR _poblacio: SSLError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /jaxiT3/files/t/es/csv_bdsc/56947.csv (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED]\nInterior detenciones: 14080 filas (2010-2025), países 52"
- },
  "conjuntura": {
   "estat": "ok",
   "intent": "2026-12-02T00:29:08Z",
@@ -76,26 +62,12 @@
   "durada": 18,
   "resum": "paro 2019: ya guardado\nparo 2020: ya guardado\nparo 2021: ya guardado\nparo 2022: ya guardado\nparo 2023: ya guardado\nparo 2024: ya guardado\nparo 2025: ya guardado\nparo 2026: 9470 filas de Girona, meses 202601-202610\ncontratos 2020: ya guardado\ncontratos 2021: ya guardado\ncontratos 2022: ya guardado\ncontratos 2023: ya guardado\ncontratos 2024: ya guardado\ncontratos 2025: ya guardado\ncontratos 2026: 9470 filas de Girona, meses 202601-202610\ndtes 2019: ya guardado\ndtes 2020: ya guardado\ndtes 2021: ya guardado\ndtes 2022: ya guardado\ndtes 2023: ya guardado\ndtes 2024: ya guardado\ndtes 2025: ya guardado\ndtes 2026: 9470 filas de Girona, meses 202601-202610"
  },
- "culte": {
-  "estat": "ok",
-  "intent": "2026-12-04T08:43:18Z",
-  "ok": "2026-12-04T08:43:18Z",
-  "durada": 50,
-  "resum": "Generalitat: 36582 filas (2020-2024), 7260 centros en 2024; OSM: 4763 de 4763 edificios religiosos con sección"
- },
  "cultura": {
   "estat": "avís",
   "intent": "2026-12-02T11:54:53Z",
   "ok": null,
   "durada": 1992,
   "resum": "encat.cat/Cercastat/Reserved.ReportViewerWebControl.axd?ReportSession=ltsuav551ex3cp45\nERROR DadesBib 2019: HTTPError: 502 Server Error: Bad Gateway for url: https://estadistiquesbiblioteques.gencat.cat/Cercastat/Reserved.ReportViewerWebControl.axd?ReportSession=gucm4fbq0cgkzf45\nERROR DadesBib 2020: HTTPError: 502 Server Error: Bad Gateway for url: https://estadistiquesbiblioteques.gencat.cat/Cercastat/Reserved.ReportViewerWebControl.axd?ReportSession=3du55mqsc1cjrw55\nERROR DadesBib 2021: HTTPError: 502 Server Error: Bad Gateway for url: https://estadistiquesbiblioteques.gencat.cat/Cercastat/Reserved.ReportViewerWebControl.axd?ReportSession=v3ymc3uqxbv1ks45\nERROR DadesBib 2022: HTTPError: 502 Server Error: Bad Gateway for url: https://estadistiquesbiblioteques.gencat.cat/Cercastat/Reserved.ReportViewerWebControl.axd?ReportSession=zns2te450nubnais\nERROR DadesBib 2023: HTTPError: 502 Server Error: Bad Gateway for url: https://estadistiquesbiblioteques.gencat.cat/Cercastat/Reserved.ReportViewerWebControl.axd?ReportSession=njq5si3r03dgctin\nERROR DadesBib 2024: HTTPError: 502 Server Error: Bad Gateway for url: https://estadistiquesbiblioteques.gencat.cat/Cercastat/Reserved.ReportViewerWebControl.axd?ReportSession=sqcfys45eipqgd45\nERROR DadesBib 2025: HTTPError: 502 Server Error: Bad Gateway for url: https://estadistiquesbiblioteques.gencat.cat/Cercastat/Reserved.ReportViewerWebControl.axd?ReportSession=d00d0wazost3owuo\nDadesBib municipios: años descargados [], 0 ya al día (1977 s)"
- },
- "demografia": {
-  "estat": "ok",
-  "intent": "2026-12-04T09:58:12Z",
-  "ok": "2026-12-04T09:58:12Z",
-  "durada": 856,
-  "resum": "ovincia: 53 series, último año 2025\nINE 1478 IDB: indicador coyuntural de fecundidad por provincia: 265 series, último año 2025\nINE 1581 IDB: edad media a la maternidad por provincia: 261 series, último año 2025\nINE 1482 IDB: tasa bruta de mortalidad por provincia: 53 series, último año 2025\nINE 1484 IDB: tasa de mortalidad infantil por provincia: 159 series, último año 2025\nINE 1487 IDB: saldo vegetativo por mil habitantes por provincia: 53 series, último año 2025\nINE 1485 IDB: esperanza de vida al nacimiento por provincia: 156 series, último año 2025\nINE 73035 ECM: defunciones por causas (capítulos) por sexo y provincia: 2862 series, último año 2025\nINE 6510 Nacimientos por grupo de edad de la madre (Girona): 135 series, último año 2025\nINE 6549 Defunciones por sexo y grupo de edad (Girona): 315 series, último año 2025\nCatSalut diario: 2017-01-01 a 2026-11-20, Girona 672750 defunciones\nCatSalut por ABS y mes: 380 ABS, 2017-01 a 2026-11\nCatSalut por edad (RS Girona): 4036 filas\nnoms: años 1997-2025 (29 bajados), 1485 nombres en 2025; primeros BIEL y JULIA; comarcas ['$denoAmbit', 'Alt Camp', 'Alt Empordà', 'Alt Penedès', 'Alt Urgell', 'Anoia', 'Bages', 'Baix Camp', 'Baix Ebre', 'Baix Empordà', 'Baix Llobregat', 'Baix Penedès', 'Barcelonès', 'Berguedà', 'Conca de Barberà', 'Garraf', 'Garrotxa', 'Gironès', 'Maresme', 'Montsià', 'Osona', \"Pla d'Urgell\", \"Pla de l'Estany\", 'Segarra', 'Segrià', 'Selva', 'Tarragonès', 'Terra Alta', 'Urgell', 'Vallès Occidental', 'Vallès Oriental']"
  },
  "dgt": {
   "estat": "avís",
@@ -167,12 +139,12 @@
   "durada": 53,
   "resum": "5117 secciones, 947 municipios (CRS origen EPSG:25830)\n1394251 de 1394514 edificios asignados a 5117 secciones"
  },
- "interior": {
-  "estat": "ok",
-  "intent": "2026-12-04T09:55:41Z",
-  "ok": "2026-12-04T09:55:41Z",
-  "durada": 57,
-  "resum": "2019T4: 3 tablas\n2020T4: 3 tablas\n2021T4: 3 tablas\n2022T4: 3 tablas\n2023T4: 3 tablas\n2024T4: 3 tablas\n2025T4: 3 tablas\n2026T2: 3 tablas\nmunicipios de Girona: Amposta, Badalona, Banyoles, Barberà del Vallès, Barcelona, Blanes, Calafell, Calella, Cambrils, Castellar del Vallès, Castelldefels, Cerdanyola del Vallès, Cornellà de Llobregat, Esparreguera, Esplugues de Llobregat, Figueres, Gavà, Girona, Granollers, Hospitalet de Llobregat (L'), Igualada, Les Franqueses del Vallès, Lleida, Lloret de Mar, Manlleu, Manresa, Martorell, Masnou (El), Mataró, Molins de Rei, Mollet del Vallès, Montcada i Reixac, Olesa de Montserrat, Olot, Palafrugell, Pineda de Mar, Prat de Llobregat (El), Premià de Mar, Reus, Ripollet, Roses, Rubí, Sabadell, Salou, Salt, Sant Adrià de Besòs, Sant Andreu de la Barca, Sant Boi de Llobregat, Sant Cugat del Vallès, Sant Feliu de Guíxols, Sant Feliu de Llobregat, Sant Joan Despí, Sant Just Desvern, Sant Pere de Ribes, Sant Quirze del Vallès, Sant Vicenç dels Horts, Santa Coloma de Gramenet, Santa Perpètua de Mogoda, Sitges, Tarragona, Terrassa, Tortosa, Valls, Vendrell (El), Vic, Vila-seca, Viladecans, Vilafranca del Penedès, Vilanova i la Geltrú, Vilassar de Mar; años 2018-2026; último periodo: 2026T2"
+ "imv": {
+  "estat": "avís",
+  "intent": "2026-12-04T12:01:45Z",
+  "ok": null,
+  "durada": 32,
+  "resum": "IMV: 34 dosieres (202401–202610), 34 meses nuevos, 34 en total\nGirona 2026-10: 12,367 hogares, 42,654 personas\npoblación: ERROR SSLError: HTTPSConnectionPool(host='www.ine.es', port=443): Max retries exceeded with url: /jaxiT3/files/t/es/csv_bdsc/56947.csv (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED]"
  },
  "inundacio": {
   "estat": "ok",
@@ -265,33 +237,12 @@
   "durada": 1,
   "resum": "947 municipios, 43 comarcas"
  },
- "transit": {
-  "estat": "ok",
-  "intent": "2026-12-04T09:55:01Z",
-  "ok": "2026-12-04T09:55:01Z",
-  "durada": 40,
-  "resum": "SCT: 24478 accidentes graves en la provincia (2010-2023), 894 municipios; Cataluña 112 filas\nDGT 2014: 951 municipios de Girona; urbanas Girona 16305 accidentes, 115 muertos; España 56423\nDGT 2015: 951 municipios de Girona; urbanas Girona 17279 accidentes, 102 muertos; España 63198\nDGT 2016: 951 municipios de Girona; urbanas Girona 18218 accidentes, 100 muertos; España 65641\nDGT 2017: 951 municipios de Girona; urbanas Girona 18097 accidentes, 94 muertos; España 64740\nDGT 2018: 951 municipios de Girona; urbanas Girona 18052 accidentes, 105 muertos; España 64407\nDGT 2019: 951 municipios de Girona; urbanas Girona 18156 accidentes, 105 muertos; España 66741\nDGT 2020: 951 municipios de Girona; urbanas Girona 12347 accidentes, 81 muertos; España 46348\nDGT 2021: 951 municipios de Girona; urbanas Girona 14937 accidentes, 85 muertos; España 58082\nDGT 2022: 951 municipios de Girona; urbanas Girona 15509 accidentes, 86 muertos; España 64616\nDGT 2023: 951 municipios de Girona; urbanas Girona 15513 accidentes, 107 muertos; España 65976\nDGT 2024: 951 municipios de Girona; urbanas Girona 15361 accidentes, 95 muertos; España 66224\nDGT 2025: todavía no publicado\nMossos: 190 meses, último 2026-10 (Girona 2083 intervenciones)"
- },
  "tributs": {
   "estat": "ok",
   "intent": "2026-12-01T19:02:34Z",
   "ok": "2026-12-01T19:02:34Z",
   "durada": 2753,
   "resum": "2000: 946 municipios de Girona, 7581 de España\n2001: 946 municipios de Girona, 7585 de España\n2002: 946 municipios de Girona, 7586 de España\n2003: 946 municipios de Girona, 7586 de España\n2004: 946 municipios de Girona, 7499 de España\n2005: 945 municipios de Girona, 7452 de España\n2006: 943 municipios de Girona, 7396 de España\n2007: 946 municipios de Girona, 7474 de España\n2008: 943 municipios de Girona, 7425 de España\n2009: 946 municipios de Girona, 7528 de España\n2010: 946 municipios de Girona, 7574 de España\n2011: 944 municipios de Girona, 7536 de España\n2012: 932 municipios de Girona, 7541 de España\n2013: 944 municipios de Girona, 7567 de España\n2014: 943 municipios de Girona, 7563 de España\n2015: 946 municipios de Girona, 7591 de España\n2016: 947 municipios de Girona, 7583 de España\n2017: 946 municipios de Girona, 7596 de España\n2018: 947 municipios de Girona, 7601 de España\n2019: 947 municipios de Girona, 7607 de España\n2020: 947 municipios de Girona, 7608 de España\n2021: 947 municipios de Girona, 7608 de España\n2022: 928 municipios de Girona, 7486 de España\n2023: 928 municipios de Girona, 7491 de España\n2024: 938 municipios de Girona, 7516 de España\n2025: 924 municipios de Girona, 7399 de España\n2026: 916 municipios de Girona, 7391 de España"
- },
- "turisme": {
-  "estat": "ok",
-  "intent": "2026-12-04T10:12:29Z",
-  "ok": "2026-12-04T10:12:29Z",
-  "durada": 6251,
-  "resum": "y ocupación por puntos turísticos (base nueva): 133 series\nINE 2063 Apartamentos: viajeros y pernoctaciones por provincias: 4 series\nINE 2072 Apartamentos: plazas, ocupación y personal por provincias: 6 series\nINE 2061 Apartamentos: estancia media por provincias: 1 series\nINE 2073 Turismo rural: viajeros y pernoctaciones por provincias: 4 series\nINE 2070 Turismo rural: plazas, ocupación y personal por provincias: 6 series\nINE 2067 Turismo rural: estancia media por provincias: 1 series\nINE 48427 Pernoctaciones en alojamientos turísticos y de corta estancia por provincias (mensual): 6 series\nINE 48440 Ocupación en alojamientos turísticos y de corta estancia (anual): 9 series\nINE 23998 EGATUR: gasto de los turistas internacionales por CCAA de destino: 16 series\nINE 24745 EGATUR: partidas de gasto por CCAA: 32 series\nINE 23988 FRONTUR: turistas internacionales por CCAA de destino: 4 series\nINE 52047 Turistas extranjeros por provincia de destino y país (telefonía móvil): 1266 series\nINE 52997 Turistas residentes por provincia de destino y provincia de origen (telefonía móvil): 1251 series\nXifra: només Girona\nTelefonía móvil int (53464): 947 municipios\nTelefonía móvil rec (52048): 947 municipios (INE: {'status': 'No puede mostrarse por restricciones de volumen'})\nViviendas turísticas INE 39363 (viviendas y plazas): 947 municipios\nViviendas turísticas INE 39366 (porcentaje sobre las viviendas): 947 municipios\n2nmt-74sj → ieet_comarques.csv: 790 files\n83qv-sib8 → platges.csv: 0 files"
- },
- "urbans": {
-  "estat": "ok",
-  "intent": "2026-12-04T09:56:38Z",
-  "ok": "2026-12-04T09:56:38Z",
-  "durada": 94,
-  "resum": "64 indicadores, 434 municipios de España (10 de Girona), 2010-2025; AUF y conurbación de Girona: 795 valores"
  },
  "vehicles": {
   "estat": "ok",
