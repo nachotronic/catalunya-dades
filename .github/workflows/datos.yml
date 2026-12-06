@@ -17,6 +17,7 @@ on:
   schedule:
     - cron: "30 3 * * 2"  # martes a las 03:30 UTC (Girona se actualiza los lunes)
     - cron: "30 4 6 * *"  # día 6 de cada mes: las fuentes lentas (FUENTES_LENTES)
+    - cron: "30 3 * * 4"  # jueves: subastas BOE y licitaciones PLACSP (FUENTES_CONTRACTES), cada una con su límite de tiempo
 
 permissions:
   contents: write
@@ -33,6 +34,8 @@ env:
   FUENTES_CAT: "territorio geometria padro emex conjuntura nacionalitat catastro ine generalitat mitma educacio eleccions pressupostos tributs aeat afiliacio dgt salut policia cgpj cultura social diners_publics cadastre energia llistes_espera xifra_treball vehicles gbif emergencies medi_ambient zqa risc_incendi inundacio aigua_bany aigua liquidacions imv habitatge ine_cens condemnats culte transit urbans demografia eurostat banca pensions hospitals sinistralitat comparativa"
   # Fuentes que tardan horas (una consulta por municipio o por sección): una vez al mes
   FUENTES_LENTES: "comerc turisme insolacio"
+  # Subastas del BOE y licitaciones de la Plataforma de Contratación: descargas incrementales de hasta 60 y 100 min, aparte
+  FUENTES_CONTRACTES: "subastes placsp"
 
 jobs:
   actualizar:
@@ -69,7 +72,7 @@ jobs:
       - name: Descargar y procesar
         timeout-minutes: 300
         if: (inputs.fuentes || env.FUENTES || env.FUENTES_CAT) != 'cap'
-        run: python scripts/actualizar.py ${{ inputs.fuentes || env.FUENTES || (github.event.schedule == '30 4 6 * *' && env.FUENTES_LENTES) || env.FUENTES_CAT }}
+        run: python scripts/actualizar.py ${{ inputs.fuentes || env.FUENTES || (github.event.schedule == '30 4 6 * *' && env.FUENTES_LENTES) || (github.event.schedule == '30 3 * * 4' && env.FUENTES_CONTRACTES) || env.FUENTES_CAT }}
       - name: Guardar resultados
         if: always()
         run: |
