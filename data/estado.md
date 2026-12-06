@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-04 15:37 UTC
+Última ejecución: 2026-12-06 16:48 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -37,8 +37,8 @@
 | cgpj — CGPJ, estadística judicial per partit judicial | ok | 2026-12-02 11:52 | 2026-12-02 11:52 | trimestral |
 | interior — Ministerio del Interior, Balance de Criminalidad | — | — | — | trimestral |
 | condemnats — INE, condemnats per nacionalitat, i Interior, detinguts i investigats estrangers | — | — | — | anual |
-| comerc — Generalitat, cens d'establiments comercials i ocupació comercial | — | — | — | anual |
-| turisme — Turisme: INE (ocupació, rendibilitat, despesa, telefonia mòbil), Xifra i Generalitat | — | — | — | mensual |
+| comerc — Generalitat, cens d'establiments comercials i ocupació comercial | ok | 2026-12-06 13:51 | 2026-12-06 13:51 | anual |
+| turisme — Turisme: INE (ocupació, rendibilitat, despesa, telefonia mòbil), Xifra i Generalitat | ok | 2026-12-06 14:24 | 2026-12-06 14:24 | mensual |
 | cadastre — Catastro, estadístiques per municipi i districte censal | ok | 2026-12-02 15:08 | 2026-12-02 15:08 | anual |
 | habitatge — Generalitat: habitatges iniciats i acabats, HPO, cèdules, impost de pisos buits i mapa urbanístic | — | — | — | anual/trimestral |
 | emq — ATM Girona, Enquesta de Mobilitat Quotidiana 2024-2025 (visor Power BI) | — | — | — | per edició |
@@ -57,7 +57,7 @@
 | notariado — Consell General del Notariat: herències, testaments, donacions, poders, hipoteques i societats per província | — | — | — | mensual/trimestral |
 | xifra_treball — Xifra, Diputació de Girona: mercat de treball per municipi (població activa i taxa d'atur registral, atur, contractes, llocs de treball i ocupats), trimestral | ok | 2026-12-03 01:55 | 2026-12-03 01:55 | mensual |
 | xifra_municipal — Xifra, Diputació de Girona: policia local, lloc de naixement, cens d'habitatges 2021, romanent, resultat pressupostari, cost efectiu dels serveis i turisme per comarca | — | — | — | mensual |
-| insolacio — Sol i potencial fotovoltaic: hores de sol, irradiació i producció d'una placa (PVGIS, Comissió Europea) i irradiació mesurada (Meteocat) | — | — | — | fix (mitjanes climàtiques) |
+| insolacio — Sol i potencial fotovoltaic: hores de sol, irradiació i producció d'una placa (PVGIS, Comissió Europea) i irradiació mesurada (Meteocat) | ok | 2026-12-06 15:44 | 2026-12-06 15:44 | fix (mitjanes climàtiques) |
 | inundacio — Zones inundables (10, 100 i 500 anys), zona de flux preferent, àrees de risc i inundacions històriques (Agència Catalana de l'Aigua), creuades amb els habitatges del Cadastre | ok | 2026-12-03 09:56 | 2026-12-03 09:56 | anual |
 | risc_incendi — Risc d'incendi forestal: perímetres cremats des del 1986, mapa de perill bàsic, municipis d'alt risc i perímetres de protecció prioritària (Departament d'Agricultura) | ok | 2026-12-03 09:55 | 2026-12-03 09:55 | anual |
 | soroll — Mapes de soroll: mapa estratègic de l'aglomeració del Gironès i de les carreteres de la Generalitat (Direcció General de Qualitat Ambiental), carreteres de l'Estat (SICA, MITECO) i mapes de capacitat acústica | — | — | — | per fase (cada 5 anys) |
@@ -73,25 +73,72 @@
 | hospitals — Ministerio de Sanidad, Catàleg Nacional d'Hospitals: llits, gestió i equips per hospital | — | — | — | anual |
 | sinistralitat — Idescat (Departament d'Empresa i Treball): accidents de treball amb baixa per comarca i província | — | — | — | anual |
 | comparativa — Catalunya davant d'Espanya: pobresa i desigualtat (INE, ECV), salaris (EAES), cost laboral (ETCL), comerç al detall (ICM), població trimestral per província (ECP), deute de la Generalitat (Banco de España) i llistes d'espera per comunitat (Ministerio de Sanidad, SISLE) | ok | 2026-12-04 15:36 | 2026-12-04 15:36 | mensual/trimestral/semestral |
+| subastes — BOE, Portal de Subastas: subhastes judicials, de l'AEAT, de la Seguretat Social i notarials | — | — | — | setmanal |
+| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | — | — | — | setmanal |
 
 ## Detalle de la última ejecución
 
-### comparativa: ok (53 s)
+### comerc: ok (1990 s)
 
 ```
-INE 76847 (ecv_arope): 96 valores, 2014–2025
-INE 76846 (ecv_desig): 144 valores, 2008–2025
-INE 9972 (ecv_carencia): 380 valores, 2004–2025
-INE 9990 (ecv_finmes): 291 valores, 2004–2025
-INE 28191 (eaes): 612 valores, 2008–2024
-INE 79662 (etcl): 1036 valores, 2008T1–2026T2
-INE 75808 (icm): 2360 valores, 2000-01–2026-10
-INE 59589 (ecp): 620 valores, último 2026-10-01
-BdE deuda de las CCAA: 486 valores, último 2026-06
-SISLE por comunidad: 20 semestres, 2016-12–2026-06
-SISLE 2012-12: sin datos de Cataluña
-SISLE 2013-12: sin datos de Cataluña
-SISLE 2014-12: sin datos de Cataluña
-SISLE 2015-12: sin datos de Cataluña
-SISLE 2016-06: sin datos de Cataluña
+CECC 4735 files, anys 2017,2018,2019,2021,2023, 944 municipis de Girona; Sectors per municipi (API): 947 consultes, 4539 municipi-any; 59 municipi-any sense establiments (l'API no en té fitxa); l'API no té 122 municipi-any antics: Hospitalet de Llobregat, l' 2021, Prat de Llobregat, el 2021, Vendrell, el 2021, Masnou, el 2021, Franqueses del Vallès, les 2021, Garriga, la 2021, Llagosta, la 2021, Seu d'Urgell, la 2021, Bisbal d'Empordà, la 2021, Roca del Vallès, la 2021, Escala, l' 2021, Ametlla del Vallès, l' 2021, Ametlla de; Mapa del Comerç 2022: 67 ciutats, 67 de Girona; IATC: 34 zones a Catalunya, 34 a Girona (Barcelona, Girona, Lleida, Tarragona); Llicències comercials: 260 a Girona; Mapa Comercial 2024: 8 files, columnes ciutat, poblaci, rea_total_km2, total_actius, actius_km2, mercats_municipals, habitants_mercat, eixos_prime, habitants_eixos_prime, iatc, iac, idc
+```
+
+### turisme: ok (4758 s)
+
+```
+INE 2074 Hoteles: viajeros y pernoctaciones por CCAA y provincias: 18 series
+INE 2066 Hoteles: establecimientos, plazas, ocupación y personal por CCAA y provincias: 21 series
+INE 2065 Hoteles: estancia media por CCAA y provincias: 3 series
+INE 2069 Hoteles: procedencia de los viajeros por provincia: 280 series
+INE 2039 Hoteles: viajeros y pernoctaciones por zonas turísticas: 8 series
+INE 2013 Hoteles: plazas y ocupación por zonas turísticas: 14 series
+INE 2040 Hoteles: estancia media por zonas turísticas: 2 series
+INE 2078 Hoteles: viajeros y pernoctaciones por puntos turísticos: 36 series
+INE 75197 Hoteles: viajeros y pernoctaciones por puntos turísticos (base nueva): 36 series
+INE 2076 Hoteles: plazas y ocupación por puntos turísticos: 69 series
+INE 75198 Hoteles: plazas y ocupación por puntos turísticos (base nueva): 69 series
+INE 2077 Hoteles: estancia media por puntos turísticos: 9 series
+INE 2059 ADR por CCAA y provincias: 6 series
+INE 2057 RevPAR por CCAA y provincias: 6 series
+INE 46297 ADR por zonas turísticas: 4 series
+INE 46300 RevPAR por zonas turísticas: 4 series
+INE 46298 ADR por puntos turísticos: 18 series
+INE 46301 RevPAR por puntos turísticos: 18 series
+INE 2062 Campings: viajeros y pernoctaciones por provincias: 4 series
+INE 2064 Campings: parcelas, ocupación y personal por provincias: 7 series
+INE 2068 Campings: estancia media por provincias: 1 series
+INE 2047 Campings: viajeros y pernoctaciones por zonas turísticas: 8 series
+INE 2084 Campings: viajeros y pernoctaciones por puntos turísticos: 76 series
+INE 75194 Campings: viajeros y pernoctaciones por puntos turísticos (base nueva): 76 series
+INE 2085 Campings: plazas y ocupación por puntos turísticos: 133 series
+INE 75196 Campings: plazas y ocupación por puntos turísticos (base nueva): 133 series
+INE 2063 Apartamentos: viajeros y pernoctaciones por provincias: 4 series
+INE 2072 Apartamentos: plazas, ocupación y personal por provincias: 6 series
+INE 2061 Apartamentos: estancia media por provincias: 1 series
+INE 2073 Turismo rural: viajeros y pernoctaciones por provincias: 4 series
+INE 2070 Turismo rural: plazas, ocupación y personal por provincias: 6 series
+INE 2067 Turismo rural: estancia media por provincias: 1 series
+INE 48427 Pernoctaciones en alojamientos turísticos y de corta estancia por provincias (mensual): 6 series
+INE 48440 Ocupación en alojamientos turísticos y de corta estancia (anual): 9 series
+INE 23998 EGATUR: gasto de los turistas internacionales por CCAA de destino: 16 series
+INE 24745 EGATUR: partidas de gasto por CCAA: 32 series
+INE 23988 FRONTUR: turistas internacionales por CCAA de destino: 4 series
+INE 52047 Turistas extranjeros por provincia de destino y país (telefonía móvil): 1266 series
+INE 52997 Turistas residentes por provincia de destino y provincia de origen (telefonía móvil): 1251 series
+Xifra: només Girona
+Telefonía móvil int (53464): 947 municipios
+Telefonía móvil rec (52048): 947 municipios (INE: {'status': 'No puede mostrarse por restricciones de volumen'})
+Viviendas turísticas INE 39363 (viviendas y plazas): 947 municipios
+Viviendas turísticas INE 39366 (porcentaje sobre las viviendas): 947 municipios
+2nmt-74sj → ieet_comarques.csv: 790 files
+83qv-sib8 → platges.csv: 0 files
+```
+
+### insolacio: ok (3830 s)
+
+```
+PVGIS: 5117/5117 secciones, 10 referencias
+PVGIS anual: 2005-2023, 3 puntos
+meteocat: variables 1400=Irradiació solar global diària, 1401=Irradiació neta diària; 198 estaciones, 57823 filas
 ```
