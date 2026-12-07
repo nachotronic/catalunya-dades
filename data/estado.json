@@ -272,6 +272,13 @@
   "durada": 3,
   "resum": "EDPR 2026-11: 954 filas, 53 provincias\nTRPR 2026-11: 2438 filas, 53 provincias"
  },
+ "placsp": {
+  "estat": "ok",
+  "intent": "2026-12-07T12:03:59Z",
+  "ok": "2026-12-07T12:03:59Z",
+  "durada": 6055,
+  "resum": "202612: 7 entradas del ámbito (4 s); total 7\n202611: 1050 entradas del ámbito (305 s); total 667\n202610: 1140 entradas del ámbito (451 s); total 1093\n202609: 1700 entradas del ámbito (673 s); total 1439\n202608: 707 entradas del ámbito (806 s); total 1620\n202607: 1296 entradas del ámbito (943 s); total 2048\n202606: 1304 entradas del ámbito (1105 s); total 2398\n202605: 1086 entradas del ámbito (1252 s); total 2640\n202604: 1081 entradas del ámbito (1396 s); total 2878\n202603: 1110 entradas del ámbito (1581 s); total 3137\n202602: 923 entradas del ámbito (1969 s); total 3378\n202601: 806 entradas del ámbito (2187 s); total 3586\n2025: 11609 entradas del ámbito (4495 s); total 6403\n2024: 10800 entradas del ámbito (6054 s); total 8847\ntiempo agotado: quedan 6 periodos para la próxima vez"
+ },
  "policia": {
   "estat": "ok",
   "intent": "2026-12-02T09:41:15Z",
@@ -313,6 +320,13 @@
   "ok": "2026-12-02T11:38:22Z",
   "durada": 5,
   "resum": "RESES: 6874 servicios, 100% con municipio, 128,739 plazas\nservicios sociales: ssb_ateses 744 filas hasta 2024; menjador 744 filas hasta 2024; dependencia_grau 422 filas hasta 2024; teleassistencia 465 filas hasta 2025; ajuda_domicili 465 filas hasta 2025; prestacio_cuidador 465 filas hasta 2025; cuidadores 176,162 en Cataluña\nAirbnb: instantánea 2026-09-25 (nueva), 20470 anuncios, columnas ['id', 'name', 'host_id', 'host_profile_id', 'host_name', 'neighbourhood_group', 'neighbourhood', 'latitude', 'longitude', 'room_type', 'price', 'minimum_nights', 'number_of_reviews', 'last_review', 'reviews_per_month', 'calculated_host_listings_count', 'availability_365', 'number_of_reviews_ltm']"
+ },
+ "subastes": {
+  "estat": "ok",
+  "intent": "2026-12-07T11:52:42Z",
+  "ok": "2026-12-07T11:52:42Z",
+  "durada": 677,
+  "resum": "BOE subastas de inmuebles: 6111 leídas en 677 s; total 6080 (2025-01-02 – 2026-12-23)"
  },
  "territorio": {
   "estat": "ok",

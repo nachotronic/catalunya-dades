@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-06 21:47 UTC
+Última ejecución: 2026-12-07 13:44 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -73,145 +73,33 @@
 | hospitals — Ministerio de Sanidad, Catàleg Nacional d'Hospitals: llits, gestió i equips per hospital | — | — | — | anual |
 | sinistralitat — Idescat (Departament d'Empresa i Treball): accidents de treball amb baixa per comarca i província | — | — | — | anual |
 | comparativa — Catalunya davant d'Espanya: pobresa i desigualtat (INE, ECV), salaris (EAES), cost laboral (ETCL), comerç al detall (ICM), població trimestral per província (ECP), deute de la Generalitat (Banco de España) i llistes d'espera per comunitat (Ministerio de Sanidad, SISLE) | ok | 2026-12-04 15:36 | 2026-12-04 15:36 | mensual/trimestral/semestral |
-| subastes — BOE, Portal de Subastas: subhastes judicials, de l'AEAT, de la Seguretat Social i notarials | — | — | — | setmanal |
-| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | — | — | — | setmanal |
+| subastes — BOE, Portal de Subastas: subhastes judicials, de l'AEAT, de la Seguretat Social i notarials | ok | 2026-12-07 11:52 | 2026-12-07 11:52 | setmanal |
+| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | ok | 2026-12-07 12:03 | 2026-12-07 12:03 | setmanal |
 
 ## Detalle de la última ejecución
 
-### provincia: ok (881 s)
+### subastes: ok (677 s)
 
 ```
-76143 IPC, variación anual por provincias: 6 series
-76140 IPC, variación anual por CCAA: 6 series
-76134 IPC, variación anual nacional: 3 series
-76154 IPC por provincias y grupos (anual): 56 series
-76141 IPC por provincias y grupos (mensual): 112 series
-65349 EPA, tasas de actividad, paro y empleo por provincia: 18 series
-2074 Hoteles, viajeros y pernoctaciones por CCAA y provincias: 18 series
-2062 Campings, viajeros y pernoctaciones por provincias: 4 series
-6150 ETDP compraventa de viviendas (mensual): 15 series
-6155 ETDP compraventa de viviendas (anual): 15 series
-49280 ETDP compraventa de viviendas: 15 series
-6149 ETDP viviendas transmitidas: 18 series
-10744 Viviendas con ejecución hipotecaria por provincia: 6 series
-6454 Sociedades constituidas por provincias: 36 series
-6464 Sociedades disueltas por provincias: 12 series
-6295 Sociedades constituidas por provincias (mensual): 36 series
-6305 Sociedades disueltas por provincias (mensual): 12 series
-76417 Sociedades por provincias (base nueva): 60 series
-65335 EPA, tasas de paro por sexo y CCAA: 12 series
-2078 Hoteles por puntos turísticos: 52 series
-2039 Hoteles por zonas turísticas: 40 series
-2076 Hoteles: plazas y ocupación por puntos turísticos: 91 series
-3201 HPT: Hipotecas por naturaleza de la finca, meses, provincias, capital prestado y número e importe.: 100 series
-3230 HPT: Hipotecas por naturaleza de la finca, meses, provincias, interés del préstamo y número e importe.: 100 series
-3229 HPT: Hipotecas por naturaleza de la finca (rústicas), meses, provincias, tramos de extensión y número e importe. : 40 series
-3231 HPT: Hipotecas por naturaleza de la finca (urbanas), meses, provincias, tramos de extensión y número e importe.: 60 series
-3232 HPT: Hipotecas por naturaleza de la finca, meses, provincias y número e importe.: 24 series
-76317 HPT: Hipotecas constituidas sobre el total de fincas por naturaleza de la finca. Resultados nacionales y por provincias.: 24 series
-3233 HPT: Hipotecas constituídas en fincas rústicas y urbanas por meses, provincias y número e importe.: 4 series
-3234 HPT: Hipotecas constituídas en bienes muebles por meses, provincias y número e importe.: 4 series
-3235 HPT: Hipotecas anuales por naturaleza de la finca, provincias, capital prestado y número e importe.: 180 series
-3236 HPT: Hipotecas anuales por naturaleza de la finca, provincias, interés del préstamo y número e importe. : 180 series
-3237 HPT: Hipotecas anuales por naturaleza de la finca (rústicas), provincias, tramos de extensión y número e importe. : 60 series
-3238 HPT: Hipotecas anuales por naturaleza de la finca (urbanas), provincias, tramos de extensión y número e importe. : 80 series
-3239 HPT: Hipotecas anuales por naturaleza de la finca, provincias, entidad que concede el préstamo y número e importe.: 180 series
-3240 HPT: Hipotecas anuales por naturaleza de la finca, provincias, duración en años y número e importe.: 180 series
-3241 HPT: Resumen anual de hipotecas por provincias, naturaleza de la finca y número e importe.: 24 series
-3242 HPT: Resumen anual de hipotecas por provincias, bienes muebles y número e importe.: 12 series
-3222 HPT: Hipotecas canceladas registralmente por provincias, naturaleza de la finca y entidad prestamista: 18 series
-73035 ECM: Defunciones por causas (capítulos) por sexo y provincia: 108 series
-2063 EOAP: Viajeros y pernoctaciones por provincias: 4 series
-2061 EOAP: Estancia media por provincias: 1 series
-2072 EOAP: Plazas, apartamentos, grados de ocupación y personal empleado por provincias: 6 series
-49380 EOTR: Viajeros y pernoctaciones por provincias: 4 series
-2073 EOTR: Viajeros y pernoctaciones por provincias: 4 series
-2067 EOTR: Estancia media por provincias: 1 series
-2070 EOTR: Establecimientos, plazas, grados de ocupación y personal empleado por provincias: 6 series
+BOE subastas de inmuebles: 6111 leídas en 677 s; total 6080 (2025-01-02 – 2026-12-23)
 ```
 
-### notariado: ok (249 s)
+### placsp: ok (6055 s)
 
 ```
-población INE 56945: 53 zonas, años 2001-2026
-herencies: 50 provincias, Girona 234 valores, último (2026, 6)
-testaments: 50 provincias, Girona 78 valores, último (2026, 2)
-abintestat: 50 provincias, Girona 78 valores, último (2026, 2)
-donacions: 50 provincias, Girona 78 valores, último (2026, 2)
-poder_general: 50 provincias, Girona 78 valores, último (2026, 2)
-poder_plets: 50 provincias, Girona 234 valores, último (2026, 6)
-poder_altres: 50 provincias, Girona 234 valores, último (2026, 6)
-hip_vivenda: 50 provincias, Girona 468 valores, último (2026, 6)
-hip_total: 50 provincias, Girona 468 valores, último (2026, 6)
-cancel_hip: 50 provincias, Girona 468 valores, último (2026, 6)
-subrogacio: 50 provincias, Girona 156 valores, último (2026, 2)
-polissa: 50 provincias, Girona 468 valores, último (2026, 6)
-polissa_aval: 50 provincias, Girona 468 valores, último (2026, 6)
-societats: 50 provincias, Girona 390 valores, último (2026, 2)
-segregacio: 50 provincias, Girona 78 valores, último (2026, 2)
-subsanacio: 50 provincias, Girona 78 valores, último (2026, 2)
-actes.csv: 206452 filas, 16 indicadores
-```
-
-### exportacions: ok (64 s)
-
-```
-punto de partida: copia de girona-dades
-población INE (2852?nult=10): 53 zonas, años 2012-2021
-Sin cambios (99 periodos publicados, último 2026-09)
-```
-
-### interior: ok (60 s)
-
-```
-2019T4: 3 tablas
-2020T4: 3 tablas
-2021T4: 3 tablas
-2022T4: 3 tablas
-2023T4: 3 tablas
-2024T4: 3 tablas
-2025T4: 3 tablas
-2026T2: 3 tablas
-municipios de Girona: Amposta, Badalona, Banyoles, Barberà del Vallès, Barcelona, Blanes, Calafell, Calella, Cambrils, Castellar del Vallès, Castelldefels, Cerdanyola del Vallès, Cornellà de Llobregat, Esparreguera, Esplugues de Llobregat, Figueres, Gavà, Girona, Granollers, Hospitalet de Llobregat (L'), Igualada, Les Franqueses del Vallès, Lleida, Lloret de Mar, Manlleu, Manresa, Martorell, Masnou (El), Mataró, Molins de Rei, Mollet del Vallès, Montcada i Reixac, Olesa de Montserrat, Olot, Palafrugell, Pineda de Mar, Prat de Llobregat (El), Premià de Mar, Reus, Ripollet, Roses, Rubí, Sabadell, Salou, Salt, Sant Adrià de Besòs, Sant Andreu de la Barca, Sant Boi de Llobregat, Sant Cugat del Vallès, Sant Feliu de Guíxols, Sant Feliu de Llobregat, Sant Joan Despí, Sant Just Desvern, Sant Pere de Ribes, Sant Quirze del Vallès, Sant Vicenç dels Horts, Santa Coloma de Gramenet, Santa Perpètua de Mogoda, Sitges, Tarragona, Terrassa, Tortosa, Valls, Vendrell (El), Vic, Vila-seca, Viladecans, Vilafranca del Penedès, Vilanova i la Geltrú, Vilassar de Mar; años 2018-2026; último periodo: 2026T2
-```
-
-### anuari_aeat: ok (88 s)
-
-```
-IRPF provincial: años 2009-2024
-salarios: años 2009-2025
-pensiones: años 2009-2025
-IRPF municipal: 96 municipios de Girona, años 2013-2024 (71 filas de España sin código)
-```
-
-### condemnats: ok (52 s)
-
-```
-INE condenados: 585 filas (2013-2025), origen 520, tipos 61
-INE población 56947: SSLError en www.ine.es; copia de girona-dades: 176400 filas, 2002-01-2026-01
-Interior detenciones: 14080 filas (2010-2025), países 52
-```
-
-### banca: ok (10 s)
-
-```
-BdE 4.28: 70765 filas, 219 provincias, 1970-12–2026-06
-Euríbor: 395 meses, 1994-01–2026-11, último 3.3139048 %
-```
-
-### pensions: ok (3 s)
-
-```
-EDPR 2026-11: 954 filas, 53 provincias
-TRPR 2026-11: 2438 filas, 53 provincias
-```
-
-### ine_cens: ok (155 s)
-
-```
-cens_sitprof (69993): 36900 files, anys 2021-2024, 615 àmbits; dimensions {'Sexo': ['Hombres', 'Mujeres', 'Total'], 'SITUACIÓN PROFESIONAL': ['Total', 'Trabajador por cuenta ajena fijo o indefinido, y otra situación', 'Trabajador por cuenta ajena temporal', 'Trabajador por cuenta propia que emplea personal', 'Trabajador por cuenta propia que no emplea personal'], 'Tipo de dato': ['Dato base'], 'Relación con la actividad': ['Ocupado/a']}
-ipva_mun (59060): 3346 files, anys 2011-2024, 126 àmbits; dimensions {'Tamaño de la vivienda': ['Total'], 'Tipo de dato': ['Variación anual', 'Índice']}
-ipva_prov (59058): 405 files, anys 2011-2024, 5 àmbits; dimensions {'Tamaño de la vivienda': ['Total'], 'Tipo de dato': ['Variación anual', 'Índice'], 'Tipo de vivienda': ['Vivienda colectiva', 'Vivienda unifamiliar']}
-divorcis (20173): 250 files, anys 2013-2025, 5 àmbits; dimensions {'Tipo de disolución matrimonial': ['Divorcios', 'Nulidades', 'Separaciones', 'Total'], 'Tipo de dato': ['Dato base']}
-nacionalitat_esp (70011): 234 files, anys 2013-2025, 2 àmbits; dimensions {'Sexo': ['Hombres', 'Mujeres', 'Total'], 'Tipo de dato': ['Dato base'], 'Modo de adquisición de la nacionalidad': ['Otros', 'Residencia', 'Total']}
+202612: 7 entradas del ámbito (4 s); total 7
+202611: 1050 entradas del ámbito (305 s); total 667
+202610: 1140 entradas del ámbito (451 s); total 1093
+202609: 1700 entradas del ámbito (673 s); total 1439
+202608: 707 entradas del ámbito (806 s); total 1620
+202607: 1296 entradas del ámbito (943 s); total 2048
+202606: 1304 entradas del ámbito (1105 s); total 2398
+202605: 1086 entradas del ámbito (1252 s); total 2640
+202604: 1081 entradas del ámbito (1396 s); total 2878
+202603: 1110 entradas del ámbito (1581 s); total 3137
+202602: 923 entradas del ámbito (1969 s); total 3378
+202601: 806 entradas del ámbito (2187 s); total 3586
+2025: 11609 entradas del ámbito (4495 s); total 6403
+2024: 10800 entradas del ámbito (6054 s); total 8847
+tiempo agotado: quedan 6 periodos para la próxima vez
 ```
