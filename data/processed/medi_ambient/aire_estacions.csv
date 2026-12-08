@@ -1,129 +1,129 @@
 codi_eoi,nom,municipi,ine,tipus,area,lat,lon,d0,d1,contaminants
 08015001,Badalona,Badalona,08015,traffic,urban,41.443584,2.23889,1991-01-01,2007-12-31,CO NO2 O3 SO2
-08015021,Badalona,Badalona,08015,background,urban,41.443985,2.2378986,2008-12-05,2026-12-03,CO NO2 O3 SO2
+08015021,Badalona,Badalona,08015,background,urban,41.443985,2.2378986,2008-12-05,2026-12-07,CO NO2 O3 SO2
 08019003,Barcelona (St. Gervasi),Barcelona,08019,traffic,urban,41.401128,2.146942,1991-01-02,1997-11-04,CO NO2 O3 SO2
-08019004,Barcelona (Poblenou),Barcelona,08019,background,urban,41.40388,2.204501,1991-01-01,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
+08019004,Barcelona (Poblenou),Barcelona,08019,background,urban,41.40388,2.204501,1991-01-01,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
 08019039,Barcelona (Sagrera),Barcelona,08019,traffic,urban,41.422213,2.190555,1992-04-24,2001-11-30,CO NO2 O3 PM10 SO2
-08019042,Barcelona (Sants),Barcelona,08019,background,urban,41.37878,2.133099,1994-05-13,2026-12-03,CO NO2 PM10 SO2
-08019043,Barcelona (Eixample),Barcelona,08019,traffic,urban,41.385315,2.1537998,1996-01-01,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-08019044,Barcelona (Gràcia - Sant Gervasi),Barcelona,08019,traffic,urban,41.398724,2.1533988,1997-11-04,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-08019050,Barcelona (Ciutadella),Barcelona,08019,background,urban,41.386406,2.1873982,2004-04-23,2026-12-03,CO NO2 O3 SO2
-08019054,Barcelona (Parc Vall Hebron),Barcelona,08019,background,urban,41.42611,2.1480017,2008-01-01,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
+08019042,Barcelona (Sants),Barcelona,08019,background,urban,41.37878,2.133099,1994-05-13,2026-12-07,CO NO2 PM10 SO2
+08019043,Barcelona (Eixample),Barcelona,08019,traffic,urban,41.385315,2.1537998,1996-01-01,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+08019044,Barcelona (Gràcia - Sant Gervasi),Barcelona,08019,traffic,urban,41.398724,2.1533988,1997-11-04,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+08019050,Barcelona (Ciutadella),Barcelona,08019,background,urban,41.386406,2.1873982,2004-04-23,2026-12-07,CO NO2 O3 SO2
+08019054,Barcelona (Parc Vall Hebron),Barcelona,08019,background,urban,41.42611,2.1480017,2008-01-01,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
 08019056,Barcelona (Torre Girona),Barcelona,08019,background,urban,41.389726,2.115836,2010-04-01,2011-02-28,CO NO2 O3 SO2
-08019057,Barcelona (Palau Reial),Barcelona,08019,background,urban,41.38749,2.1151996,2011-03-17,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-08019058,Barcelona (Observatori Fabra),Barcelona,08019,background,suburban,41.41843,2.1238973,2018-03-09,2026-12-03,NO2 O3 PM10
-08019060,Barcelona (Navas),Barcelona,08019,traffic,urban,41.41591,2.1870944,2025-06-30,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-08022006,Berga,Berga,08022,background,suburban,42.0979,1.8482014,2007-05-01,2026-12-03,CO NO2 O3 PM10 SO2
+08019057,Barcelona (Palau Reial),Barcelona,08019,background,urban,41.38749,2.1151996,2011-03-17,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+08019058,Barcelona (Observatori Fabra),Barcelona,08019,background,suburban,41.41843,2.1238973,2018-03-09,2026-12-07,NO2 O3 PM10
+08019060,Barcelona (Navas),Barcelona,08019,traffic,urban,41.41591,2.1870944,2025-06-30,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+08022006,Berga,Berga,08022,background,suburban,42.0979,1.8482014,2007-05-01,2026-12-07,CO NO2 O3 PM10 SO2
 08058003,Castellet i la Gornal,Castellet i la Gornal,08058,background,rural,41.244884,1.6177006,2006-12-01,2020-01-29,NO2 PM10 SO2
 08073001,Cornellà de Llobregat (Allende - Bonveí),Cornellà de Llobregat,08073,traffic,urban,41.35638,2.076113,1991-01-01,2013-05-29,NO2 SO2
 08074001,Cubelles,Cubelles,08074,background,peri-urban,41.208614,1.673054,1993-01-01,2004-02-04,SO2
 08074005,Cubelles (Poliesportiu),Cubelles,08074,background,suburban,41.202198,1.6722002,2004-11-25,2025-01-09,NO2 O3 PM10 SO2
-08074006,Cubelles (Poliesportiu),Cubelles,08074,background,suburban,41.202198,1.6722002,2024-09-30,2026-12-03,NO2 O3 PM10 PM2.5 SO2
+08074006,Cubelles (Poliesportiu),Cubelles,08074,background,suburban,41.202198,1.6722002,2024-09-30,2026-12-07,NO2 O3 PM10 PM2.5 SO2
 08080001,Fígols (roca del Querol),Fígols,08080,industrial,rural,42.177772,1.835,2003-08-07,2012-02-29,PM10 SO2
 08089002,Gavà (pl. Balmes),Gavà,08089,background,urban,41.303897,2.000276,1993-11-12,1999-01-19,SO2
 08089003,Gavà,Gavà,08089,background,peri-urban,41.303038,1.991389,2004-08-13,2009-07-02,NO2 O3 SO2
 08089004,Gavà (c/Girona - c/Progrés),Gavà,08089,traffic,peri-urban,41.300574,2.013889,1999-02-22,2004-08-09,NO2 O3 PM10 SO2
-08089005,Gavà,Gavà,08089,background,suburban,41.303097,1.9914981,2008-11-23,2026-12-03,CO NO2 O3 SO2
+08089005,Gavà,Gavà,08089,background,suburban,41.303097,1.9914981,2008-11-23,2026-12-07,CO NO2 O3 SO2
 08096010,Granollers (av. Joan Prim),Granollers,08096,traffic,urban,41.6153,2.290834,1992-02-28,2001-12-31,CO NO2 O3 SO2
 08096011,Granollers (c/ Joan Vinyoli),Granollers,08096,industrial,peri-urban,41.599429,2.279169,1994-08-03,2008-04-25,CO NO2 O3 SO2
-08096014,Granollers,Granollers,08096,traffic,urban,41.598682,2.2870984,2008-11-12,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-08101001,L'Hospitalet de Llobregat,"Hospitalet de Llobregat, l'",08101,background,urban,41.370476,2.1149993,1991-01-01,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
+08096014,Granollers,Granollers,08096,traffic,urban,41.598682,2.2870984,2008-11-12,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+08101001,L'Hospitalet de Llobregat,"Hospitalet de Llobregat, l'",08101,background,urban,41.370476,2.1149993,1991-01-01,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
 08102005,Igualada,Igualada,08102,industrial,suburban,41.5784,1.6230061,1991-06-15,2025-01-09,CO NO2 O3 PM10 PM2.5 SO2
-08102007,Igualada,Igualada,08102,background,suburban,41.5784,1.6230061,2024-09-30,2026-12-03,NO2 O3 PM10 PM2.5 SO2
-08112003,Manlleu,Manlleu,08112,background,suburban,42.003307,2.2872992,2011-01-01,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-08113007,Manresa,Manresa,08113,traffic,urban,41.730293,1.8253003,1991-04-25,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-08114006,Martorell,Martorell,08114,background,suburban,41.475384,1.9212021,1991-11-20,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
+08102007,Igualada,Igualada,08102,background,suburban,41.5784,1.6230061,2024-09-30,2026-12-07,NO2 O3 PM10 PM2.5 SO2
+08112003,Manlleu,Manlleu,08112,background,suburban,42.003307,2.2872992,2011-01-01,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+08113007,Manresa,Manresa,08113,traffic,urban,41.730293,1.8253003,1991-04-25,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+08114006,Martorell,Martorell,08114,background,suburban,41.475384,1.9212021,1991-11-20,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
 08121007,Mataró,Mataró,08121,traffic,urban,41.540013,2.429725,1992-01-31,2001-12-31,CO NO2 O3 SO2
-08121013,Mataró,Mataró,08121,background,urban,41.547176,2.4432983,2005-10-20,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
+08121013,Mataró,Mataró,08121,background,urban,41.547176,2.4432983,2005-10-20,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
 08124005,Mollet del Vallès,Mollet del Vallès,08124,industrial,peri-urban,41.534455,2.209165,1992-01-16,2001-12-31,CO NO2 O3 SO2
-08124009,Mollet del Vallès,Mollet del Vallès,08124,traffic,suburban,41.549183,2.2120984,2005-08-01,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-08125002,Montcada i Reixac,Montcada i Reixac,08125,traffic,suburban,41.48197,2.1882975,1991-01-01,2026-12-03,CO NO2 O3 PM10 SO2
-08125013,Montcada i Reixac (Can Sant Joan),Montcada i Reixac,08125,industrial,suburban,41.469826,2.1842353,2010-02-01,2026-12-03,PM10
+08124009,Mollet del Vallès,Mollet del Vallès,08124,traffic,suburban,41.549183,2.2120984,2005-08-01,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+08125002,Montcada i Reixac,Montcada i Reixac,08125,traffic,suburban,41.48197,2.1882975,1991-01-01,2026-12-07,CO NO2 O3 PM10 SO2
+08125013,Montcada i Reixac (Can Sant Joan),Montcada i Reixac,08125,industrial,suburban,41.469826,2.1842353,2010-02-01,2026-12-07,PM10
 08136005,Montornès del Vallès (pl. del Poble),Montornès del Vallès,08136,industrial,peri-urban,41.552504,2.266942,1995-06-30,2011-09-22,SO2
-08137001,Montseny (La Castanya),Montseny,08137,background,rural,41.77928,2.358002,2008-07-29,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
+08137001,Montseny (La Castanya),Montseny,08137,background,rural,41.77928,2.358002,2008-07-29,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
 08142002,la Nou de Berguedà (Malanyeu),"Nou de Berguedà, la",08142,industrial,rural,42.195534,1.891947,1991-03-11,2012-02-29,NO2 PM10
-08157003,Pallejà (Roca de Vilana),Pallejà,08157,industrial,suburban,41.41528,1.9905012,2011-10-06,2026-12-03,NO2 SO2
+08157003,Pallejà (Roca de Vilana),Pallejà,08157,industrial,suburban,41.41528,1.9905012,2011-10-06,2026-12-07,NO2 SO2
 08169006,el Prat de Llobregat (església),"Prat de Llobregat, el",08169,traffic,peri-urban,41.331399,2.092499,1991-12-16,2009-12-11,NO2 SO2
 08169007,el Prat de Llobregat (Sant Cosme),"Prat de Llobregat, el",08169,traffic,peri-urban,41.316961,2.08222,2008-11-24,2009-06-01,CO NO2 O3 SO2
-08169008,El Prat de Llobregat (Jardins de la Pau),"Prat de Llobregat, el",08169,background,suburban,41.321487,2.0977015,2009-12-01,2026-12-03,NO2 O3 SO2
-08169009,El Prat de Llobregat (Sagnier),"Prat de Llobregat, el",08169,background,suburban,41.321774,2.0821,2011-02-01,2026-12-03,CO NO2 O3 SO2
+08169008,El Prat de Llobregat (Jardins de la Pau),"Prat de Llobregat, el",08169,background,suburban,41.321487,2.0977015,2009-12-01,2026-12-07,NO2 O3 SO2
+08169009,El Prat de Llobregat (Sagnier),"Prat de Llobregat, el",08169,background,suburban,41.321774,2.0821,2011-02-01,2026-12-07,CO NO2 O3 SO2
 08180003,Ripollet,Ripollet,08180,traffic,urban,41.496927,2.15278,1991-01-11,1998-02-21,SO2
 08184005,Rubí,Rubí,08184,traffic,peri-urban,41.487473,2.028889,1992-10-22,2001-12-31,CO NO2 SO2
-08184006,Rubí,Rubí,08184,background,urban,41.492115,2.0424972,2004-06-01,2026-12-03,CO NO2 O3 PM10 SO2
+08184006,Rubí,Rubí,08184,background,urban,41.492115,2.0424972,2004-06-01,2026-12-07,CO NO2 O3 PM10 SO2
 08187010,Sabadell (pl. Creu de Barberà),Sabadell,08187,traffic,urban,41.528898,2.117222,1992-01-01,2001-12-30,CO NO2 O3 SO2
-08187012,Sabadell,Sabadell,08187,traffic,urban,41.561214,2.1011107,1992-07-16,2026-12-03,NO2 O3 PM10 PM2.5
-08194008,Sant Adrià de Besòs,Sant Adrià de Besòs,08194,traffic,urban,41.425594,2.2221997,1991-01-10,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-08196001,Sant Andreu de la Barca,Sant Andreu de la Barca,08196,traffic,urban,41.4508,1.9748996,1991-01-01,2026-12-03,NO2 O3 PM10 PM2.5 SO2
-08202001,Sant Celoni,Sant Celoni,08202,background,suburban,41.6891,2.495701,1992-09-08,2026-12-03,NO2 O3 PM10 PM2.5 SO2
-08205002,Sant Cugat del Vallès,Sant Cugat del Vallès,08205,background,urban,41.476814,2.0889983,1993-05-20,2026-12-03,CO NO2 O3 SO2
+08187012,Sabadell,Sabadell,08187,traffic,urban,41.561214,2.1011107,1992-07-16,2026-12-07,NO2 O3 PM10 PM2.5
+08194008,Sant Adrià de Besòs,Sant Adrià de Besòs,08194,traffic,urban,41.425594,2.2221997,1991-01-10,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+08196001,Sant Andreu de la Barca,Sant Andreu de la Barca,08196,traffic,urban,41.4508,1.9748996,1991-01-01,2026-12-07,NO2 O3 PM10 PM2.5 SO2
+08202001,Sant Celoni,Sant Celoni,08202,background,suburban,41.6891,2.495701,1992-09-08,2026-12-07,NO2 O3 PM10 PM2.5 SO2
+08205002,Sant Cugat del Vallès,Sant Cugat del Vallès,08205,background,urban,41.476814,2.0889983,1993-05-20,2026-12-07,CO NO2 O3 SO2
 08209001,Sant Fost de Campsentelles,Sant Fost de Campsentelles,08209,industrial,peri-urban,41.527752,2.222223,1992-06-23,2000-12-31,NO2 SO2
 08211004,Sant Feliu de Ll. (CEIP Marti i Pol),Sant Feliu de Llobregat,08211,industrial,suburban,41.386574,2.0573997,2013-01-01,2019-02-01,NO2 SO2
 08221004,Sant Just Desvern (CEIP Montseny),Sant Just Desvern,08221,industrial,peri-urban,41.381877,2.066298,2013-01-01,2017-12-11,PM10
 08245005,Sta. Coloma de Gr. (c/ Bruc),Santa Coloma de Gramenet,08245,background,urban,41.451377,2.199998,1993-01-08,1996-10-22,CO NO2 SO2
-08245012,Santa Coloma de Gramenet,Santa Coloma de Gramenet,08245,background,urban,41.447422,2.209497,1996-10-25,2026-12-03,CO NO2 O3 SO2
-08251003,Sta. Margarida i els Monjos (La Ràpita),Santa Margarida i els Monjos,08251,industrial,rural,41.308426,1.6472995,2009-09-22,2026-12-03,NO2
-08252006,Barberà del Vallès,Barberà del Vallès,08252,background,urban,41.512684,2.1253984,1998-04-09,2026-12-03,CO NO2 SO2
-08259002,Santa Maria de Palautordera,Santa Maria de Palautordera,08259,background,rural,41.691273,2.4408977,1992-04-16,2026-12-03,O3
+08245012,Santa Coloma de Gramenet,Santa Coloma de Gramenet,08245,background,urban,41.447422,2.209497,1996-10-25,2026-12-07,CO NO2 O3 SO2
+08251003,Sta. Margarida i els Monjos (La Ràpita),Santa Margarida i els Monjos,08251,industrial,rural,41.308426,1.6472995,2009-09-22,2026-12-07,NO2
+08252006,Barberà del Vallès,Barberà del Vallès,08252,background,urban,41.512684,2.1253984,1998-04-09,2026-12-07,CO NO2 SO2
+08259002,Santa Maria de Palautordera,Santa Maria de Palautordera,08259,background,rural,41.691273,2.4408977,1992-04-16,2026-12-07,O3
 08260009,Sta. Perpètua de Mogoda,Santa Perpètua de Mogoda,08260,traffic,peri-urban,41.535831,2.182499,1995-01-01,2001-12-31,NO2 O3 SO2
-08260010,Santa Perpètua de Mogoda,Santa Perpètua de Mogoda,08260,traffic,suburban,41.526722,2.1838,2006-11-13,2026-12-03,NO2 O3 PM10 PM2.5 SO2
-08263001,Sant Vicenç dels Horts (Ribot),Sant Vicenç dels Horts,08263,background,suburban,41.39219,2.0097985,1991-01-01,2026-12-03,NO2 O3 PM10 SO2
-08263007,Sant Vicenç dels Horts,Sant Vicenç dels Horts,08263,industrial,suburban,41.400845,1.9997202,2011-12-16,2026-12-03,NO2 SO2
+08260010,Santa Perpètua de Mogoda,Santa Perpètua de Mogoda,08260,traffic,suburban,41.526722,2.1838,2006-11-13,2026-12-07,NO2 O3 PM10 PM2.5 SO2
+08263001,Sant Vicenç dels Horts (Ribot),Sant Vicenç dels Horts,08263,background,suburban,41.39219,2.0097985,1991-01-01,2026-12-07,NO2 O3 PM10 SO2
+08263007,Sant Vicenç dels Horts,Sant Vicenç dels Horts,08263,industrial,suburban,41.400845,1.9997202,2011-12-16,2026-12-07,NO2 SO2
 08268003,Cercs (St. Corneli),Cercs,08268,industrial,rural,42.182528,1.855002,1991-03-13,2003-03-26,NO2 SO2
 08268004,Cercs (St. Jordi),Cercs,08268,industrial,rural,42.148895,1.857501,1991-01-01,2001-12-31,NO2 SO2
 08268005,Cercs (Sant Corneli),Cercs,08268,industrial,rural,42.191122,1.856114,2007-01-01,2012-02-29,NO2 PM10 SO2
 08268006,Cercs (Sant Jordi),Cercs,08268,industrial,rural,42.149182,1.857776,2003-08-07,2012-02-29,NO2 PM10 SO2
 08270005,Sitges (Vallcarca),Sitges,08270,industrial,rural,41.240814,1.856664,2010-01-01,2020-02-10,NO2 SO2
 08270006,Sitges (Vallcarca - Oficines),Sitges,08270,industrial,rural,41.242247,1.859168,2013-02-14,2017-07-14,NO2
-08279011,Terrassa,Terrassa,08279,traffic,urban,41.556114,2.0073977,1992-01-01,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
+08279011,Terrassa,Terrassa,08279,traffic,urban,41.556114,2.0073977,1992-01-01,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
 08283002,Tona,Tona,08283,background,rural,41.846947,2.221111,2004-10-13,2009-06-23,NO2 O3
-08283004,Tona (Zona Esportiva),Tona,08283,background,rural,41.84666,2.2175014,2009-06-25,2026-12-03,NO2 O3 PM10 PM2.5
+08283004,Tona (Zona Esportiva),Tona,08283,background,rural,41.84666,2.2175014,2009-06-25,2026-12-07,NO2 O3 PM10 PM2.5
 08293002,Vallcebre,Vallcebre,08293,industrial,rural,42.202524,1.816666,1991-01-04,2003-03-26,NO2 SO2
 08293003,Vallcebre (campanar),Vallcebre,08293,industrial,rural,42.203899,1.818614,2006-01-01,2012-02-29,NO2 PM10 SO2
 08297001,Veciana (estació agroalimentària),Veciana,08297,background,rural,41.66721,1.434165,1992-05-06,1999-01-21,O3
 08298007,Vic,Vic,08298,traffic,urban,41.927504,2.251111,1992-01-21,2001-12-31,CO NO2 O3 SO2
-08298008,Vic,Vic,08298,background,suburban,41.93501,2.2400014,2002-10-04,2026-12-03,NO2 O3 PM10
+08298008,Vic,Vic,08298,background,suburban,41.93501,2.2400014,2002-10-04,2026-12-07,NO2 O3 PM10
 08301002,Viladecans,Viladecans,08301,industrial,urban,41.313065,2.015557,1991-01-02,1993-01-19,O3 SO2
-08301004,Viladecans - Atrium,Viladecans,08301,background,suburban,41.31335,2.0136087,2008-11-23,2026-12-03,CO NO2 O3 SO2
+08301004,Viladecans - Atrium,Viladecans,08301,background,suburban,41.31335,2.0136087,2008-11-23,2026-12-07,CO NO2 O3 SO2
 08305005,Vilafranca del Penedès,Vilafranca del Penedès,08305,traffic,urban,41.344463,1.698614,1995-01-01,2001-12-31,NO2 O3 SO2
-08305006,Vilafranca del Penedès,Vilafranca del Penedès,08305,background,suburban,41.346813,1.6865987,2005-09-28,2026-12-03,NO2 O3 PM10 PM2.5 SO2
-08307012,Vilanova i la Geltrú,Vilanova i la Geltrú,08307,traffic,suburban,41.218987,1.7211995,1993-12-14,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-17001002,Agullana,Agullana,17001,background,rural,42.392002,2.8420997,1992-02-06,2026-12-03,O3
-17013001,Begur,Begur,17013,background,rural,41.95867,3.2129009,1993-02-05,2026-12-03,NO2 O3 PM10 PM2.5
+08305006,Vilafranca del Penedès,Vilafranca del Penedès,08305,background,suburban,41.346813,1.6865987,2005-09-28,2026-12-07,NO2 O3 PM10 PM2.5 SO2
+08307012,Vilanova i la Geltrú,Vilanova i la Geltrú,08307,traffic,suburban,41.218987,1.7211995,1993-12-14,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+17001002,Agullana,Agullana,17001,background,rural,42.392002,2.8420997,1992-02-06,2026-12-07,O3
+17013001,Begur,Begur,17013,background,rural,41.95867,3.2129009,1993-02-05,2026-12-07,NO2 O3 PM10 PM2.5
 17073001,Fornells de la Selva (escola municipal),Fornells de la Selva,17073,background,rural,41.930025,2.807499,1994-02-03,2001-09-30,CO NO2 SO2
 17079001,Girona (parc de la Devesa),Girona,17079,traffic,peri-urban,41.984743,2.810553,2004-06-24,2011-05-03,CO NO2 SO2
-17079003,Girona (Escola de Música),Girona,17079,traffic,urban,41.97638,2.8165,2011-05-19,2026-12-03,CO NO2 PM10 PM2.5 SO2
-17125001,Pardines,Pardines,17125,background,rural,42.31196,2.2130551,1994-07-29,2026-12-03,O3
-17184001,Santa Pau,Santa Pau,17184,background,rural,42.14328,2.5102024,1994-01-25,2026-12-03,NO2 O3
+17079003,Girona (Escola de Música),Girona,17079,traffic,urban,41.97638,2.8165,2011-05-19,2026-12-07,CO NO2 PM10 PM2.5 SO2
+17125001,Pardines,Pardines,17125,background,rural,42.31196,2.2130551,1994-07-29,2026-12-07,O3
+17184001,Santa Pau,Santa Pau,17184,background,rural,42.14328,2.5102024,1994-01-25,2026-12-07,NO2 O3
 17186001,Sarrià de Ter,Sarrià de Ter,17186,traffic,urban,42.01637,2.822499,1992-02-24,2003-11-30,CO NO2 O3 SO2
 25051001,Bellver de Cerdanya,Bellver de Cerdanya,25051,background,rural,42.368282,1.7767994,1994-01-21,2024-10-24,NO2 O3 PM10 SO2
-25051002,Bellver de Cerdanya (el Talló),Bellver de Cerdanya,25051,background,rural,42.362896,1.7796527,2024-09-30,2026-12-03,NO2 O3 PM10 PM2.5
+25051002,Bellver de Cerdanya (el Talló),Bellver de Cerdanya,25051,background,rural,42.362896,1.7796527,2024-09-30,2026-12-07,NO2 O3 PM10 PM2.5
 25119001,"Juneda (ctra. de Lleida, km 75)",Juneda,25119,background,rural,41.552504,0.808054,1992-03-16,2013-05-08,O3
-25119002,Juneda (Pla del Molí),Juneda,25119,background,rural,41.544083,0.8299007,2013-05-08,2026-12-03,NO2 O3 PM10 PM2.5
-25120001,Lleida,Lleida,25120,traffic,urban,41.615818,0.6157005,1992-06-26,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-25172001,Ponts,Ponts,25172,background,rural,41.906708,1.1930013,2000-10-31,2026-12-03,O3 PM10 PM2.5
-25196001,Montsec,Sant Esteve de la Sarga,25196,background,rural,42.05132,0.7295987,2011-01-01,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-25209001,Sort,Sort,25209,background,rural,42.405407,1.1299014,1993-06-14,2026-12-03,O3 PM10 PM2.5
-43004005,Alcanar,Alcanar,43004,industrial,rural,40.552807,0.53000027,2011-12-01,2026-12-03,NO2
+25119002,Juneda (Pla del Molí),Juneda,25119,background,rural,41.544083,0.8299007,2013-05-08,2026-12-07,NO2 O3 PM10 PM2.5
+25120001,Lleida,Lleida,25120,traffic,urban,41.615818,0.6157005,1992-06-26,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+25172001,Ponts,Ponts,25172,background,rural,41.906708,1.1930013,2000-10-31,2026-12-07,O3 PM10 PM2.5
+25196001,Montsec,Sant Esteve de la Sarga,25196,background,rural,42.05132,0.7295987,2011-01-01,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+25209001,Sort,Sort,25209,background,rural,42.405407,1.1299014,1993-06-14,2026-12-07,O3 PM10 PM2.5
+43004005,Alcanar,Alcanar,43004,industrial,rural,40.552807,0.53000027,2011-12-01,2026-12-07,NO2
 43005001,Alcover,Alcover,43005,background,rural,45.26166,1.166943,1992-03-12,2004-12-31,O3
-43005002,Alcover,Alcover,43005,industrial,rural,41.278687,1.1798977,2005-04-26,2026-12-03,CO NO2 O3 SO2
-43013002,L'Ametlla de Mar,"Ametlla de Mar, l'",43013,background,rural,40.90248,0.8097212,2009-09-22,2026-12-03,CO NO2 O3 SO2
+43005002,Alcover,Alcover,43005,industrial,rural,41.278687,1.1798977,2005-04-26,2026-12-07,CO NO2 O3 SO2
+43013002,L'Ametlla de Mar,"Ametlla de Mar, l'",43013,background,rural,40.90248,0.8097212,2009-09-22,2026-12-07,CO NO2 O3 SO2
 43014001,Amposta,Amposta,43014,background,suburban,40.706703,0.5817011,1992-02-25,2024-08-11,NO2 O3 PM10
-43014002,Amposta(Cementiri),Amposta,43014,background,suburban,40.708652,0.57020813,2025-12-31,2026-12-03,NO2 O3 PM10
+43014002,Amposta(Cementiri),Amposta,43014,background,suburban,40.708652,0.57020813,2025-12-31,2026-12-07,NO2 O3 PM10
 43044002,la Sénia,"Sénia, la",43044,background,rural,40.633078,0.279722,1992-02-25,2001-12-11,O3
-43044003,La Sénia,"Sénia, la",43044,background,rural,40.64299,0.28840002,2004-08-01,2026-12-03,O3
-43047001,Constantí,Constantí,43047,industrial,suburban,41.15493,1.2177014,1991-04-09,2026-12-03,CO NO2 O3 SO2
-43064001,Gandesa,Gandesa,43064,background,rural,41.058212,0.43969983,1994-05-26,2026-12-03,O3 PM10 PM2.5 SO2
-43070001,Els Guiamets,"Guiamets, els",43070,background,rural,41.100723,0.755101,2006-03-01,2026-12-03,O3
-43103001,Perafort (Puigdelfí),Perafort,43103,industrial,rural,41.193604,1.2367008,1991-04-01,2026-12-03,NO2 O3 PM10 PM2.5 SO2
+43044003,La Sénia,"Sénia, la",43044,background,rural,40.64299,0.28840002,2004-08-01,2026-12-07,O3
+43047001,Constantí,Constantí,43047,industrial,suburban,41.15493,1.2177014,1991-04-09,2026-12-07,CO NO2 O3 SO2
+43064001,Gandesa,Gandesa,43064,background,rural,41.058212,0.43969983,1994-05-26,2026-12-07,O3 PM10 PM2.5 SO2
+43070001,Els Guiamets,"Guiamets, els",43070,background,rural,41.100723,0.755101,2006-03-01,2026-12-07,O3
+43103001,Perafort (Puigdelfí),Perafort,43103,industrial,rural,41.193604,1.2367008,1991-04-01,2026-12-07,NO2 O3 PM10 PM2.5 SO2
 43109001,la Pobla de M./el Morell,"Pobla de Mafumet, la",43109,traffic,rural,41.188618,1.209164,1991-04-01,2001-12-31,CO NO2 SO2
-43123005,Reus,Reus,43123,traffic,suburban,41.150803,1.1202013,1992-04-01,2026-12-03,CO NO2 O3 PM10 PM2.5 SO2
-43148001,Tarragona (Sant Salvador),Tarragona,43148,traffic,suburban,41.15951,1.2396973,1991-04-01,2026-12-03,CO NO2 SO2
+43123005,Reus,Reus,43123,traffic,suburban,41.150803,1.1202013,1992-04-01,2026-12-07,CO NO2 O3 PM10 PM2.5 SO2
+43148001,Tarragona (Sant Salvador),Tarragona,43148,traffic,suburban,41.15951,1.2396973,1991-04-01,2026-12-07,CO NO2 SO2
 43148002,Tarragona (pl. Generalitat),Tarragona,43148,traffic,urban,41.121124,1.240832,1991-04-01,2003-06-30,CO NO2 O3 SO2
-43148003,Tarragona (Bonavista),Tarragona,43148,industrial,suburban,41.11591,1.1919986,1991-04-01,2026-12-03,CO NO2 PM10 PM2.5 SO2
-43148022,Tarragona (Universitat Laboral),Tarragona,43148,industrial,suburban,41.103706,1.2007992,1993-06-01,2026-12-03,CO NO2 O3 SO2
-43148028,Tarragona (Parc de la Ciutat),Tarragona,43148,background,urban,41.1174,1.2417027,2003-07-02,2026-12-03,CO NO2 O3 SO2
-43162001,Vandellòs (Els Dedalts),Vandellòs i l'Hospitalet de l',43162,background,rural,41.00808,0.83110964,2007-01-05,2026-12-03,CO NO2 O3 PM10 SO2
-43162002,Vandellòs (Viver),Vandellòs i l'Hospitalet de l',43162,industrial,rural,41.009453,0.91277903,2007-01-01,2026-12-03,NO2 SO2
-43162005,Vandellòs (Barranc del Terme),Vandellòs i l'Hospitalet de l',43162,industrial,rural,40.93944,0.83139044,2010-02-01,2026-12-03,NO2 PM10 SO2
+43148003,Tarragona (Bonavista),Tarragona,43148,industrial,suburban,41.11591,1.1919986,1991-04-01,2026-12-07,CO NO2 PM10 PM2.5 SO2
+43148022,Tarragona (Universitat Laboral),Tarragona,43148,industrial,suburban,41.103706,1.2007992,1993-06-01,2026-12-07,CO NO2 O3 SO2
+43148028,Tarragona (Parc de la Ciutat),Tarragona,43148,background,urban,41.1174,1.2417027,2003-07-02,2026-12-07,CO NO2 O3 SO2
+43162001,Vandellòs (Els Dedalts),Vandellòs i l'Hospitalet de l',43162,background,rural,41.00808,0.83110964,2007-01-05,2026-12-07,CO NO2 O3 PM10 SO2
+43162002,Vandellòs (Viver),Vandellòs i l'Hospitalet de l',43162,industrial,rural,41.009453,0.91277903,2007-01-01,2026-12-07,NO2 SO2
+43162005,Vandellòs (Barranc del Terme),Vandellòs i l'Hospitalet de l',43162,industrial,rural,40.93944,0.83139044,2010-02-01,2026-12-07,NO2 PM10 SO2
 43171001,Vila-seca,Vila-seca,43171,background,suburban,41.111958,1.1519431,1991-04-09,2020-09-30,NO2 O3 PM10 PM2.5 SO2
-43171002,Vila-seca (IES Vila-seca),Vila-seca,43171,background,suburban,41.102505,1.1494449,2020-06-29,2026-12-03,NO2 O3 PM10 PM2.5 SO2
+43171002,Vila-seca (IES Vila-seca),Vila-seca,43171,background,suburban,41.102505,1.1494449,2020-06-29,2026-12-07,NO2 O3 PM10 PM2.5 SO2
