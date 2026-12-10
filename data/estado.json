@@ -325,10 +325,12 @@
  },
  "placsp": {
   "estat": "ok",
-  "intent": "2026-12-07T12:03:59Z",
-  "ok": "2026-12-07T12:03:59Z",
-  "durada": 6055,
-  "resum": "202612: 7 entradas del ámbito (4 s); total 7\n202611: 1050 entradas del ámbito (305 s); total 667\n202610: 1140 entradas del ámbito (451 s); total 1093\n202609: 1700 entradas del ámbito (673 s); total 1439\n202608: 707 entradas del ámbito (806 s); total 1620\n202607: 1296 entradas del ámbito (943 s); total 2048\n202606: 1304 entradas del ámbito (1105 s); total 2398\n202605: 1086 entradas del ámbito (1252 s); total 2640\n202604: 1081 entradas del ámbito (1396 s); total 2878\n202603: 1110 entradas del ámbito (1581 s); total 3137\n202602: 923 entradas del ámbito (1969 s); total 3378\n202601: 806 entradas del ámbito (2187 s); total 3586\n2025: 11609 entradas del ámbito (4495 s); total 6403\n2024: 10800 entradas del ámbito (6054 s); total 8847\ntiempo agotado: quedan 6 periodos para la próxima vez"
+  "intent": "2026-12-10T18:46:54Z",
+  "ok": "2026-12-10T18:46:54Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 11435,
+  "resum": "202612: 225 entradas del ámbito (179 s); total 8901\n2023: 11245 entradas del ámbito (11435 s); total 11292\ntiempo agotado: quedan 5 periodos para la próxima vez"
  },
  "policia": {
   "estat": "ok",
@@ -381,10 +383,12 @@
  },
  "subastes": {
   "estat": "ok",
-  "intent": "2026-12-07T11:52:42Z",
-  "ok": "2026-12-07T11:52:42Z",
-  "durada": 677,
-  "resum": "BOE subastas de inmuebles: 6111 leídas en 677 s; total 6080 (2025-01-02 – 2026-12-23)"
+  "intent": "2026-12-10T18:45:53Z",
+  "ok": "2026-12-10T18:45:53Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 61,
+  "resum": "BOE subastas de inmuebles: 1024 leídas en 61 s; total 6115 (2025-01-02 – 2026-12-28)"
  },
  "territorio": {
   "estat": "ok",
