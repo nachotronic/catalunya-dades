@@ -1,4 +1,5 @@
-https://www.mivau.gob.es/mapa-alquiler
-https://serpavi.mivau.gob.es/
-https://sede.agenciatributaria.gob.es/Sede/estadisticas/estadisticas-impuesto/estadistica-viviendas-declaradas-irpf.html
-https://www.mivau.gob.es/vivienda/alquila-bien-es-tu-derecho/serpavi-sistema-estatal-de-referencia-del-precio-del-alquiler-de-vivienda
+https://datos.gob.es/apidata/catalog/dataset/a09002970-afiliados-y-afiliaciones-a-la-seguridad-social-segun-residencia-padronal-del-afiliado.json
+https://datos.gob.es/es/catalogo/a09002970-afiliados-y-afiliaciones-a-la-seguridad-social-segun-residencia-padronal-del-afiliado
+https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10/EST305
+https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10/EST304
+https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10
