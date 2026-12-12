@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-10 21:57 UTC
+Última ejecución: 2026-12-12 10:30 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -76,19 +76,15 @@
 | subastes — BOE, Portal de Subastas: subhastes judicials, de l'AEAT, de la Seguretat Social i notarials | ok | 2026-12-10 18:45 | 2026-12-10 18:45 | setmanal |
 | placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | ok | 2026-12-10 18:46 | 2026-12-10 18:46 | setmanal |
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | ok | 2026-12-10 09:16 | 2026-12-10 09:16 | biennal |
+| aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-12 10:30 | 2026-12-12 10:30 | anual |
 
 ## Detalle de la última ejecución
 
-### subastes: ok (61 s)
+### aeat_vivienda: ok (16 s)
 
 ```
-BOE subastas de inmuebles: 1024 leídas en 61 s; total 6115 (2025-01-02 – 2026-12-28)
-```
-
-### placsp: ok (11435 s)
-
-```
-202612: 225 entradas del ámbito (179 s); total 8901
-2023: 11245 entradas del ámbito (11435 s); total 11292
-tiempo agotado: quedan 5 periodos para la próxima vez
+2023: 405 municipios (jrubik398550fc8595f66d9764a92a177519b0c947b77.html); cabecera: Número viviendas arrendadas | Alquiler medio mensual | Alquiler m2 mensual | m2 medios | Días alquiler medios | Valor referencia medio | Rentabilidad bruta %
+2024: 408 municipios (jrubikf51e805519b77c14638914bf8be47b12345122c36.html); cabecera: Número viviendas arrendadas | Alquiler medio mensual | Alquiler m2 mensual | m2 medios | Días alquiler medios | Valor referencia medio | Rentabilidad bruta %
+2025: sin publicar (HTTPError: 404 Client Error: Not Found for url: https://sede.agenciatributaria.gob.es/AEAT/)
+140 filas en el ámbito
 ```
