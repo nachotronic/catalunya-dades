@@ -1,8 +1,4 @@
-# SERPAVI (Ministerio de Vivienda) y estadística de viviendas del IRPF (AEAT)
-https://www.mivau.gob.es/vivienda/alquila-bien-es-tu-derecho/serpavi
-https://www.mivau.gob.es/vivienda/estadisticas-y-estudios
-https://www.mivau.gob.es/vivienda/estadisticas-y-estudios/sistema-estatal-de-indices-de-alquiler-de-vivienda
-https://www.mivau.gob.es/vivienda/observatorio-de-vivienda-y-suelo
-https://sede.agenciatributaria.gob.es/Sede/informacion-institucional/puede-interesar/analisis/2025/julio/30/nueva-estadistica-sobre-vivienda.html
-https://datos.gob.es/es/catalogo/ea0028512-estadistica-de-viviendas-declaradas-en-el-irpf
-https://datos.gob.es/es/catalogo/e05233601-referencia-del-precio-del-alquiler-de-vivienda
+https://www.mivau.gob.es/mapa-alquiler
+https://serpavi.mivau.gob.es/
+https://sede.agenciatributaria.gob.es/Sede/estadisticas/estadisticas-impuesto/estadistica-viviendas-declaradas-irpf.html
+https://www.mivau.gob.es/vivienda/alquila-bien-es-tu-derecho/serpavi-sistema-estatal-de-referencia-del-precio-del-alquiler-de-vivienda
