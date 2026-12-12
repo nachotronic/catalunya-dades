@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Baixar cada URL i ensenyar text i enllaços
         run: |
-          pip install -q beautifulsoup4 lxml requests
+          pip install -q beautifulsoup4 lxml requests openpyxl
           python - <<'PY'
           import requests, re
           from bs4 import BeautifulSoup
@@ -32,6 +32,15 @@ jobs:
               except Exception as e:
                   print("ERROR", e); continue
               print("HTTP", r.status_code, r.headers.get("content-type"), len(r.content), r.url, [h.url for h in r.history], dict(ses.cookies))
+              if r.content[:2] == b"PK":
+                  import io, openpyxl
+                  wb = openpyxl.load_workbook(io.BytesIO(r.content), read_only=True)
+                  for ws in wb.worksheets:
+                      print("SHEET", ws.title, ws.max_row, ws.max_column)
+                      for i, row in enumerate(ws.iter_rows(values_only=True)):
+                          if i < 14 or i % 2000 == 0:
+                              print("XROW", i, [str(c)[:30] for c in row[:25]])
+                  continue
               s = BeautifulSoup(r.content, "lxml")
               print(re.sub(r"\s+", " ", s.get_text(" "))[:3000])
               for t in s.find_all("table"):
