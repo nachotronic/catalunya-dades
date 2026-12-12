@@ -1,5 +1,1 @@
-https://datos.gob.es/apidata/catalog/dataset/a09002970-afiliados-y-afiliaciones-a-la-seguridad-social-segun-residencia-padronal-del-afiliado.json
-https://datos.gob.es/es/catalogo/a09002970-afiliados-y-afiliaciones-a-la-seguridad-social-segun-residencia-padronal-del-afiliado
-https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10/EST305
-https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10/EST304
-https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10
+https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10/EST305/c43ad8ea-fe79-4329-ac8e-e5758f3c4d7a
