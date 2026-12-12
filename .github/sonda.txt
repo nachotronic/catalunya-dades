@@ -1,8 +1,8 @@
-https://www.dipta.cat/mercuri/menu_ini.asp
-https://www.dipta.cat/mercuri/menu_mun.asp
-https://www.dipta.cat/mercuri/atur/aturperiodes.asp?IdMenu=03050602&agrupat=9
-POST https://www.dipta.cat/mercuri/atur/aturperiodes.asp IdMenu=03050602&any1=2025&MTSA1=15&agrupat=9&any2=2026&MTSA2=15&mun_ambit=1&boton=Actualitza
-https://www.dipta.cat/mercuri/atur/aturEpe.asp?IdMenu=030500
-POST https://www.dipta.cat/mercuri/atur/aturepe.asp IdMenu=030500&mun_ambit=43001Aiguamúrcia&any=2025&trimestre=2&dades=0&boton=Actualitzar
-https://www.ddgi.cat/xifra/atur/aturEpe.asp?IdMenu=030600
-POST https://www.ddgi.cat/xifra/atur/aturepe.asp IdMenu=030600&mun_ambit=17001Agullana&any=2025&trimestre=2&dades=0&boton=Actualitzar
+# SERPAVI (Ministerio de Vivienda) y estadística de viviendas del IRPF (AEAT)
+https://www.mivau.gob.es/vivienda/alquila-bien-es-tu-derecho/serpavi
+https://www.mivau.gob.es/vivienda/estadisticas-y-estudios
+https://www.mivau.gob.es/vivienda/estadisticas-y-estudios/sistema-estatal-de-indices-de-alquiler-de-vivienda
+https://www.mivau.gob.es/vivienda/observatorio-de-vivienda-y-suelo
+https://sede.agenciatributaria.gob.es/Sede/informacion-institucional/puede-interesar/analisis/2025/julio/30/nueva-estadistica-sobre-vivienda.html
+https://datos.gob.es/es/catalogo/ea0028512-estadistica-de-viviendas-declaradas-en-el-irpf
+https://datos.gob.es/es/catalogo/e05233601-referencia-del-precio-del-alquiler-de-vivienda
