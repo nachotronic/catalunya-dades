@@ -1,3 +1,2 @@
-https://www.bne.es/media/datosgob/dibi/bibliotecas-cp1252.csv
-https://www.bne.es/media/datosgob/dibi/dibi_enriquecido.xls
-https://www.bne.es/media/datosgob/dibi/bibliotecas.txt
+POST https://www.educacion.gob.es/centros/detalleCentro codCentro=29500575&idComunidad=01&idProvincia=29
+POST https://www.educacion.gob.es/centros/verDetalleCentro codCentro=29500575
