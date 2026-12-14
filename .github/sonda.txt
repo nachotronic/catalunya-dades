@@ -1,1 +1,2 @@
-https://www.educacion.gob.es/centros/home.do
+https://www.educacion.gob.es/centros/static/js/pie.js
+https://www.educacion.gob.es/centros/static/js/app.js
