@@ -1,16 +1,14 @@
 const { chromium } = require('playwright');
 (async () => {
-  const b = await chromium.launch(); const p = await b.newPage();
+  const b = await chromium.launch(); const p = await b.newPage({ acceptDownloads: true });
   p.on('request', (r) => { if (!/\.(png|jpg|gif|svg|css|woff2?|ttf|js)(\?|$)/.test(r.url())) console.log('REQ', r.method(), r.url(), (r.postData() || '').slice(0, 600)); });
-  p.on('download', (d) => console.log('DOWNLOAD', d.url(), d.suggestedFilename()));
   await p.goto('https://www.educacion.gob.es/centros/home.do', { waitUntil: 'networkidle' });
   await p.click('text=Cataluña'); await p.waitForLoadState('networkidle');
   await p.click('text=Girona >> nth=-1'); await p.waitForLoadState('networkidle');
-  const body = (s) => s.replace(/<head>[\s\S]*?<\/head>/, '').replace(/\s+/g, ' ');
-  console.log('HTML3', body(await p.content()).slice(0, 9000));
-  const btn = await p.$('button[type=submit], input[type=submit], button:has-text("Buscar")');
-  if (btn) { await btn.click(); await p.waitForLoadState('networkidle'); await p.waitForTimeout(3000); }
-  console.log('URL', p.url());
-  console.log('HTML4', body(await p.content()).slice(0, 9000));
+  await p.click('button:has-text("Buscar")'); await p.waitForLoadState('networkidle');
+  const [d] = await Promise.all([p.waitForEvent('download', { timeout: 60000 }), p.click('text=Exportar excel')]);
+  console.log('DOWNLOAD', d.url(), d.suggestedFilename());
+  const f = await d.path(); const XLSX = require('fs').readFileSync(f); console.log('SIZE', XLSX.length, XLSX.slice(0, 4).toString('hex'));
+  require('child_process').execSync(`python3 -c "import openpyxl,sys;wb=openpyxl.load_workbook('${f}',read_only=True);ws=wb.active;[print('XROW',r) for i,r in enumerate(ws.iter_rows(values_only=True)) if i<12]" || python3 -c "print(open('${f}','rb').read()[:3000])"`, { stdio: 'inherit' });
   await b.close();
 })();

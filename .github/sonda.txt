@@ -1,2 +1,3 @@
-https://www.educacion.gob.es/centros/static/js/pie.js
-https://www.educacion.gob.es/centros/static/js/app.js
+POST https://www.educacion.gob.es/centros/exportarListadoCentrosExcel idComunidad=09&idProvincia=17&nivel=0&naturaleza=0&concertado=&familia=0&ensenanza=0&modalidad=0&tipoCentro=0&provincial=&comarca=&pais=&localidad=0&codCentro=&nombreCentro=&denominacion=0&ensenanzaFP=
+POST https://www.educacion.gob.es/centros/exportarExcel idComunidad=09&idProvincia=17&nivel=0&naturaleza=0&concertado=&familia=0&ensenanza=0&modalidad=0&tipoCentro=0&provincial=&comarca=&pais=&localidad=0&codCentro=&nombreCentro=&denominacion=0&ensenanzaFP=
+POST https://www.educacion.gob.es/centros/exportarCentrosExcel idComunidad=09&idProvincia=17&nivel=0&naturaleza=0&concertado=&familia=0&ensenanza=0&modalidad=0&tipoCentro=0&provincial=&comarca=&pais=&localidad=0&codCentro=&nombreCentro=&denominacion=0&ensenanzaFP=
