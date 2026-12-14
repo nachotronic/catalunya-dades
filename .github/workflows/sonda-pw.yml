@@ -1,0 +1,18 @@
+name: Sonda amb navegador (només per mirar què hi ha)
+
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/sonda-pw.js"]
+
+permissions:
+  contents: read
+
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm i playwright@1.49.1 && npx playwright install --with-deps chromium
+      - run: node .github/sonda-pw.js
