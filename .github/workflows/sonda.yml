@@ -41,6 +41,11 @@ jobs:
                           if i < 14 or i % 2000 == 0:
                               print("XROW", i, [str(c)[:30] for c in row[:25]])
                   continue
+              if "javascript" in (r.headers.get("content-type") or "") or u.endswith(".js"):
+                  import re as _re
+                  print("JSURLS", sorted(set(_re.findall(r"[\"'](/?[\w./-]*\.do[^\"']*|[\w/-]*(?:buscar|export|excel|csv|listado)[\w./?=&-]*)[\"']", r.text, _re.I)))[:80])
+                  print(r.text[:6000])
+                  continue
               s = BeautifulSoup(r.content, "lxml")
               print(re.sub(r"\s+", " ", s.get_text(" "))[:3000])
               for t in s.find_all("table"):
