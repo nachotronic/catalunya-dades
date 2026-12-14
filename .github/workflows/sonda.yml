@@ -48,7 +48,7 @@ jobs:
                       continue
                   for tr in t.find_all("tr")[:6]:
                       print("ROW", [c.get_text(" ", strip=True)[:40] for c in tr.find_all(["td", "th"])])
-              for t in s.find_all(["a", "iframe", "frame", "form"]):
+              for t in s.find_all(["a", "iframe", "frame", "form", "script"]):
                   h = t.get("href") or t.get("src") or t.get("action")
                   if h:
                       print("LINK", t.name, h, "|", t.get_text(" ", strip=True)[:80])
