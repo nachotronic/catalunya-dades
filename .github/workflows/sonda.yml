@@ -48,6 +48,11 @@ jobs:
                   print(r.text[:6000])
                   continue
               s = BeautifulSoup(r.content, "lxml")
+              for sc in s.find_all("script"):
+                  if sc.string and sc.string.strip():
+                      print("INLINE", sc.string.strip()[:4000])
+              for fo in s.find_all("form"):
+                  print("FORM", fo.get("action"), fo.get("method"), [(i.get("name"), i.get("value")) for i in fo.find_all(["input", "select"])][:30])
               print(re.sub(r"\s+", " ", s.get_text(" "))[:3000])
               for t in s.find_all("table"):
                   if t.find("table"):
