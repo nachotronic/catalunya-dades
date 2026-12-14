@@ -1,3 +1,6 @@
-https://www.seg-social.es/descarga/es/Muni1026
-https://www.seg-social.es/descargas/STAT/MUNCNAE1026.xlsx
-https://www.seg-social.es/descarga/es/Muni012024
+https://datos.gob.es/apidata/catalog/dataset/ea0019768-directorio-de-bibliotecas-espanolas1.json
+https://datos.gob.es/apidata/catalog/dataset/ea0019768-directorio-de-bibliotecas-espanolas-enriquecido1.json
+https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/estudiantes/donde-estudiar/registro-centros-no-universitarios.html
+https://www.educacion.gob.es/centros/home.do
+https://datos.gob.es/apidata/catalog/dataset/title/museos.json
+https://datos.gob.es/apidata/catalog/dataset/keyword/centros%20docentes.json?_pageSize=50
