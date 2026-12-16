@@ -1,5 +1,6 @@
 data_inici,codi_abs,diagnostic,casos
 2026-11-02,145,Escarlatina,2
+2026-12-07,124,Faringoamigdalitis estreptocòccica,11
 2026-10-26,199,Grip,10
 2026-11-02,179,Grip,2
 2026-11-16,200,Escarlatina,1
@@ -12,6 +13,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,217,Altres IRA,29
 2026-11-30,103,Faringoamigdalitis estreptocòccica,12
 2026-10-26,233,Altres IRA,89
+2026-12-07,119,Escarlatina,1
 2026-11-16,147,Pneumònia,1
 2026-11-02,124,COVID-19,3
 2026-10-26,127,Impetigen,3
@@ -19,7 +21,8 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,92,Bronquiolitis,1
 2026-11-09,187,Altres IRA,69
 2026-10-19,377,COVID-19,3
-2026-11-30,173,Altres IRA,102
+2026-12-07,200,Altres IRA,35
+2026-11-30,173,Altres IRA,103
 2026-10-26,238,Impetigen,6
 2026-10-19,142,Pneumònia,1
 2026-11-30,82,Escarlatina,1
@@ -28,10 +31,13 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,215,Faringoamigdalitis estreptocòccica,5
 2026-11-02,237,Faringoamigdalitis estreptocòccica,4
 2026-11-23,254,Faringoamigdalitis,23
+2026-12-07,101,Altres IRA,59
 2026-11-16,343,Altres IRA,11
+2026-12-07,142,Grip,36
 2026-11-30,211,Faringoamigdalitis,16
 2026-11-16,409,COVID-19,6
 2026-10-26,199,Faringoamigdalitis,40
+2026-12-07,267,Altres IRA,51
 2026-11-16,101,Bronquiolitis,1
 2026-11-23,171,Faringoamigdalitis,46
 2026-11-02,11,Faringoamigdalitis estreptocòccica,4
@@ -39,27 +45,27 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,258,Faringoamigdalitis estreptocòccica,13
 2026-10-19,92,Altres IRA,10
 2026-10-19,199,Bronquiolitis,1
-2026-10-12,211,Grip,11
 2026-10-19,90,Pneumònia,1
 2026-11-30,200,Faringoamigdalitis estreptocòccica,2
 2026-11-30,259,Faringoamigdalitis,7
 2026-11-09,258,Impetigen,6
 2026-11-16,144,Faringoamigdalitis,15
+2026-12-07,88,Faringoamigdalitis,7
 2026-11-23,180,Pneumònia,1
 2026-11-09,377,Impetigen,2
 2026-11-23,187,Escarlatina,1
 2026-11-09,130,Grip,1
-2026-11-23,148,Altres IRA,105
+2026-11-23,148,Altres IRA,104
 2026-11-02,211,COVID-19,4
 2026-11-16,88,Altres IRA,28
 2026-11-23,7,Faringoamigdalitis,11
 2026-10-26,144,Faringoamigdalitis estreptocòccica,9
 2026-11-23,221,COVID-19,2
+2026-12-07,171,Impetigen,5
 2026-10-26,145,Impetigen,7
 2026-11-30,82,Altres IRA,108
-2026-10-12,236,COVID-19,2
+2026-12-07,377,COVID-19,1
 2026-11-30,254,Faringoamigdalitis,20
-2026-10-12,169,Faringoamigdalitis estreptocòccica,2
 2026-11-09,8,Faringoamigdalitis estreptocòccica,4
 2026-11-09,126,Grip,18
 2026-11-02,409,Altres IRA,44
@@ -67,6 +73,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,146,Faringoamigdalitis estreptocòccica,11
 2026-10-19,259,Faringoamigdalitis estreptocòccica,4
 2026-11-09,346,Impetigen,1
+2026-12-07,5,Grip,16
 2026-11-23,84,Bronquiolitis,2
 2026-11-16,101,Faringoamigdalitis estreptocòccica,3
 2026-11-02,125,Faringoamigdalitis estreptocòccica,13
@@ -75,25 +82,25 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,258,Faringoamigdalitis,24
 2026-10-26,96,COVID-19,1
 2026-11-30,185,Faringoamigdalitis estreptocòccica,4
+2026-12-07,103,Altres IRA,101
 2026-11-23,258,Escarlatina,1
 2026-11-30,351,Grip,14
-2026-10-12,92,Faringoamigdalitis estreptocòccica,6
 2026-10-19,171,Bronquiolitis,2
 2026-11-02,346,Impetigen,2
 2026-10-26,102,Impetigen,6
 2026-10-26,15,Faringoamigdalitis,47
 2026-10-19,173,Impetigen,5
+2026-12-07,88,Faringoamigdalitis estreptocòccica,4
 2026-11-23,236,Faringoamigdalitis estreptocòccica,26
 2026-11-02,88,Grip,4
 2026-11-30,180,Faringoamigdalitis,3
 2026-10-26,343,Faringoamigdalitis estreptocòccica,3
-2026-10-12,142,Impetigen,20
 2026-11-30,96,Grip,3
 2026-11-16,187,Altres IRA,73
 2026-11-09,144,Pneumònia,1
-2026-10-12,409,Faringoamigdalitis estreptocòccica,1
 2026-11-30,80,Pneumònia,1
 2026-11-09,84,Faringoamigdalitis,32
+2026-12-07,119,Faringoamigdalitis estreptocòccica,26
 2026-11-09,174,Altres IRA,24
 2026-11-23,119,Grip,37
 2026-11-23,343,Faringoamigdalitis,8
@@ -104,40 +111,44 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,147,Bronquiolitis,1
 2026-11-09,100,COVID-19,3
 2026-10-19,127,Altres IRA,75
-2026-10-12,199,Altres IRA,193
+2026-12-07,119,Grip,46
 2026-11-02,200,Altres IRA,40
 2026-11-16,80,Faringoamigdalitis,5
 2026-11-09,127,Impetigen,3
-2026-10-12,346,Altres IRA,6
 2026-11-02,102,Altres IRA,73
 2026-11-09,127,Grip,10
 2026-11-23,114,Pneumònia,2
 2026-11-09,238,Pneumònia,3
+2026-12-07,142,COVID-19,6
 2026-11-16,90,Altres IRA,113
 2026-10-19,217,Faringoamigdalitis estreptocòccica,2
-2026-11-30,84,Faringoamigdalitis,27
+2026-11-30,84,Faringoamigdalitis,26
 2026-10-19,80,Faringoamigdalitis estreptocòccica,2
 2026-11-23,409,Impetigen,3
 2026-11-09,233,COVID-19,4
 2026-11-16,199,Pneumònia,7
 2026-10-19,336,Bronquiolitis,2
 2026-11-30,330,Altres IRA,64
-2026-11-30,351,Altres IRA,128
-2026-10-12,124,Impetigen,2
+2026-12-07,325,Bronquiolitis,3
+2026-11-30,351,Altres IRA,130
+2026-12-07,145,Faringoamigdalitis,29
 2026-11-30,134,Altres IRA,43
+2026-12-07,128,Faringoamigdalitis estreptocòccica,3
 2026-10-19,177,Faringoamigdalitis,3
 2026-11-30,343,Faringoamigdalitis,7
 2026-10-26,143,Faringoamigdalitis estreptocòccica,5
 2026-10-19,221,COVID-19,3
+2026-12-07,267,Pneumònia,1
 2026-10-26,128,Altres IRA,92
 2026-10-26,325,Grip,29
-2026-11-30,336,Altres IRA,101
+2026-11-30,336,Altres IRA,102
 2026-11-30,101,Faringoamigdalitis,16
+2026-12-07,172,Impetigen,7
 2026-11-30,147,Impetigen,2
 2026-11-09,346,Altres IRA,19
-2026-10-12,211,Altres IRA,50
 2026-11-16,346,Faringoamigdalitis,3
-2026-10-12,185,Altres IRA,29
+2026-12-07,82,Faringoamigdalitis estreptocòccica,7
+2026-12-07,174,Pneumònia,1
 2026-11-16,215,Faringoamigdalitis,21
 2026-11-09,128,Faringoamigdalitis,12
 2026-11-30,80,Altres IRA,23
@@ -146,68 +157,73 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,93,Pneumònia,7
 2026-11-30,217,Faringoamigdalitis,4
 2026-11-02,128,Altres IRA,69
-2026-10-12,125,Faringoamigdalitis estreptocòccica,5
 2026-11-16,85,Faringoamigdalitis,43
 2026-10-26,125,Pneumònia,5
 2026-11-30,130,Faringoamigdalitis,2
-2026-11-02,143,Altres IRA,196
+2026-11-02,143,Altres IRA,197
 2026-10-26,343,Faringoamigdalitis,6
 2026-11-23,159,Pneumònia,1
 2026-11-09,180,Faringoamigdalitis,9
 2026-11-30,238,Pneumònia,3
+2026-12-07,171,Escarlatina,1
 2026-10-19,177,Bronquiolitis,1
+2026-12-07,350,Bronquiolitis,2
 2026-11-02,143,Faringoamigdalitis,32
+2026-12-07,172,Pneumònia,5
 2026-11-16,409,Altres IRA,44
 2026-10-19,126,COVID-19,5
 2026-10-19,347,Grip,1
 2026-11-09,124,Altres IRA,101
+2026-12-07,85,Grip,48
 2026-10-19,330,Faringoamigdalitis,22
 2026-10-26,217,COVID-19,1
 2026-11-23,147,Impetigen,3
 2026-11-16,145,Grip,7
-2026-10-12,101,Altres IRA,57
 2026-11-02,343,Altres IRA,21
 2026-11-09,130,Pneumònia,1
+2026-12-07,350,Altres IRA,126
 2026-11-23,169,Faringoamigdalitis,5
 2026-11-02,211,Altres IRA,61
 2026-11-16,211,Faringoamigdalitis,16
-2026-10-12,85,Faringoamigdalitis estreptocòccica,9
-2026-10-12,114,Faringoamigdalitis,19
-2026-10-12,346,COVID-19,1
 2026-11-23,212,Faringoamigdalitis,11
+2026-12-07,80,Grip,2
 2026-11-02,146,Grip,17
 2026-11-16,200,Faringoamigdalitis,7
 2026-11-23,336,Impetigen,2
 2026-10-26,133,Altres IRA,46
+2026-12-07,267,Impetigen,3
 2026-11-23,172,Bronquiolitis,3
+2026-12-07,254,Bronquiolitis,1
 2026-11-30,98,Faringoamigdalitis,20
 2026-11-16,199,COVID-19,3
 2026-10-19,124,Altres IRA,82
 2026-10-26,350,COVID-19,12
 2026-10-19,159,Impetigen,3
+2026-12-07,173,Pneumònia,1
 2026-11-02,189,Impetigen,19
 2026-10-26,409,Bronquiolitis,1
 2026-10-19,119,Faringoamigdalitis estreptocòccica,12
 2026-10-26,199,Escarlatina,3
 2026-11-23,169,Pneumònia,2
+2026-12-07,143,Faringoamigdalitis,52
 2026-11-02,7,Altres IRA,34
 2026-11-02,189,Altres IRA,151
 2026-11-30,347,Faringoamigdalitis estreptocòccica,2
 2026-11-09,128,Faringoamigdalitis estreptocòccica,2
 2026-10-26,199,COVID-19,4
+2026-12-07,119,Impetigen,5
+2026-12-07,144,Escarlatina,1
 2026-10-19,88,Altres IRA,36
 2026-11-30,148,Altres IRA,152
-2026-10-12,142,Bronquiolitis,1
-2026-10-12,167,Faringoamigdalitis,12
 2026-11-02,208,Pneumònia,6
 2026-11-23,336,Pneumònia,5
 2026-11-23,84,Altres IRA,70
+2026-12-07,84,Faringoamigdalitis,34
 2026-11-16,325,Altres IRA,203
-2026-10-26,101,Grip,5
-2026-10-12,346,Impetigen,2
+2026-10-26,101,Grip,4
 2026-10-19,233,Pneumònia,1
 2026-11-02,211,Pneumònia,2
-2026-10-12,148,Faringoamigdalitis,19
+2026-12-07,177,Impetigen,1
 2026-11-02,147,Faringoamigdalitis estreptocòccica,8
 2026-10-19,200,Altres IRA,42
 2026-11-23,173,COVID-19,4
@@ -222,7 +238,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,147,Impetigen,2
 2026-10-19,236,Pneumònia,3
 2026-10-26,187,Impetigen,3
-2026-10-12,177,Impetigen,5
 2026-11-16,347,Faringoamigdalitis estreptocòccica,3
 2026-11-30,177,Grip,4
 2026-11-09,5,Faringoamigdalitis,15
@@ -231,6 +246,8 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,144,Impetigen,3
 2026-10-19,80,Grip,1
 2026-10-26,171,Faringoamigdalitis,37
+2026-12-07,100,COVID-19,3
+2026-12-07,119,Bronquiolitis,1
 2026-10-26,15,Bronquiolitis,1
 2026-11-23,253,Altres IRA,49
 2026-10-19,233,Impetigen,4
@@ -238,7 +255,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,236,Pneumònia,4
 2026-11-16,347,Impetigen,2
 2026-10-19,96,Impetigen,2
-2026-10-12,185,COVID-19,4
+2026-12-07,212,Altres IRA,38
 2026-11-30,167,Grip,10
 2026-10-26,147,Altres IRA,62
 2026-11-30,409,Impetigen,3
@@ -246,31 +263,29 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,5,Faringoamigdalitis,12
 2026-10-26,102,Pneumònia,2
 2026-11-16,88,Impetigen,2
+2026-12-07,92,Impetigen,1
 2026-10-19,219,Impetigen,7
 2026-11-16,173,Altres IRA,100
-2026-10-12,208,Pneumònia,8
+2026-12-07,325,Pneumònia,8
 2026-11-23,215,Altres IRA,70
-2026-10-12,102,Grip,11
 2026-10-26,258,Grip,2
 2026-11-30,172,Bronquiolitis,2
+2026-12-07,254,Pneumònia,2
+2026-12-07,171,Bronquiolitis,3
 2026-10-26,267,Faringoamigdalitis estreptocòccica,3
 2026-11-09,85,Altres IRA,214
 2026-11-02,351,Faringoamigdalitis estreptocòccica,6
 2026-11-16,134,Faringoamigdalitis estreptocòccica,7
 2026-10-19,126,Grip,21
 2026-10-19,148,Impetigen,8
-2026-11-16,102,Altres IRA,75
+2026-11-16,102,Altres IRA,76
 2026-10-26,5,Pneumònia,3
 2026-11-23,167,Impetigen,3
-2026-10-12,128,Pneumònia,1
 2026-11-02,254,Bronquiolitis,1
-2026-10-12,93,Impetigen,2
+2026-12-07,221,Altres IRA,127
 2026-11-02,147,Faringoamigdalitis,20
-2026-10-12,125,Altres IRA,140
 2026-11-16,142,COVID-19,4
 2026-11-09,144,Altres IRA,99
-2026-10-12,100,Faringoamigdalitis estreptocòccica,12
-2026-10-12,237,Altres IRA,40
 2026-11-09,179,COVID-19,2
 2026-11-09,172,Faringoamigdalitis estreptocòccica,18
 2026-10-19,15,Bronquiolitis,1
@@ -280,30 +295,33 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,169,Impetigen,1
 2026-11-09,171,Bronquiolitis,3
 2026-11-30,185,Altres IRA,24
+2026-12-07,144,Altres IRA,104
 2026-11-16,124,Pneumònia,2
 2026-11-09,100,Pneumònia,5
-2026-10-12,174,Grip,3
 2026-11-09,409,Grip,2
 2026-11-23,233,Impetigen,4
 2026-10-19,119,Bronquiolitis,2
+2026-10-26,124,Bronquiolitis,1
 2026-10-26,148,Pneumònia,4
 2026-11-23,180,COVID-19,1
+2026-12-07,221,Faringoamigdalitis estreptocòccica,15
 2026-10-26,119,Grip,46
 2026-11-16,100,Grip,19
 2026-11-02,128,Impetigen,7
 2026-11-16,128,Impetigen,6
 2026-11-30,174,Grip,6
 2026-10-19,253,Faringoamigdalitis,10
-2026-10-12,254,Faringoamigdalitis,17
 2026-11-30,148,Faringoamigdalitis,39
 2026-11-23,82,Bronquiolitis,2
-2026-11-02,142,Altres IRA,307
+2026-12-07,199,Grip,60
+2026-11-02,142,Altres IRA,305
 2026-10-26,219,Faringoamigdalitis estreptocòccica,5
-2026-10-12,101,Impetigen,2
+2026-12-07,90,Pneumònia,1
+2026-12-07,234,Impetigen,5
 2026-11-09,96,Faringoamigdalitis estreptocòccica,1
 2026-11-30,11,Faringoamigdalitis estreptocòccica,23
 2026-10-26,208,Altres IRA,139
-2026-10-12,80,Grip,1
+2026-12-07,11,Faringoamigdalitis estreptocòccica,11
 2026-11-02,180,Altres IRA,18
 2026-11-02,142,Grip,23
 2026-10-19,128,Bronquiolitis,1
@@ -312,20 +330,20 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,233,COVID-19,2
 2026-10-26,133,Faringoamigdalitis,16
 2026-11-16,7,Pneumònia,4
-2026-10-12,234,Escarlatina,1
 2026-11-16,267,Faringoamigdalitis estreptocòccica,9
 2026-11-23,351,Grip,5
 2026-11-16,80,Pneumònia,1
 2026-11-16,80,Impetigen,1
 2026-11-02,173,Faringoamigdalitis,27
 2026-11-30,219,Altres IRA,85
+2026-12-07,187,Faringoamigdalitis estreptocòccica,6
 2026-10-19,199,Altres IRA,208
 2026-11-30,234,Pneumònia,4
 2026-10-26,146,Faringoamigdalitis estreptocòccica,11
 2026-11-09,200,Pneumònia,2
 2026-11-02,346,Altres IRA,18
-2026-11-30,93,Altres IRA,124
-2026-11-02,125,Altres IRA,172
+2026-11-30,93,Altres IRA,126
+2026-11-02,125,Altres IRA,173
 2026-10-26,88,Altres IRA,39
 2026-11-02,167,Pneumònia,3
 2026-10-19,98,Grip,4
@@ -334,11 +352,11 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,258,Escarlatina,2
 2026-11-09,85,Pneumònia,6
 2026-11-23,80,Faringoamigdalitis,5
+2026-12-07,187,Bronquiolitis,1
 2026-11-23,336,COVID-19,1
 2026-11-23,85,Escarlatina,1
-2026-10-12,100,Bronquiolitis,1
 2026-11-30,101,Grip,16
-2026-10-26,142,Altres IRA,246
+2026-10-26,142,Altres IRA,244
 2026-11-23,177,Impetigen,1
 2026-11-16,82,Faringoamigdalitis,20
 2026-11-02,208,Impetigen,6
@@ -347,28 +365,28 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,221,Impetigen,8
 2026-11-23,219,Grip,13
 2026-11-09,350,Grip,21
+2026-12-07,144,Impetigen,4
 2026-11-16,217,Grip,1
-2026-11-30,146,Impetigen,7
+2026-12-07,200,Grip,6
+2026-11-30,146,Impetigen,8
 2026-10-19,7,COVID-19,3
 2026-11-02,83,Altres IRA,27
 2026-11-30,126,COVID-19,2
 2026-10-26,85,Grip,56
 2026-11-09,238,Faringoamigdalitis,12
-2026-10-12,171,Faringoamigdalitis estreptocòccica,10
 2026-11-16,177,Grip,4
-2026-10-12,144,Impetigen,6
-2026-11-02,125,Grip,25
+2026-11-02,125,Grip,26
 2026-11-09,211,Altres IRA,51
 2026-11-23,159,Faringoamigdalitis,12
 2026-11-09,145,Faringoamigdalitis,24
 2026-10-19,124,Faringoamigdalitis estreptocòccica,5
+2026-12-07,330,Pneumònia,5
 2026-11-09,96,Grip,1
 2026-10-19,236,Faringoamigdalitis,25
 2026-11-30,169,Grip,2
 2026-11-09,133,Pneumònia,3
 2026-11-16,409,Escarlatina,1
 2026-11-09,267,Grip,5
-2026-10-12,258,COVID-19,3
 2026-11-16,146,Grip,8
 2026-11-02,133,Pneumònia,2
 2026-10-19,377,Impetigen,2
@@ -376,27 +394,25 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,100,Grip,15
 2026-11-09,130,COVID-19,1
 2026-11-09,92,Altres IRA,17
-2026-10-12,167,Bronquiolitis,2
 2026-11-16,172,Faringoamigdalitis estreptocòccica,15
 2026-10-26,174,Faringoamigdalitis,6
 2026-10-26,100,Impetigen,5
 2026-10-19,119,Grip,35
 2026-10-19,96,Faringoamigdalitis,8
+2026-12-07,200,Faringoamigdalitis estreptocòccica,3
 2026-11-09,325,Pneumònia,5
 2026-10-26,377,Grip,1
 2026-11-09,179,Altres IRA,25
 2026-11-02,377,Impetigen,5
 2026-11-30,336,COVID-19,2
-2026-10-12,7,Impetigen,1
-2026-10-12,167,Faringoamigdalitis estreptocòccica,6
 2026-10-19,217,Impetigen,1
-2026-10-12,144,Faringoamigdalitis,21
 2026-11-02,325,Faringoamigdalitis estreptocòccica,20
 2026-11-09,5,Bronquiolitis,1
 2026-10-26,103,Impetigen,2
 2026-10-19,171,Pneumònia,6
 2026-11-16,7,COVID-19,1
 2026-10-19,187,Pneumònia,1
+2026-12-07,146,Escarlatina,3
 2026-11-16,146,Pneumònia,2
 2026-11-23,148,Pneumònia,5
 2026-11-30,142,Impetigen,4
@@ -407,60 +423,60 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,159,Faringoamigdalitis,12
 2026-10-19,171,Grip,11
 2026-11-02,148,Faringoamigdalitis estreptocòccica,6
-2026-10-12,350,Altres IRA,94
+2026-12-07,80,Altres IRA,23
 2026-11-16,231,Impetigen,7
-2026-10-12,350,Bronquiolitis,1
-2026-10-12,90,Impetigen,4
 2026-11-16,336,Faringoamigdalitis estreptocòccica,13
 2026-10-26,125,Faringoamigdalitis,12
 2026-10-19,169,COVID-19,3
 2026-11-02,167,Grip,3
 2026-11-30,169,Impetigen,1
+2026-12-07,84,Faringoamigdalitis estreptocòccica,13
 2026-11-02,234,Escarlatina,3
 2026-11-16,187,Faringoamigdalitis,12
-2026-10-12,215,Altres IRA,69
 2026-11-02,185,Faringoamigdalitis,5
+2026-12-07,172,Faringoamigdalitis,37
 2026-11-02,330,Impetigen,2
-2026-10-19,237,Pneumònia,1
+2026-10-19,237,Pneumònia,2
 2026-10-26,377,Faringoamigdalitis estreptocòccica,1
 2026-11-30,199,Faringoamigdalitis,55
 2026-11-02,146,Bronquiolitis,1
 2026-10-19,11,Faringoamigdalitis,11
+2026-12-07,144,Bronquiolitis,5
 2026-11-02,85,Faringoamigdalitis,39
 2026-11-16,125,Grip,27
 2026-11-30,171,Altres IRA,214
-2026-10-12,84,Impetigen,3
 2026-10-19,126,Impetigen,12
 2026-10-26,199,Altres IRA,187
 2026-11-23,127,Pneumònia,5
 2026-10-26,253,Pneumònia,1
 2026-11-02,231,Impetigen,3
-2026-10-12,253,Grip,5
 2026-10-19,231,Bronquiolitis,3
 2026-11-02,177,COVID-19,4
 2026-11-09,234,Faringoamigdalitis estreptocòccica,16
+2026-12-07,90,Faringoamigdalitis estreptocòccica,3
 2026-11-16,128,COVID-19,2
 2026-10-26,234,Bronquiolitis,2
 2026-10-26,100,COVID-19,4
+2026-12-07,215,Impetigen,3
 2026-11-16,409,Faringoamigdalitis estreptocòccica,3
-2026-10-26,169,Faringoamigdalitis,5
+2026-10-26,169,Faringoamigdalitis,6
 2026-11-09,347,Faringoamigdalitis,9
 2026-11-09,234,COVID-19,3
 2026-11-23,238,COVID-19,1
-2026-10-12,177,Grip,2
 2026-11-16,187,COVID-19,2
 2026-11-02,90,Pneumònia,5
 2026-10-26,88,Grip,3
-2026-11-02,325,Altres IRA,238
+2026-11-02,325,Altres IRA,239
 2026-10-26,7,Faringoamigdalitis,14
 2026-10-26,173,Grip,6
 2026-11-23,90,Impetigen,5
 2026-10-19,179,Faringoamigdalitis estreptocòccica,1
 2026-11-02,336,COVID-19,6
-2026-10-12,134,Faringoamigdalitis,10
 2026-11-02,377,Bronquiolitis,1
 2026-11-23,103,COVID-19,1
 2026-11-09,347,Impetigen,3
+2026-12-07,145,Impetigen,1
+2026-12-07,83,Grip,7
 2026-11-16,147,COVID-19,3
 2026-11-16,96,Faringoamigdalitis estreptocòccica,2
 2026-10-19,346,Grip,3
@@ -468,13 +484,14 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,409,Faringoamigdalitis estreptocòccica,8
 2026-11-30,101,COVID-19,1
 2026-10-26,259,Faringoamigdalitis,8
+2026-12-07,96,Faringoamigdalitis,8
 2026-10-26,100,Bronquiolitis,4
 2026-11-16,93,COVID-19,3
 2026-10-19,5,Escarlatina,2
 2026-10-26,148,COVID-19,7
 2026-11-02,145,COVID-19,5
+2026-12-07,5,Pneumònia,5
 2026-11-30,325,Pneumònia,4
-2026-10-12,336,Altres IRA,126
 2026-11-09,8,Pneumònia,4
 2026-10-19,233,Faringoamigdalitis estreptocòccica,9
 2026-11-16,180,Grip,6
@@ -495,34 +512,34 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,90,Grip,1
 2026-10-19,90,Altres IRA,120
 2026-11-30,11,Impetigen,2
-2026-10-12,199,Impetigen,8
+2026-12-07,15,Pneumònia,7
 2026-11-16,221,Pneumònia,3
 2026-10-19,189,Grip,15
 2026-11-23,114,Faringoamigdalitis estreptocòccica,10
 2026-10-19,234,Faringoamigdalitis estreptocòccica,19
-2026-10-12,93,Pneumònia,4
 2026-11-09,409,Pneumònia,3
 2026-11-16,185,Altres IRA,35
-2026-10-12,5,Faringoamigdalitis,14
-2026-10-12,96,Grip,2
 2026-11-16,133,Impetigen,1
 2026-11-16,173,Escarlatina,1
 2026-11-23,85,Faringoamigdalitis estreptocòccica,8
 2026-10-26,85,COVID-19,4
-2026-10-12,208,Faringoamigdalitis estreptocòccica,12
-2026-11-30,133,Altres IRA,45
+2026-11-30,133,Altres IRA,50
 2026-11-09,343,COVID-19,2
 2026-11-23,146,Escarlatina,1
 2026-11-16,259,Faringoamigdalitis estreptocòccica,2
 2026-11-23,145,Pneumònia,3
 2026-10-19,409,Altres IRA,32
 2026-10-19,148,Pneumònia,3
+2026-12-07,5,Impetigen,2
 2026-11-09,101,Impetigen,3
+2026-12-07,199,Faringoamigdalitis,48
 2026-11-02,159,Impetigen,2
 2026-11-23,187,Faringoamigdalitis,24
 2026-11-09,98,Faringoamigdalitis estreptocòccica,5
-2026-10-26,330,Grip,14
+2026-10-26,330,Grip,13
 2026-11-09,124,Grip,19
+2026-12-07,159,Faringoamigdalitis,13
+2026-12-07,147,Pneumònia,3
 2026-11-02,215,COVID-19,3
 2026-11-23,128,Bronquiolitis,1
 2026-11-09,211,Pneumònia,2
@@ -530,62 +547,58 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,114,COVID-19,1
 2026-11-23,100,Faringoamigdalitis estreptocòccica,13
 2026-11-23,147,Faringoamigdalitis,17
+2026-12-07,167,Impetigen,1
 2026-11-23,147,Bronquiolitis,2
 2026-10-19,114,Faringoamigdalitis estreptocòccica,7
 2026-11-16,171,Impetigen,9
-2026-10-12,221,Impetigen,8
 2026-11-02,343,Faringoamigdalitis estreptocòccica,3
 2026-10-26,237,COVID-19,5
-2026-10-12,187,COVID-19,3
 2026-10-26,159,Impetigen,2
 2026-11-16,119,COVID-19,2
 2026-10-26,103,Pneumònia,2
 2026-10-26,171,Impetigen,12
-2026-10-12,351,Pneumònia,3
 2026-11-09,231,Pneumònia,4
 2026-11-16,169,Altres IRA,28
 2026-11-16,254,Impetigen,3
-2026-10-12,174,Pneumònia,3
 2026-10-26,219,Grip,19
 2026-10-19,212,Faringoamigdalitis estreptocòccica,1
 2026-11-16,219,Faringoamigdalitis estreptocòccica,6
 2026-11-02,85,Grip,52
 2026-11-16,7,Faringoamigdalitis,8
 2026-11-23,88,Faringoamigdalitis,2
+2026-12-07,103,Pneumònia,3
 2026-11-16,128,Pneumònia,2
+2026-12-07,103,Bronquiolitis,1
 2026-11-30,215,Altres IRA,69
-2026-10-12,101,Pneumònia,1
+2026-12-07,98,Bronquiolitis,1
 2026-11-09,82,Faringoamigdalitis,16
 2026-11-09,377,Faringoamigdalitis estreptocòccica,8
 2026-11-16,167,COVID-19,2
 2026-11-16,144,Altres IRA,93
+2026-12-07,267,Faringoamigdalitis estreptocòccica,4
 2026-10-19,8,Pneumònia,5
-2026-11-16,119,Faringoamigdalitis,47
+2026-11-16,119,Faringoamigdalitis,46
 2026-11-16,100,Impetigen,4
 2026-11-30,127,Faringoamigdalitis,10
 2026-10-26,80,Faringoamigdalitis,4
-2026-10-12,102,COVID-19,1
 2026-10-26,101,Pneumònia,2
 2026-11-16,102,Faringoamigdalitis,13
+2026-12-07,173,Altres IRA,93
 2026-11-09,258,Faringoamigdalitis estreptocòccica,15
-2026-10-12,84,Bronquiolitis,2
 2026-11-09,96,Altres IRA,28
 2026-10-26,231,Faringoamigdalitis,12
-2026-10-12,126,Faringoamigdalitis,23
 2026-11-30,231,Altres IRA,74
+2026-12-07,146,Impetigen,2
 2026-11-30,142,COVID-19,1
+2026-12-07,215,Faringoamigdalitis estreptocòccica,7
 2026-11-09,330,Bronquiolitis,1
 2026-11-30,238,Faringoamigdalitis estreptocòccica,8
-2026-10-12,119,Grip,32
 2026-11-02,171,Grip,25
-2026-10-12,126,Pneumònia,4
 2026-11-16,130,Pneumònia,2
 2026-10-26,84,Pneumònia,4
 2026-10-26,174,Pneumònia,1
 2026-10-19,179,Grip,5
-2026-10-12,336,Faringoamigdalitis,27
 2026-10-26,171,Altres IRA,181
-2026-10-12,208,Bronquiolitis,2
 2026-10-19,5,Faringoamigdalitis estreptocòccica,5
 2026-10-19,177,Altres IRA,29
 2026-11-23,215,Faringoamigdalitis estreptocòccica,12
@@ -594,9 +607,12 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,346,COVID-19,2
 2026-10-26,143,Impetigen,5
 2026-11-16,7,Impetigen,3
+2026-12-07,127,Grip,12
+2026-12-07,409,Faringoamigdalitis,10
 2026-11-09,159,Grip,8
 2026-11-02,103,Faringoamigdalitis estreptocòccica,5
 2026-11-02,96,Faringoamigdalitis,4
+2026-12-07,5,Bronquiolitis,1
 2026-11-23,167,Faringoamigdalitis estreptocòccica,6
 2026-11-30,125,Pneumònia,8
 2026-11-30,124,Altres IRA,116
@@ -606,16 +622,14 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,215,Faringoamigdalitis estreptocòccica,7
 2026-11-23,172,Grip,12
 2026-11-30,15,Impetigen,7
-2026-10-12,98,Bronquiolitis,1
-2026-10-12,259,COVID-19,2
 2026-11-30,174,Faringoamigdalitis estreptocòccica,10
+2026-12-07,167,Faringoamigdalitis,9
 2026-11-09,253,Pneumònia,1
-2026-10-12,217,Faringoamigdalitis,1
 2026-10-19,100,Faringoamigdalitis,27
 2026-11-09,200,Impetigen,1
-2026-10-12,80,Altres IRA,5
 2026-10-19,219,Faringoamigdalitis,13
 2026-11-23,130,Altres IRA,16
+2026-12-07,7,Bronquiolitis,1
 2026-10-19,267,Impetigen,7
 2026-11-09,144,Grip,17
 2026-11-16,127,Impetigen,2
@@ -631,12 +645,12 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,237,Faringoamigdalitis,7
 2026-11-09,172,COVID-19,7
 2026-10-26,215,COVID-19,7
-2026-10-12,219,Altres IRA,84
 2026-10-26,236,COVID-19,3
+2026-12-07,127,Impetigen,2
 2026-10-26,189,Grip,24
 2026-10-26,212,Altres IRA,27
+2026-12-07,127,Altres IRA,74
 2026-10-26,254,Faringoamigdalitis estreptocòccica,12
-2026-10-12,219,Impetigen,6
 2026-11-30,101,Altres IRA,51
 2026-11-02,409,Faringoamigdalitis,15
 2026-10-26,179,Impetigen,1
@@ -646,66 +660,60 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,350,COVID-19,1
 2026-11-09,143,COVID-19,9
 2026-10-26,409,Faringoamigdalitis estreptocòccica,7
-2026-10-12,127,Pneumònia,3
 2026-10-26,253,Grip,7
 2026-10-19,92,Grip,1
 2026-11-02,80,Grip,1
 2026-11-02,171,Impetigen,8
 2026-11-16,377,Altres IRA,55
 2026-10-19,133,Faringoamigdalitis estreptocòccica,3
-2026-11-23,172,Faringoamigdalitis,29
+2026-11-23,172,Faringoamigdalitis,30
 2026-11-02,145,Bronquiolitis,3
 2026-11-02,7,Impetigen,2
-2026-10-12,124,Pneumònia,3
 2026-11-23,133,Faringoamigdalitis,8
 2026-11-30,126,Faringoamigdalitis,30
-2026-11-23,119,Altres IRA,222
-2026-10-12,189,Faringoamigdalitis estreptocòccica,16
+2026-11-23,119,Altres IRA,223
 2026-11-02,258,Impetigen,3
 2026-11-23,253,Grip,6
 2026-11-16,346,Faringoamigdalitis estreptocòccica,2
 2026-10-26,11,Impetigen,6
 2026-11-09,233,Faringoamigdalitis,19
+2026-12-07,174,Faringoamigdalitis,7
 2026-11-02,187,Altres IRA,62
 2026-11-09,5,Pneumònia,4
 2026-11-30,88,Altres IRA,30
 2026-11-09,238,Faringoamigdalitis estreptocòccica,7
 2026-11-09,199,Altres IRA,217
 2026-11-23,347,Altres IRA,27
+2026-12-07,208,Altres IRA,153
 2026-11-23,233,Altres IRA,117
 2026-10-19,259,Pneumònia,1
 2026-10-26,90,Faringoamigdalitis,10
-2026-10-12,238,Bronquiolitis,3
-2026-11-02,144,Altres IRA,99
+2026-11-02,144,Altres IRA,98
 2026-11-23,267,Faringoamigdalitis,15
 2026-11-16,259,Pneumònia,1
 2026-11-30,330,Faringoamigdalitis estreptocòccica,4
 2026-10-19,126,Pneumònia,7
+2026-12-07,148,Bronquiolitis,1
 2026-11-30,143,Escarlatina,2
 2026-11-02,125,Pneumònia,9
 2026-11-30,173,Bronquiolitis,1
-2026-10-12,177,Faringoamigdalitis,6
-2026-10-12,171,Grip,24
 2026-10-19,259,Grip,6
 2026-11-30,128,Pneumònia,1
 2026-11-30,219,Faringoamigdalitis,23
 2026-11-30,347,Grip,2
-2026-10-12,125,Pneumònia,2
 2026-11-02,119,Grip,48
 2026-10-26,146,Pneumònia,1
-2026-10-12,187,Faringoamigdalitis,12
 2026-10-26,82,Grip,9
 2026-11-09,159,COVID-19,1
-2026-10-12,238,Grip,5
 2026-11-09,101,Pneumònia,3
 2026-10-19,409,Impetigen,4
+2026-12-07,217,Faringoamigdalitis,6
 2026-10-19,208,Bronquiolitis,3
-2026-10-12,90,Altres IRA,107
 2026-11-16,15,Escarlatina,1
 2026-11-30,253,Pneumònia,1
 2026-11-16,217,Faringoamigdalitis estreptocòccica,2
 2026-11-30,85,Grip,42
-2026-11-30,189,Grip,23
+2026-11-30,189,Grip,24
 2026-11-09,102,Faringoamigdalitis,13
 2026-10-26,142,Escarlatina,2
 2026-10-26,254,Altres IRA,84
@@ -721,7 +729,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,167,Faringoamigdalitis,10
 2026-11-09,144,COVID-19,4
 2026-11-23,187,Altres IRA,73
-2026-10-12,211,Pneumònia,1
 2026-10-26,84,Altres IRA,76
 2026-10-26,180,Altres IRA,13
 2026-11-30,8,COVID-19,3
@@ -729,11 +736,9 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,125,Faringoamigdalitis estreptocòccica,6
 2026-10-19,350,Altres IRA,118
 2026-10-19,180,Altres IRA,7
-2026-10-12,8,Altres IRA,59
-2026-10-12,124,Grip,10
 2026-11-16,253,Bronquiolitis,1
 2026-11-16,336,COVID-19,1
-2026-10-12,189,Bronquiolitis,1
+2026-12-07,254,Altres IRA,82
 2026-11-09,114,Grip,3
 2026-11-02,351,Bronquiolitis,1
 2026-11-02,258,COVID-19,3
@@ -742,16 +747,15 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,7,COVID-19,1
 2026-10-19,11,Impetigen,1
 2026-10-19,212,Altres IRA,32
+2026-12-07,200,Impetigen,3
 2026-11-30,147,Faringoamigdalitis estreptocòccica,7
 2026-10-26,8,Impetigen,1
 2026-11-30,172,Impetigen,6
 2026-11-30,172,COVID-19,4
 2026-11-09,177,Faringoamigdalitis,5
-2026-10-12,88,Altres IRA,37
-2026-11-30,212,Altres IRA,40
+2026-11-30,212,Altres IRA,42
 2026-11-16,15,Pneumònia,9
 2026-11-16,148,Pneumònia,9
-2026-10-12,233,Impetigen,8
 2026-10-26,167,Altres IRA,65
 2026-11-16,134,Impetigen,1
 2026-11-02,233,Faringoamigdalitis,27
@@ -766,7 +770,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,144,Faringoamigdalitis,15
 2026-10-19,103,COVID-19,4
 2026-11-02,233,Pneumònia,1
-2026-10-26,189,Altres IRA,135
+2026-10-26,189,Altres IRA,134
 2026-11-02,125,COVID-19,6
 2026-11-30,179,Altres IRA,31
 2026-11-30,114,Faringoamigdalitis,17
@@ -777,10 +781,8 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,145,Bronquiolitis,2
 2026-10-26,90,Bronquiolitis,2
 2026-11-23,84,COVID-19,1
-2026-10-12,98,Grip,6
+2026-12-07,221,Pneumònia,4
 2026-11-23,258,Faringoamigdalitis estreptocòccica,5
-2026-10-12,148,Grip,8
-2026-10-12,254,Grip,5
 2026-11-23,144,Altres IRA,120
 2026-11-09,169,Impetigen,1
 2026-11-16,102,Pneumònia,2
@@ -788,6 +790,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,347,Faringoamigdalitis estreptocòccica,4
 2026-11-02,5,Grip,11
 2026-11-02,177,Pneumònia,1
+2026-12-07,238,Impetigen,4
 2026-11-23,253,COVID-19,3
 2026-11-02,127,COVID-19,2
 2026-10-19,143,Escarlatina,1
@@ -795,7 +798,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,330,COVID-19,1
 2026-11-09,126,COVID-19,3
 2026-11-09,148,Altres IRA,95
-2026-10-12,185,Grip,3
 2026-11-02,126,Bronquiolitis,1
 2026-11-23,200,COVID-19,1
 2026-11-23,173,Grip,18
@@ -809,36 +811,38 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,11,Altres IRA,64
 2026-10-26,134,Impetigen,1
 2026-10-19,211,Faringoamigdalitis estreptocòccica,3
-2026-10-12,174,Faringoamigdalitis,4
 2026-10-19,350,Faringoamigdalitis estreptocòccica,10
 2026-10-26,15,Grip,5
-2026-11-30,267,Pneumònia,4
+2026-11-30,267,Pneumònia,5
 2026-10-19,346,COVID-19,1
 2026-11-23,143,COVID-19,7
 2026-11-16,7,Altres IRA,33
 2026-11-09,215,Pneumònia,9
 2026-11-23,127,COVID-19,1
 2026-11-02,159,Faringoamigdalitis,21
-2026-11-30,119,Grip,32
+2026-11-30,119,Grip,33
 2026-10-19,221,Faringoamigdalitis estreptocòccica,6
+2026-12-07,7,Grip,14
 2026-11-16,145,COVID-19,4
 2026-11-23,82,Escarlatina,2
 2026-11-23,98,Altres IRA,77
+2026-12-07,148,COVID-19,2
 2026-11-16,5,Impetigen,4
 2026-11-02,172,Faringoamigdalitis,36
-2026-11-02,119,Altres IRA,259
+2026-11-02,119,Altres IRA,258
 2026-11-02,100,Faringoamigdalitis estreptocòccica,13
 2026-11-30,145,Bronquiolitis,2
 2026-11-16,83,Altres IRA,32
-2026-10-12,221,Pneumònia,5
-2026-10-12,133,Faringoamigdalitis,8
+2026-12-07,130,Faringoamigdalitis estreptocòccica,2
+2026-12-07,83,Impetigen,3
+2026-12-07,173,Bronquiolitis,1
+2026-12-07,133,Faringoamigdalitis estreptocòccica,5
 2026-11-30,103,Bronquiolitis,4
 2026-10-19,93,Impetigen,5
 2026-11-02,102,Faringoamigdalitis,10
-2026-10-12,258,Grip,5
+2026-11-23,221,Altres IRA,83
 2026-11-30,199,Altres IRA,214
-2026-11-23,221,Altres IRA,84
-2026-10-12,82,Faringoamigdalitis estreptocòccica,2
+2026-12-07,217,COVID-19,2
 2026-11-16,351,Grip,14
 2026-10-26,231,Impetigen,4
 2026-11-02,103,Impetigen,3
@@ -854,16 +858,12 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,217,Altres IRA,26
 2026-11-09,219,Escarlatina,2
 2026-10-19,189,Pneumònia,10
-2026-10-12,231,Faringoamigdalitis estreptocòccica,7
 2026-11-02,351,Impetigen,5
-2026-10-12,114,Impetigen,4
 2026-10-26,125,Faringoamigdalitis estreptocòccica,7
 2026-11-23,92,Pneumònia,2
 2026-11-23,134,Grip,5
 2026-11-23,231,COVID-19,1
-2026-10-12,85,Bronquiolitis,1
 2026-11-02,217,Grip,4
-2026-10-12,85,Pneumònia,5
 2026-10-26,221,Impetigen,3
 2026-11-30,346,Pneumònia,1
 2026-10-19,101,Pneumònia,1
@@ -875,36 +875,37 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,219,Altres IRA,80
 2026-11-16,259,Grip,8
 2026-11-02,172,Grip,9
-2026-10-12,215,COVID-19,3
-2026-11-02,93,Altres IRA,151
+2026-12-07,8,Altres IRA,85
+2026-11-02,93,Altres IRA,150
 2026-10-26,7,Pneumònia,2
 2026-11-09,336,Faringoamigdalitis,21
 2026-11-16,208,Pneumònia,5
-2026-10-12,174,COVID-19,1
 2026-10-26,147,Pneumònia,3
 2026-11-09,254,Grip,5
-2026-10-12,219,Pneumònia,2
+2026-12-07,134,Grip,6
 2026-10-26,130,Faringoamigdalitis,4
 2026-10-19,145,Bronquiolitis,1
 2026-11-23,119,Impetigen,4
 2026-11-30,238,Grip,11
 2026-11-02,236,Altres IRA,73
 2026-10-19,143,Grip,22
+2026-12-07,145,Bronquiolitis,4
+2026-12-07,124,Impetigen,5
+2026-12-07,82,Impetigen,2
 2026-11-16,189,Faringoamigdalitis estreptocòccica,18
 2026-11-23,124,Faringoamigdalitis,23
 2026-10-26,126,Faringoamigdalitis estreptocòccica,15
 2026-11-02,267,Grip,8
 2026-11-02,8,Bronquiolitis,1
-2026-11-16,96,Altres IRA,19
-2026-11-23,234,Faringoamigdalitis,34
+2026-11-16,96,Altres IRA,18
+2026-11-23,234,Faringoamigdalitis,33
 2026-11-23,234,Grip,18
 2026-11-23,169,Faringoamigdalitis estreptocòccica,3
-2026-10-12,145,Faringoamigdalitis estreptocòccica,6
 2026-11-30,409,COVID-19,1
 2026-11-30,236,Grip,33
-2026-11-02,238,Pneumònia,2
+2026-11-02,238,Pneumònia,1
+2026-12-07,146,Altres IRA,101
 2026-11-02,114,Impetigen,2
-2026-10-12,169,Pneumònia,1
 2026-10-19,208,Altres IRA,155
 2026-10-26,343,COVID-19,3
 2026-10-19,325,Grip,33
@@ -913,14 +914,12 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,5,Altres IRA,62
 2026-10-19,336,Grip,10
 2026-11-23,96,Grip,5
-2026-10-12,5,Faringoamigdalitis estreptocòccica,8
 2026-11-09,233,Pneumònia,7
 2026-10-19,180,Grip,2
-2026-10-12,146,Grip,10
 2026-10-26,11,COVID-19,4
 2026-10-26,147,Grip,12
 2026-11-09,189,Bronquiolitis,3
-2026-11-09,267,Altres IRA,63
+2026-11-09,267,Altres IRA,62
 2026-10-26,103,Faringoamigdalitis,20
 2026-10-19,124,Bronquiolitis,1
 2026-11-23,179,Faringoamigdalitis estreptocòccica,3
@@ -929,7 +928,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,347,COVID-19,1
 2026-10-26,211,Bronquiolitis,1
 2026-10-19,85,Faringoamigdalitis,34
-2026-10-12,177,Pneumònia,2
 2026-11-16,96,Impetigen,2
 2026-11-30,258,Faringoamigdalitis,28
 2026-10-26,409,Faringoamigdalitis,11
@@ -939,35 +937,35 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,83,Impetigen,5
 2026-11-09,7,Faringoamigdalitis,11
 2026-11-16,233,Faringoamigdalitis,10
-2026-11-02,172,Altres IRA,124
+2026-11-02,172,Altres IRA,123
 2026-10-19,187,Faringoamigdalitis estreptocòccica,8
 2026-11-16,82,Grip,5
 2026-10-19,128,Faringoamigdalitis estreptocòccica,2
+2026-12-07,84,Grip,7
 2026-11-30,351,Impetigen,3
 2026-11-02,234,COVID-19,3
 2026-11-09,173,Impetigen,3
 2026-11-02,98,Faringoamigdalitis,15
 2026-11-02,180,Impetigen,1
-2026-11-30,211,Altres IRA,82
+2026-11-30,211,Altres IRA,83
 2026-11-23,148,Bronquiolitis,1
 2026-11-09,125,Altres IRA,154
 2026-11-09,7,Faringoamigdalitis estreptocòccica,3
-2026-10-12,125,Grip,13
 2026-11-02,80,Impetigen,3
 2026-11-09,180,Grip,1
-2026-10-12,325,Grip,16
 2026-11-09,128,COVID-19,7
 2026-11-02,159,COVID-19,2
-2026-10-12,167,Altres IRA,62
 2026-11-09,351,Bronquiolitis,2
-2026-11-16,267,Altres IRA,48
+2026-12-07,231,Altres IRA,62
+2026-11-16,267,Altres IRA,47
 2026-11-02,180,Grip,1
 2026-11-09,237,Faringoamigdalitis,3
+2026-12-07,267,Escarlatina,1
 2026-11-16,347,Pneumònia,1
 2026-11-16,101,Faringoamigdalitis,10
 2026-11-09,231,Faringoamigdalitis estreptocòccica,15
-2026-11-16,119,Faringoamigdalitis estreptocòccica,18
-2026-10-12,267,Faringoamigdalitis,11
+2026-12-07,231,Pneumònia,1
+2026-11-16,119,Faringoamigdalitis estreptocòccica,17
 2026-11-09,179,Faringoamigdalitis estreptocòccica,1
 2026-11-02,259,Pneumònia,2
 2026-10-26,187,Faringoamigdalitis,10
@@ -975,7 +973,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,343,COVID-19,3
 2026-11-23,185,Faringoamigdalitis estreptocòccica,3
 2026-11-02,142,COVID-19,7
-2026-10-12,236,Impetigen,4
+2026-12-07,200,Bronquiolitis,1
 2026-11-09,234,Bronquiolitis,1
 2026-11-16,177,Faringoamigdalitis estreptocòccica,2
 2026-11-30,98,COVID-19,2
@@ -996,11 +994,10 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,215,COVID-19,2
 2026-11-16,147,Altres IRA,70
 2026-11-09,143,Grip,30
-2026-10-12,119,COVID-19,6
 2026-11-02,215,Pneumònia,4
 2026-11-09,143,Faringoamigdalitis,30
+2026-12-07,124,Pneumònia,4
 2026-11-23,173,Altres IRA,85
-2026-10-12,103,Impetigen,5
 2026-11-16,142,Altres IRA,225
 2026-11-30,148,Pneumònia,6
 2026-11-23,254,COVID-19,6
@@ -1015,68 +1012,69 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,347,Faringoamigdalitis,5
 2026-11-09,159,Altres IRA,55
 2026-10-19,15,COVID-19,7
+2026-12-07,187,Pneumònia,1
+2026-11-16,133,Pneumònia,1
 2026-10-19,238,Grip,7
 2026-11-23,180,Faringoamigdalitis estreptocòccica,4
 2026-10-19,98,Pneumònia,1
 2026-11-23,237,Pneumònia,1
 2026-10-19,377,Faringoamigdalitis estreptocòccica,6
 2026-11-09,199,Bronquiolitis,3
-2026-10-19,82,Altres IRA,76
-2026-10-12,200,Impetigen,5
-2026-11-02,85,Altres IRA,215
-2026-10-12,101,Faringoamigdalitis,8
+2026-10-19,82,Altres IRA,75
+2026-11-02,85,Altres IRA,214
 2026-11-30,221,Grip,13
 2026-10-19,179,Impetigen,3
 2026-10-26,212,Faringoamigdalitis,9
 2026-11-16,98,Pneumònia,1
+2026-12-07,409,Faringoamigdalitis estreptocòccica,6
 2026-11-02,82,Faringoamigdalitis,22
 2026-11-16,221,Faringoamigdalitis,26
 2026-11-23,133,Grip,2
 2026-11-09,128,Grip,3
 2026-11-16,92,Faringoamigdalitis,8
 2026-11-30,103,Impetigen,2
-2026-10-12,172,COVID-19,7
+2026-12-07,330,Faringoamigdalitis estreptocòccica,7
 2026-10-26,179,Altres IRA,13
 2026-10-26,237,Pneumònia,5
 2026-11-09,215,Faringoamigdalitis estreptocòccica,7
 2026-10-19,208,COVID-19,8
-2026-10-12,96,Pneumònia,1
 2026-10-26,148,Faringoamigdalitis,27
 2026-11-16,145,Faringoamigdalitis estreptocòccica,11
 2026-11-09,146,COVID-19,2
+2026-12-07,215,Grip,23
 2026-11-16,325,Bronquiolitis,3
 2026-11-30,208,Bronquiolitis,1
 2026-11-09,351,COVID-19,2
 2026-11-02,100,Impetigen,11
-2026-11-16,189,Altres IRA,105
+2026-12-07,7,Faringoamigdalitis,15
+2026-11-16,189,Altres IRA,104
 2026-10-19,142,Faringoamigdalitis estreptocòccica,12
 2026-11-23,325,Faringoamigdalitis estreptocòccica,16
 2026-11-16,80,Faringoamigdalitis estreptocòccica,1
 2026-10-19,119,Pneumònia,5
-2026-10-12,145,Bronquiolitis,2
 2026-11-30,254,Escarlatina,1
 2026-11-09,187,Pneumònia,4
 2026-11-09,128,Altres IRA,70
 2026-11-02,7,Faringoamigdalitis estreptocòccica,3
-2026-10-12,82,Faringoamigdalitis,16
 2026-10-19,93,Altres IRA,140
+2026-12-07,127,Bronquiolitis,1
+2026-12-07,167,Grip,8
 2026-11-16,330,Grip,7
+2026-12-07,15,Grip,14
 2026-11-09,85,Faringoamigdalitis,46
 2026-11-30,169,Faringoamigdalitis,3
-2026-10-12,215,Faringoamigdalitis estreptocòccica,7
+2026-12-07,330,Grip,14
 2026-11-30,254,Altres IRA,99
 2026-11-02,125,Escarlatina,1
-2026-10-12,7,Grip,1
-2026-10-12,234,COVID-19,8
+2026-12-07,143,Bronquiolitis,2
+2026-12-07,347,COVID-19,2
 2026-11-16,409,Grip,7
-2026-11-02,127,Grip,13
+2026-11-02,127,Grip,14
 2026-10-26,330,Pneumònia,5
 2026-11-02,253,COVID-19,1
-2026-11-02,145,Altres IRA,110
+2026-11-02,145,Altres IRA,111
 2026-11-16,267,Bronquiolitis,2
 2026-11-09,237,COVID-19,1
-2026-10-12,231,Faringoamigdalitis,17
-2026-10-12,259,Grip,3
 2026-11-16,330,Bronquiolitis,1
 2026-11-09,101,COVID-19,1
 2026-11-16,159,Grip,7
@@ -1089,14 +1087,16 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,346,Bronquiolitis,1
 2026-11-23,409,COVID-19,2
 2026-10-19,174,COVID-19,1
+2026-12-07,169,Grip,10
 2026-10-26,90,Impetigen,3
 2026-11-02,215,Impetigen,7
 2026-10-26,258,Pneumònia,5
+2026-12-07,15,Impetigen,7
 2026-11-09,211,Faringoamigdalitis estreptocòccica,5
 2026-11-16,124,Impetigen,6
 2026-11-23,11,Impetigen,5
 2026-10-26,221,Grip,10
-2026-10-12,102,Impetigen,3
+2026-12-07,231,Faringoamigdalitis,15
 2026-11-30,102,Faringoamigdalitis estreptocòccica,7
 2026-10-26,84,Impetigen,4
 2026-11-30,254,Faringoamigdalitis estreptocòccica,14
@@ -1106,13 +1106,14 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,346,Faringoamigdalitis,5
 2026-11-30,208,Altres IRA,163
 2026-10-19,169,Altres IRA,26
-2026-10-12,211,Impetigen,2
 2026-10-19,350,Grip,9
+2026-12-07,125,Pneumònia,6
 2026-11-09,189,Grip,10
 2026-11-30,80,Faringoamigdalitis estreptocòccica,3
 2026-11-23,237,Faringoamigdalitis estreptocòccica,2
 2026-11-16,100,Faringoamigdalitis estreptocòccica,12
 2026-11-02,330,Faringoamigdalitis,14
+2026-12-07,177,Grip,15
 2026-11-30,88,Faringoamigdalitis,4
 2026-11-16,179,Impetigen,3
 2026-10-26,15,COVID-19,10
@@ -1129,29 +1130,27 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,124,Pneumònia,1
 2026-10-19,169,Grip,5
 2026-11-30,96,Altres IRA,26
-2026-10-12,187,Altres IRA,52
 2026-11-30,377,COVID-19,2
 2026-11-16,130,Faringoamigdalitis estreptocòccica,1
-2026-10-12,171,Impetigen,19
 2026-11-23,102,Impetigen,1
-2026-10-12,409,COVID-19,2
+2026-12-07,377,Grip,2
 2026-10-26,221,Pneumònia,2
 2026-10-26,351,Impetigen,9
+2026-12-07,187,Altres IRA,79
+2026-12-07,236,Altres IRA,107
 2026-10-26,128,COVID-19,10
-2026-10-12,8,Pneumònia,4
-2026-10-12,119,Altres IRA,153
+2026-12-07,102,Altres IRA,70
 2026-11-02,84,Grip,1
 2026-11-16,208,Bronquiolitis,1
-2026-10-12,128,Faringoamigdalitis estreptocòccica,4
-2026-10-12,169,Grip,2
+2026-12-07,146,Pneumònia,4
 2026-11-30,82,Pneumònia,5
 2026-11-02,167,Altres IRA,73
 2026-11-16,85,Faringoamigdalitis estreptocòccica,21
 2026-11-23,85,Grip,34
+2026-12-07,211,Impetigen,2
 2026-10-26,217,Faringoamigdalitis,3
 2026-10-26,98,COVID-19,4
 2026-11-09,7,Altres IRA,39
-2026-10-12,219,Grip,18
 2026-11-30,127,Pneumònia,4
 2026-11-23,7,Pneumònia,5
 2026-11-02,258,Altres IRA,70
@@ -1161,14 +1160,13 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,82,COVID-19,10
 2026-11-16,124,COVID-19,2
 2026-11-02,134,Faringoamigdalitis,13
-2026-10-12,130,Grip,8
+2026-12-07,211,Faringoamigdalitis estreptocòccica,2
 2026-11-09,124,Pneumònia,5
 2026-11-23,330,Faringoamigdalitis estreptocòccica,8
 2026-11-09,330,Altres IRA,67
-2026-10-12,173,Faringoamigdalitis estreptocòccica,7
+2026-12-07,124,Grip,18
 2026-11-09,343,Grip,1
 2026-10-26,174,Faringoamigdalitis estreptocòccica,4
-2026-10-12,96,Faringoamigdalitis estreptocòccica,3
 2026-11-23,101,Escarlatina,2
 2026-10-19,189,Altres IRA,158
 2026-11-09,7,Grip,9
@@ -1179,9 +1177,11 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,146,Grip,14
 2026-11-02,119,COVID-19,5
 2026-11-16,238,Altres IRA,65
+2026-12-07,101,Faringoamigdalitis,12
 2026-11-23,8,Grip,3
 2026-11-16,233,Pneumònia,7
 2026-11-16,189,Bronquiolitis,1
+2026-12-07,142,Impetigen,8
 2026-10-19,167,Altres IRA,61
 2026-11-09,330,Faringoamigdalitis estreptocòccica,4
 2026-11-09,7,COVID-19,2
@@ -1189,15 +1189,13 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,134,Pneumònia,1
 2026-11-23,114,Faringoamigdalitis,20
 2026-11-16,215,Pneumònia,2
-2026-10-12,199,Bronquiolitis,1
 2026-11-16,236,Pneumònia,5
-2026-11-30,119,Altres IRA,206
+2026-11-30,119,Altres IRA,207
 2026-11-09,258,Bronquiolitis,1
-2026-10-12,93,Altres IRA,113
+2026-12-07,11,Faringoamigdalitis,16
 2026-11-09,134,Faringoamigdalitis,14
 2026-11-02,233,Faringoamigdalitis estreptocòccica,10
 2026-11-09,145,Pneumònia,1
-2026-10-12,167,Pneumònia,1
 2026-10-26,200,Faringoamigdalitis estreptocòccica,3
 2026-11-16,200,Grip,5
 2026-11-30,80,Faringoamigdalitis,5
@@ -1215,9 +1213,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,208,Bronquiolitis,1
 2026-11-02,130,Pneumònia,3
 2026-11-30,93,Impetigen,6
-2026-10-12,234,Faringoamigdalitis estreptocòccica,14
 2026-11-30,84,Faringoamigdalitis estreptocòccica,11
-2026-10-12,15,Impetigen,8
 2026-10-26,177,Pneumònia,1
 2026-11-09,101,Grip,7
 2026-10-26,142,Faringoamigdalitis estreptocòccica,12
@@ -1227,21 +1223,20 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,325,Escarlatina,1
 2026-11-09,15,Pneumònia,5
 2026-11-30,167,COVID-19,2
-2026-11-02,336,Pneumònia,5
+2026-11-02,336,Pneumònia,6
 2026-10-19,125,Impetigen,8
 2026-10-26,134,Faringoamigdalitis,16
-2026-10-12,125,COVID-19,5
+2026-12-07,211,Bronquiolitis,2
 2026-11-09,82,Faringoamigdalitis estreptocòccica,4
 2026-11-23,96,COVID-19,1
 2026-10-26,236,Altres IRA,53
 2026-11-23,409,Pneumònia,1
 2026-10-26,83,Altres IRA,21
 2026-11-09,208,Bronquiolitis,1
+2026-12-07,174,Faringoamigdalitis estreptocòccica,7
 2026-10-19,211,Bronquiolitis,1
 2026-11-23,146,Faringoamigdalitis,22
 2026-11-30,208,Faringoamigdalitis estreptocòccica,5
-2026-10-12,200,Pneumònia,3
-2026-10-12,330,COVID-19,1
 2026-11-16,8,Grip,9
 2026-11-30,119,Escarlatina,1
 2026-11-02,159,Faringoamigdalitis estreptocòccica,12
@@ -1252,30 +1247,34 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,119,Pneumònia,10
 2026-11-16,88,Faringoamigdalitis estreptocòccica,5
 2026-11-02,238,Grip,14
+2026-12-07,148,Impetigen,3
 2026-11-23,259,Pneumònia,4
 2026-11-23,237,Impetigen,2
-2026-10-26,119,Faringoamigdalitis estreptocòccica,24
+2026-10-26,119,Faringoamigdalitis estreptocòccica,25
 2026-11-09,236,Faringoamigdalitis,18
 2026-11-02,145,Grip,7
 2026-10-19,325,Pneumònia,4
-2026-11-30,8,Faringoamigdalitis,21
+2026-11-30,8,Faringoamigdalitis,22
 2026-11-23,172,COVID-19,1
-2026-10-12,346,Grip,2
+2026-12-07,234,Faringoamigdalitis,27
 2026-11-02,167,Impetigen,5
 2026-10-26,93,Impetigen,10
 2026-11-09,177,COVID-19,1
 2026-11-16,125,Faringoamigdalitis,31
 2026-11-23,90,Altres IRA,85
 2026-10-19,350,Impetigen,4
+2026-12-07,258,Pneumònia,4
 2026-11-16,103,Impetigen,2
 2026-11-02,177,Altres IRA,38
 2026-11-23,336,Faringoamigdalitis,7
+2026-12-07,237,Bronquiolitis,1
 2026-10-26,142,Faringoamigdalitis,49
 2026-11-23,15,Bronquiolitis,4
 2026-11-30,174,Impetigen,2
 2026-11-23,119,Pneumònia,7
 2026-11-23,146,Impetigen,5
 2026-11-09,171,Faringoamigdalitis,36
+2026-12-07,258,Escarlatina,1
 2026-11-09,233,Faringoamigdalitis estreptocòccica,8
 2026-10-26,142,Grip,16
 2026-11-23,126,Altres IRA,121
@@ -1284,11 +1283,10 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,351,Grip,5
 2026-10-26,187,Grip,4
 2026-11-16,221,Impetigen,5
-2026-10-12,208,Grip,14
 2026-10-26,336,Grip,15
-2026-10-12,237,Grip,9
-2026-10-12,128,Grip,9
-2026-10-12,377,Impetigen,1
+2026-12-07,267,Grip,4
+2026-12-07,83,Faringoamigdalitis estreptocòccica,2
+2026-12-07,103,COVID-19,1
 2026-11-23,101,Impetigen,5
 2026-10-19,409,Faringoamigdalitis estreptocòccica,6
 2026-11-09,237,Grip,10
@@ -1307,19 +1305,19 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,236,Faringoamigdalitis estreptocòccica,9
 2026-11-09,336,COVID-19,4
 2026-11-02,173,Grip,11
+2026-12-07,126,Faringoamigdalitis estreptocòccica,18
 2026-10-26,143,Altres IRA,170
-2026-10-12,238,Impetigen,4
 2026-10-19,200,Faringoamigdalitis,9
 2026-11-09,330,Impetigen,4
-2026-10-12,5,Impetigen,6
 2026-11-09,212,Grip,1
 2026-10-26,101,Faringoamigdalitis,11
-2026-10-12,100,COVID-19,6
 2026-11-30,236,Escarlatina,3
 2026-11-09,336,Altres IRA,123
 2026-11-16,189,Grip,9
+2026-12-07,199,Altres IRA,205
 2026-11-02,211,Faringoamigdalitis estreptocòccica,3
 2026-11-09,90,Impetigen,4
+2026-12-07,167,Escarlatina,1
 2026-10-26,253,COVID-19,3
 2026-11-23,93,Bronquiolitis,3
 2026-10-19,237,COVID-19,7
@@ -1327,13 +1325,16 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,187,Escarlatina,1
 2026-11-30,200,Faringoamigdalitis,5
 2026-10-26,237,Impetigen,3
+2026-12-07,124,Bronquiolitis,1
 2026-11-16,5,Grip,6
+2026-12-07,85,Pneumònia,9
+2026-12-07,5,Altres IRA,61
 2026-11-16,217,Bronquiolitis,1
 2026-11-23,119,Faringoamigdalitis,49
-2026-10-12,8,Grip,16
 2026-11-23,103,Altres IRA,73
 2026-11-30,127,Impetigen,7
 2026-11-16,172,Grip,7
+2026-12-07,215,Pneumònia,2
 2026-11-30,187,COVID-19,1
 2026-11-09,171,Faringoamigdalitis estreptocòccica,17
 2026-11-23,125,Impetigen,7
@@ -1349,10 +1350,11 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,238,Bronquiolitis,1
 2026-11-30,144,Escarlatina,2
 2026-11-30,84,Bronquiolitis,3
-2026-10-12,85,COVID-19,2
+2026-12-07,217,Faringoamigdalitis estreptocòccica,4
 2026-10-26,84,COVID-19,3
 2026-11-30,85,Pneumònia,7
 2026-11-09,167,Impetigen,2
+2026-12-07,177,Pneumònia,3
 2026-11-30,325,Faringoamigdalitis estreptocòccica,33
 2026-10-26,92,Altres IRA,14
 2026-10-19,169,Faringoamigdalitis,5
@@ -1361,41 +1363,35 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,234,Pneumònia,2
 2026-10-26,143,Grip,13
 2026-11-09,219,COVID-19,2
-2026-10-12,119,Pneumònia,4
 2026-11-16,185,Grip,1
-2026-10-12,119,Impetigen,7
+2026-12-07,128,Impetigen,2
 2026-10-19,145,Altres IRA,110
 2026-11-09,208,Altres IRA,127
 2026-11-02,142,Impetigen,14
 2026-10-26,169,Impetigen,2
+2026-12-07,180,Altres IRA,12
 2026-10-26,267,COVID-19,3
 2026-11-23,103,Pneumònia,3
 2026-11-02,84,COVID-19,1
 2026-11-30,236,Bronquiolitis,4
 2026-10-19,238,Pneumònia,2
-2026-10-12,189,COVID-19,6
-2026-10-12,88,COVID-19,2
 2026-11-09,114,Faringoamigdalitis estreptocòccica,12
 2026-11-30,145,Grip,14
 2026-11-30,93,Bronquiolitis,5
-2026-10-12,148,Faringoamigdalitis estreptocòccica,8
 2026-11-16,143,Altres IRA,188
-2026-10-12,343,Grip,1
 2026-11-16,171,Pneumònia,5
 2026-11-09,8,Bronquiolitis,1
-2026-10-12,147,Pneumònia,1
 2026-10-19,253,Pneumònia,3
 2026-11-23,409,Faringoamigdalitis estreptocòccica,8
 2026-11-16,127,Grip,13
 2026-11-02,103,Grip,7
 2026-11-09,253,Grip,1
-2026-10-12,233,Faringoamigdalitis,13
 2026-11-16,172,Bronquiolitis,1
 2026-11-16,238,Escarlatina,1
 2026-11-16,173,COVID-19,4
 2026-11-30,330,Bronquiolitis,1
 2026-11-16,82,Impetigen,1
-2026-10-12,145,Impetigen,5
+2026-12-07,231,Grip,20
 2026-11-23,96,Impetigen,3
 2026-11-16,236,Faringoamigdalitis,31
 2026-11-16,83,Grip,2
@@ -1403,17 +1399,19 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,215,Bronquiolitis,1
 2026-10-19,11,Faringoamigdalitis estreptocòccica,5
 2026-10-19,82,Impetigen,4
-2026-10-12,93,COVID-19,1
+2026-12-07,350,Faringoamigdalitis estreptocòccica,15
 2026-11-02,127,Impetigen,5
 2026-11-16,219,Impetigen,2
 2026-11-23,100,Pneumònia,6
 2026-11-30,208,Faringoamigdalitis,31
 2026-11-23,5,Altres IRA,63
+2026-12-07,130,Grip,5
 2026-10-19,177,Faringoamigdalitis estreptocòccica,1
 2026-11-23,219,Faringoamigdalitis estreptocòccica,5
 2026-11-30,172,Grip,14
 2026-11-02,147,Impetigen,2
 2026-10-26,237,Altres IRA,56
+2026-12-07,211,Grip,23
 2026-11-30,236,Faringoamigdalitis estreptocòccica,30
 2026-11-02,200,Grip,12
 2026-11-09,103,Faringoamigdalitis estreptocòccica,8
@@ -1422,30 +1420,27 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,179,Faringoamigdalitis,4
 2026-11-16,100,Altres IRA,153
 2026-10-19,146,Bronquiolitis,2
-2026-11-16,267,Faringoamigdalitis,16
+2026-11-16,267,Faringoamigdalitis,15
 2026-11-23,100,Faringoamigdalitis,42
 2026-10-26,148,Impetigen,6
 2026-11-30,187,Faringoamigdalitis,21
 2026-10-19,231,Impetigen,5
 2026-11-23,125,COVID-19,4
 2026-10-26,5,Altres IRA,46
-2026-10-12,159,Grip,6
 2026-11-02,126,Faringoamigdalitis,43
 2026-10-26,93,COVID-19,3
+2026-12-07,208,Impetigen,3
 2026-11-02,133,Grip,8
 2026-11-16,237,COVID-19,3
 2026-10-19,119,Faringoamigdalitis,24
 2026-11-23,330,Grip,11
-2026-10-12,84,Altres IRA,67
 2026-11-23,143,Faringoamigdalitis estreptocòccica,9
-2026-10-12,180,Altres IRA,10
 2026-10-19,124,Pneumònia,1
 2026-11-16,231,COVID-19,1
 2026-11-02,351,Pneumònia,2
 2026-11-30,173,Pneumònia,6
-2026-11-02,85,Pneumònia,8
+2026-11-02,85,Pneumònia,7
 2026-11-23,236,Faringoamigdalitis,39
-2026-10-12,330,Faringoamigdalitis estreptocòccica,10
 2026-11-02,114,Faringoamigdalitis,25
 2026-11-16,258,Bronquiolitis,1
 2026-11-23,234,Impetigen,1
@@ -1461,30 +1456,29 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,167,Impetigen,1
 2026-11-23,189,Altres IRA,151
 2026-11-02,377,Grip,1
+2026-12-07,98,Faringoamigdalitis estreptocòccica,3
 2026-10-26,173,Bronquiolitis,2
 2026-10-26,145,Bronquiolitis,1
 2026-11-09,126,Faringoamigdalitis estreptocòccica,15
 2026-10-26,148,Bronquiolitis,3
 2026-11-23,187,Pneumònia,2
-2026-10-12,267,Bronquiolitis,2
 2026-11-02,177,Faringoamigdalitis estreptocòccica,4
+2026-12-07,236,Faringoamigdalitis estreptocòccica,17
 2026-11-23,146,Faringoamigdalitis estreptocòccica,9
 2026-11-30,85,Impetigen,9
 2026-11-30,185,Faringoamigdalitis,12
 2026-11-02,167,Faringoamigdalitis,15
-2026-10-12,127,COVID-19,3
-2026-10-12,236,Altres IRA,65
+2026-12-07,125,Grip,32
 2026-11-16,174,Bronquiolitis,1
 2026-10-26,147,Faringoamigdalitis estreptocòccica,4
 2026-10-19,173,Grip,19
 2026-10-26,409,Grip,1
-2026-11-16,330,Altres IRA,82
+2026-11-16,330,Altres IRA,83
 2026-11-23,15,Grip,14
 2026-11-23,254,Bronquiolitis,1
 2026-11-09,236,Grip,8
 2026-11-09,100,Bronquiolitis,2
 2026-11-02,147,Bronquiolitis,1
-2026-10-12,98,Altres IRA,62
 2026-11-30,85,Faringoamigdalitis estreptocòccica,13
 2026-11-02,237,Grip,11
 2026-10-19,409,COVID-19,4
@@ -1503,24 +1497,23 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,200,Grip,10
 2026-11-23,377,Altres IRA,38
 2026-10-26,351,Faringoamigdalitis estreptocòccica,7
-2026-10-12,114,COVID-19,2
 2026-11-23,159,Impetigen,3
 2026-11-30,343,Altres IRA,30
 2026-10-26,148,Escarlatina,2
 2026-11-16,377,COVID-19,1
+2026-12-07,180,Faringoamigdalitis estreptocòccica,6
 2026-11-09,84,Faringoamigdalitis estreptocòccica,13
 2026-10-19,171,Faringoamigdalitis estreptocòccica,15
 2026-11-23,11,Grip,5
 2026-10-19,83,COVID-19,2
 2026-11-23,102,Faringoamigdalitis,13
-2026-10-12,88,Impetigen,1
 2026-10-19,96,Altres IRA,30
-2026-10-12,85,Grip,52
 2026-10-19,93,Faringoamigdalitis estreptocòccica,5
 2026-10-19,125,Altres IRA,177
 2026-11-02,377,Altres IRA,53
 2026-10-19,93,Faringoamigdalitis,23
 2026-10-26,330,Faringoamigdalitis estreptocòccica,7
+2026-12-07,114,Altres IRA,56
 2026-10-26,103,COVID-19,3
 2026-10-26,88,Faringoamigdalitis estreptocòccica,4
 2026-11-23,142,Faringoamigdalitis estreptocòccica,13
@@ -1534,7 +1527,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,92,Grip,2
 2026-11-02,174,Altres IRA,17
 2026-11-02,5,Impetigen,4
-2026-10-12,90,Grip,13
 2026-11-16,148,Grip,10
 2026-10-26,221,COVID-19,1
 2026-11-23,212,Impetigen,3
@@ -1543,28 +1535,25 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,147,Faringoamigdalitis estreptocòccica,9
 2026-10-26,98,Faringoamigdalitis,10
 2026-10-19,85,Faringoamigdalitis estreptocòccica,19
-2026-10-12,134,Faringoamigdalitis estreptocòccica,4
-2026-10-12,8,COVID-19,6
+2026-12-07,147,Impetigen,1
 2026-11-02,100,Bronquiolitis,3
 2026-11-09,101,Altres IRA,45
 2026-11-23,126,Faringoamigdalitis estreptocòccica,19
 2026-11-02,199,Altres IRA,212
+2026-12-07,84,Altres IRA,94
 2026-11-23,211,Impetigen,1
 2026-10-19,350,Faringoamigdalitis,18
 2026-11-16,98,Grip,3
 2026-11-02,231,Escarlatina,4
 2026-11-09,82,Bronquiolitis,1
 2026-11-09,134,Impetigen,1
-2026-11-30,103,Pneumònia,6
-2026-11-30,199,COVID-19,1
-2026-10-12,167,COVID-19,11
-2026-10-12,7,Faringoamigdalitis,4
+2026-11-30,103,Pneumònia,7
+2026-12-07,325,Impetigen,5
+2026-12-07,253,Grip,20
 2026-11-30,133,Faringoamigdalitis,6
 2026-11-02,231,Altres IRA,81
 2026-11-02,102,Pneumònia,1
-2026-10-12,173,Impetigen,4
 2026-11-16,83,Faringoamigdalitis estreptocòccica,3
-2026-10-12,15,COVID-19,6
 2026-10-26,85,Pneumònia,8
 2026-10-26,325,Altres IRA,251
 2026-11-30,171,Faringoamigdalitis estreptocòccica,29
@@ -1578,21 +1567,23 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,100,COVID-19,4
 2026-10-19,200,Bronquiolitis,2
 2026-11-09,233,Altres IRA,86
+2026-12-07,179,Grip,15
 2026-11-30,169,COVID-19,1
 2026-11-30,233,Grip,10
 2026-11-09,180,Pneumònia,3
-2026-10-19,142,Altres IRA,267
-2026-10-12,259,Faringoamigdalitis,9
+2026-10-19,142,Altres IRA,266
 2026-11-16,233,Escarlatina,1
 2026-10-19,343,Altres IRA,22
+2026-12-07,93,Faringoamigdalitis estreptocòccica,11
 2026-10-19,100,COVID-19,3
 2026-11-30,8,Pneumònia,2
 2026-11-16,148,Bronquiolitis,1
 2026-10-19,238,Impetigen,3
+2026-12-07,172,Faringoamigdalitis estreptocòccica,10
 2026-11-02,134,Pneumònia,1
 2026-11-09,130,Escarlatina,1
 2026-10-19,253,Escarlatina,1
-2026-10-12,199,Faringoamigdalitis estreptocòccica,21
+2026-12-07,219,Impetigen,2
 2026-11-02,102,COVID-19,5
 2026-11-16,217,Impetigen,1
 2026-11-09,233,Bronquiolitis,3
@@ -1600,16 +1591,20 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,103,Faringoamigdalitis,18
 2026-11-30,221,Altres IRA,108
 2026-11-16,185,COVID-19,1
+2026-12-07,159,COVID-19,1
 2026-10-19,200,Faringoamigdalitis estreptocòccica,2
 2026-11-30,237,Faringoamigdalitis,8
 2026-10-26,93,Pneumònia,3
+2026-12-07,5,Faringoamigdalitis estreptocòccica,1
 2026-11-09,187,Grip,1
+2026-12-07,143,Pneumònia,4
 2026-11-23,171,Bronquiolitis,3
 2026-11-02,98,Pneumònia,1
 2026-10-26,238,Faringoamigdalitis,17
 2026-11-16,267,Impetigen,11
 2026-11-23,15,Pneumònia,8
 2026-11-30,237,Impetigen,5
+2026-12-07,88,Pneumònia,1
 2026-11-30,185,Impetigen,1
 2026-10-26,172,Bronquiolitis,4
 2026-10-19,96,Pneumònia,1
@@ -1619,34 +1614,33 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,174,Pneumònia,1
 2026-11-02,128,Faringoamigdalitis estreptocòccica,2
 2026-11-09,219,Impetigen,1
-2026-10-12,93,Faringoamigdalitis,12
 2026-10-26,114,Bronquiolitis,2
 2026-10-19,88,Grip,3
+2026-12-07,146,Bronquiolitis,1
 2026-10-26,82,Impetigen,4
 2026-11-23,347,Faringoamigdalitis,5
-2026-10-12,96,COVID-19,2
-2026-10-12,179,Impetigen,2
 2026-10-26,119,Impetigen,10
 2026-11-09,130,Altres IRA,23
 2026-11-16,231,Grip,8
 2026-11-09,409,Faringoamigdalitis,13
 2026-10-19,15,Faringoamigdalitis estreptocòccica,11
+2026-12-07,119,Pneumònia,9
 2026-11-16,100,Faringoamigdalitis,38
 2026-11-30,258,COVID-19,2
 2026-11-02,199,COVID-19,4
-2026-10-12,172,Altres IRA,108
+2026-12-07,145,Grip,16
+2026-12-07,173,Faringoamigdalitis,23
 2026-10-26,7,Faringoamigdalitis estreptocòccica,4
 2026-10-26,189,Faringoamigdalitis estreptocòccica,23
 2026-11-09,114,Faringoamigdalitis,22
-2026-10-12,173,Faringoamigdalitis,16
 2026-10-26,219,Faringoamigdalitis,12
 2026-10-19,237,Faringoamigdalitis estreptocòccica,7
+2026-12-07,351,Faringoamigdalitis estreptocòccica,9
 2026-11-09,98,COVID-19,2
-2026-11-30,171,Grip,38
+2026-11-30,171,Grip,39
 2026-11-23,83,Grip,2
 2026-11-02,350,Altres IRA,129
 2026-11-09,142,Pneumònia,6
-2026-10-12,127,Impetigen,4
 2026-11-30,83,Faringoamigdalitis estreptocòccica,2
 2026-10-19,234,Impetigen,10
 2026-11-30,92,Grip,2
@@ -1657,64 +1651,65 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,187,Faringoamigdalitis,16
 2026-11-30,212,Pneumònia,3
 2026-11-30,124,Grip,25
-2026-10-12,258,Faringoamigdalitis estreptocòccica,11
 2026-11-09,177,Grip,4
 2026-11-02,125,Impetigen,6
 2026-11-09,238,Bronquiolitis,1
+2026-12-07,133,Grip,10
 2026-11-02,82,Escarlatina,1
 2026-11-23,5,Faringoamigdalitis estreptocòccica,8
+2026-12-07,90,Faringoamigdalitis,16
+2026-12-07,148,Altres IRA,132
 2026-10-26,144,Faringoamigdalitis,16
 2026-11-09,103,Escarlatina,1
+2026-12-07,336,Faringoamigdalitis,29
 2026-10-19,336,Faringoamigdalitis,10
 2026-11-16,169,Faringoamigdalitis,6
 2026-10-19,93,Pneumònia,1
 2026-10-19,187,Grip,5
 2026-11-09,267,Faringoamigdalitis estreptocòccica,7
-2026-10-12,189,Impetigen,17
 2026-11-02,167,Faringoamigdalitis estreptocòccica,2
 2026-11-30,350,Impetigen,3
 2026-11-02,217,COVID-19,6
 2026-11-16,128,Grip,10
+2026-12-07,409,Impetigen,2
 2026-11-30,200,Altres IRA,53
 2026-11-09,325,Faringoamigdalitis estreptocòccica,18
 2026-10-26,173,Pneumònia,4
 2026-11-09,351,Impetigen,3
-2026-11-09,133,Altres IRA,48
+2026-11-09,133,Altres IRA,49
 2026-11-16,92,Faringoamigdalitis estreptocòccica,3
-2026-10-12,173,Altres IRA,67
 2026-11-30,11,Grip,7
 2026-10-26,219,Impetigen,2
 2026-10-19,133,Bronquiolitis,1
 2026-11-09,325,Faringoamigdalitis,58
+2026-12-07,128,Pneumònia,2
 2026-11-23,187,Grip,6
 2026-11-23,377,Impetigen,2
 2026-11-30,177,Impetigen,2
-2026-10-12,254,Altres IRA,77
 2026-11-09,127,Pneumònia,2
 2026-11-09,253,Faringoamigdalitis,13
 2026-11-30,146,Pneumònia,3
 2026-11-30,234,COVID-19,2
-2026-10-12,159,Faringoamigdalitis,2
 2026-11-16,343,COVID-19,2
 2026-11-16,231,Escarlatina,3
-2026-10-12,189,Altres IRA,121
 2026-10-26,351,Faringoamigdalitis,20
 2026-11-02,215,Faringoamigdalitis,15
-2026-10-12,143,COVID-19,4
+2026-12-07,215,Faringoamigdalitis,13
 2026-11-02,221,Grip,6
-2026-10-12,236,Faringoamigdalitis estreptocòccica,10
 2026-11-02,145,Faringoamigdalitis estreptocòccica,2
 2026-11-09,185,Altres IRA,34
 2026-10-19,167,Faringoamigdalitis estreptocòccica,5
 2026-10-26,92,COVID-19,2
 2026-11-02,128,Pneumònia,1
 2026-11-16,236,Bronquiolitis,4
+2026-12-07,258,Faringoamigdalitis estreptocòccica,3
 2026-11-30,325,Bronquiolitis,1
 2026-10-19,208,Grip,15
 2026-11-09,148,Bronquiolitis,3
 2026-11-23,90,Faringoamigdalitis estreptocòccica,5
 2026-11-30,215,Faringoamigdalitis estreptocòccica,11
 2026-11-09,215,COVID-19,1
+2026-12-07,231,Impetigen,4
 2026-11-02,172,Impetigen,8
 2026-10-19,90,Faringoamigdalitis estreptocòccica,1
 2026-11-23,171,Faringoamigdalitis estreptocòccica,28
@@ -1727,11 +1722,12 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,83,Impetigen,2
 2026-11-23,211,Faringoamigdalitis,15
 2026-10-26,377,Impetigen,2
+2026-12-07,98,Grip,8
+2026-12-07,185,Pneumònia,1
 2026-11-30,208,COVID-19,2
 2026-11-09,189,Faringoamigdalitis estreptocòccica,7
 2026-10-26,127,COVID-19,4
 2026-10-19,343,Faringoamigdalitis,3
-2026-10-12,237,Faringoamigdalitis,12
 2026-11-30,80,COVID-19,1
 2026-11-23,101,Altres IRA,73
 2026-10-26,126,Bronquiolitis,2
@@ -1745,7 +1741,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,167,Faringoamigdalitis estreptocòccica,5
 2026-11-09,125,Grip,28
 2026-11-02,124,Altres IRA,125
-2026-10-12,85,Faringoamigdalitis,45
 2026-10-19,343,COVID-19,2
 2026-10-19,8,Bronquiolitis,2
 2026-11-30,96,Faringoamigdalitis estreptocòccica,1
@@ -1753,10 +1748,9 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,101,Escarlatina,1
 2026-11-02,126,COVID-19,3
 2026-10-26,169,Grip,5
-2026-10-12,234,Pneumònia,2
+2026-12-07,350,COVID-19,2
 2026-10-19,254,Grip,3
 2026-10-26,148,Faringoamigdalitis estreptocòccica,14
-2026-10-12,347,Altres IRA,12
 2026-11-09,350,Altres IRA,109
 2026-11-02,103,COVID-19,3
 2026-11-16,233,Grip,9
@@ -1764,10 +1758,10 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,171,Grip,17
 2026-11-16,171,Faringoamigdalitis estreptocòccica,31
 2026-11-30,346,Grip,3
-2026-10-12,171,Altres IRA,139
 2026-11-30,219,Impetigen,7
 2026-11-16,5,Faringoamigdalitis,12
 2026-11-09,82,Grip,12
+2026-12-07,145,Altres IRA,111
 2026-10-19,233,Bronquiolitis,1
 2026-11-09,219,Altres IRA,69
 2026-11-23,199,Escarlatina,2
@@ -1777,9 +1771,12 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,125,COVID-19,3
 2026-10-19,189,Faringoamigdalitis,40
 2026-11-16,325,Impetigen,10
+2026-12-07,221,COVID-19,2
 2026-11-16,346,Impetigen,1
+2026-12-07,179,COVID-19,1
 2026-10-26,187,COVID-19,1
 2026-11-30,143,Altres IRA,179
+2026-12-07,199,Faringoamigdalitis estreptocòccica,22
 2026-11-09,258,Pneumònia,5
 2026-10-26,180,COVID-19,2
 2026-10-26,167,Impetigen,7
@@ -1792,33 +1789,30 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,215,Grip,7
 2026-11-30,171,Bronquiolitis,7
 2026-11-16,234,Bronquiolitis,1
-2026-10-12,350,Pneumònia,1
 2026-11-30,127,COVID-19,3
 2026-10-19,238,Bronquiolitis,2
 2026-11-23,145,COVID-19,3
 2026-11-09,15,COVID-19,1
 2026-11-30,267,Altres IRA,53
 2026-11-02,351,COVID-19,1
-2026-10-12,238,COVID-19,7
-2026-10-12,208,Impetigen,6
 2026-11-09,325,Impetigen,7
 2026-11-16,134,Altres IRA,53
 2026-10-26,233,Pneumònia,1
-2026-11-02,126,Grip,31
+2026-11-02,126,Grip,30
 2026-11-16,179,Faringoamigdalitis,3
 2026-11-16,208,Impetigen,9
 2026-11-02,15,Faringoamigdalitis,37
 2026-11-09,134,Grip,2
+2026-12-07,233,Faringoamigdalitis,18
+2026-12-07,93,COVID-19,1
 2026-11-23,5,Faringoamigdalitis,18
 2026-11-16,199,Impetigen,9
 2026-11-16,351,Faringoamigdalitis estreptocòccica,9
 2026-11-30,93,Faringoamigdalitis,30
 2026-11-23,346,Faringoamigdalitis estreptocòccica,2
 2026-11-30,85,Bronquiolitis,3
-2026-10-12,126,COVID-19,9
 2026-11-30,114,Impetigen,3
 2026-10-26,350,Faringoamigdalitis,18
-2026-10-12,100,Altres IRA,123
 2026-10-26,15,Escarlatina,2
 2026-11-16,253,Altres IRA,44
 2026-10-26,174,COVID-19,1
@@ -1830,41 +1824,36 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,258,Faringoamigdalitis,23
 2026-11-23,217,Faringoamigdalitis,1
 2026-10-26,325,COVID-19,3
-2026-10-12,179,COVID-19,1
 2026-11-09,171,COVID-19,3
-2026-10-12,8,Faringoamigdalitis estreptocòccica,9
 2026-11-23,144,Faringoamigdalitis,31
 2026-11-16,254,Pneumònia,1
-2026-10-12,237,Faringoamigdalitis estreptocòccica,4
 2026-11-23,343,Faringoamigdalitis estreptocòccica,3
 2026-11-16,179,Grip,6
 2026-10-26,83,COVID-19,1
-2026-10-12,103,Faringoamigdalitis estreptocòccica,9
 2026-10-26,330,Impetigen,4
-2026-10-12,124,Faringoamigdalitis,13
-2026-10-12,146,Faringoamigdalitis estreptocòccica,5
 2026-11-23,127,Faringoamigdalitis,11
-2026-10-12,84,Faringoamigdalitis,27
+2026-12-07,100,Faringoamigdalitis estreptocòccica,9
+2026-12-07,82,Pneumònia,3
 2026-11-30,350,Grip,14
 2026-11-23,159,Grip,9
-2026-10-12,233,COVID-19,6
+2026-12-07,145,Pneumònia,8
+2026-12-07,233,Altres IRA,98
 2026-11-23,200,Altres IRA,45
+2026-12-07,409,Grip,4
 2026-11-16,119,Grip,29
 2026-11-09,350,Pneumònia,2
 2026-11-30,125,Faringoamigdalitis estreptocòccica,8
 2026-11-30,142,Bronquiolitis,2
-2026-10-12,325,Pneumònia,5
 2026-11-23,114,Bronquiolitis,1
 2026-11-16,15,Altres IRA,145
-2026-10-12,143,Grip,24
 2026-10-19,100,Pneumònia,3
-2026-10-12,146,Faringoamigdalitis,15
+2026-12-07,237,Faringoamigdalitis,8
 2026-11-16,258,Faringoamigdalitis,31
 2026-11-16,128,Altres IRA,76
 2026-10-19,85,Impetigen,13
 2026-11-16,343,Impetigen,1
 2026-10-19,102,Grip,11
-2026-11-30,145,Altres IRA,116
+2026-11-30,145,Altres IRA,117
 2026-10-19,5,Grip,8
 2026-11-02,147,Altres IRA,78
 2026-11-16,336,Impetigen,3
@@ -1873,27 +1862,25 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,346,Faringoamigdalitis,1
 2026-11-30,159,Faringoamigdalitis estreptocòccica,3
 2026-10-19,101,Altres IRA,55
-2026-10-12,8,Faringoamigdalitis,15
 2026-10-19,144,Altres IRA,83
-2026-10-12,15,Pneumònia,2
 2026-11-30,8,Grip,14
 2026-11-16,173,Pneumònia,10
 2026-10-19,350,Bronquiolitis,1
 2026-11-23,267,Faringoamigdalitis estreptocòccica,9
-2026-10-12,119,Faringoamigdalitis,38
+2026-12-07,409,Altres IRA,37
 2026-11-16,185,Faringoamigdalitis,7
-2026-10-12,127,Grip,11
-2026-10-12,146,Altres IRA,92
 2026-10-26,185,Altres IRA,30
-2026-11-30,100,Altres IRA,174
+2026-11-30,100,Altres IRA,175
 2026-11-30,84,COVID-19,4
-2026-10-12,234,Faringoamigdalitis,31
+2026-12-07,169,Bronquiolitis,2
+2026-12-07,84,Impetigen,4
 2026-10-26,143,COVID-19,8
+2026-12-07,347,Grip,13
 2026-11-16,134,Faringoamigdalitis,11
 2026-11-30,11,Pneumònia,3
-2026-10-12,253,Pneumònia,3
-2026-10-12,82,Grip,9
-2026-11-16,84,Altres IRA,93
+2026-12-07,128,Altres IRA,73
+2026-11-16,84,Altres IRA,92
+2026-12-07,346,Faringoamigdalitis,1
 2026-11-16,187,Pneumònia,3
 2026-10-26,343,Pneumònia,2
 2026-11-16,330,Impetigen,2
@@ -1903,9 +1890,10 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,234,Faringoamigdalitis estreptocòccica,17
 2026-11-16,253,Impetigen,2
 2026-11-09,346,Faringoamigdalitis,4
+2026-12-07,212,Grip,6
 2026-11-02,114,Grip,6
+2026-12-07,177,Faringoamigdalitis,6
 2026-11-16,126,Faringoamigdalitis,35
-2026-10-12,102,Pneumònia,1
 2026-11-02,346,Faringoamigdalitis estreptocòccica,1
 2026-10-26,85,Faringoamigdalitis,34
 2026-10-19,101,Impetigen,3
@@ -1914,7 +1902,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,172,Altres IRA,118
 2026-11-30,90,Faringoamigdalitis,21
 2026-11-16,347,Altres IRA,20
-2026-10-12,347,Faringoamigdalitis,3
+2026-12-07,172,COVID-19,7
 2026-10-26,143,Faringoamigdalitis,23
 2026-10-26,325,Faringoamigdalitis estreptocòccica,16
 2026-11-23,85,COVID-19,4
@@ -1923,20 +1911,20 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,238,Impetigen,7
 2026-11-23,236,Escarlatina,1
 2026-11-30,172,Faringoamigdalitis,38
-2026-10-12,101,Bronquiolitis,1
+2026-12-07,82,Altres IRA,82
+2026-12-07,238,Faringoamigdalitis estreptocòccica,4
 2026-11-16,199,Altres IRA,204
 2026-10-19,100,Grip,19
 2026-11-23,128,COVID-19,1
 2026-11-30,7,Altres IRA,43
-2026-10-12,125,Impetigen,4
 2026-11-16,171,Bronquiolitis,2
 2026-10-19,134,Altres IRA,42
-2026-11-30,346,Altres IRA,13
+2026-11-30,346,Altres IRA,14
+2026-12-07,7,Altres IRA,52
 2026-10-19,103,Faringoamigdalitis estreptocòccica,7
 2026-11-30,128,Faringoamigdalitis,10
 2026-11-09,124,Faringoamigdalitis,18
 2026-11-30,173,Impetigen,4
-2026-10-12,127,Altres IRA,59
 2026-10-19,211,Grip,13
 2026-10-26,96,Altres IRA,29
 2026-11-16,259,Faringoamigdalitis,10
@@ -1949,11 +1937,11 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,172,Impetigen,9
 2026-10-19,238,COVID-19,1
 2026-11-16,258,Pneumònia,7
-2026-11-23,219,Altres IRA,72
-2026-10-12,377,Altres IRA,56
+2026-11-23,219,Altres IRA,73
 2026-11-16,217,Faringoamigdalitis,6
 2026-10-19,174,Grip,1
-2026-10-26,11,Altres IRA,42
+2026-10-26,11,Altres IRA,43
+2026-12-07,92,Faringoamigdalitis estreptocòccica,1
 2026-10-19,145,Grip,8
 2026-11-30,5,Escarlatina,1
 2026-10-26,126,COVID-19,5
@@ -1966,12 +1954,11 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,377,Faringoamigdalitis,11
 2026-11-23,128,Impetigen,1
 2026-11-30,212,Grip,3
-2026-11-30,100,Pneumònia,9
+2026-11-30,100,Pneumònia,10
 2026-10-19,145,Faringoamigdalitis,21
 2026-10-26,237,Faringoamigdalitis,9
 2026-10-19,219,Faringoamigdalitis estreptocòccica,6
 2026-11-30,7,Grip,34
-2026-10-12,254,Pneumònia,1
 2026-10-19,330,Faringoamigdalitis estreptocòccica,5
 2026-10-19,330,Bronquiolitis,1
 2026-11-23,180,Grip,2
@@ -1990,27 +1977,28 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,238,Faringoamigdalitis estreptocòccica,8
 2026-11-09,254,Impetigen,6
 2026-11-16,125,Faringoamigdalitis estreptocòccica,12
-2026-10-12,336,Faringoamigdalitis estreptocòccica,17
+2026-12-07,267,Bronquiolitis,1
 2026-10-26,215,Impetigen,5
 2026-10-19,351,Pneumònia,2
 2026-11-30,212,Impetigen,2
 2026-11-02,143,Faringoamigdalitis estreptocòccica,10
-2026-10-12,124,COVID-19,4
 2026-10-26,231,Grip,8
 2026-11-09,80,Faringoamigdalitis estreptocòccica,1
 2026-11-16,90,Impetigen,2
 2026-11-16,148,COVID-19,5
 2026-11-09,143,Pneumònia,6
+2026-12-07,125,Faringoamigdalitis,35
 2026-11-16,143,Grip,42
 2026-11-09,350,Impetigen,7
 2026-11-02,92,Faringoamigdalitis,10
 2026-11-09,102,Altres IRA,74
-2026-10-12,199,Grip,15
 2026-11-30,336,Faringoamigdalitis,16
 2026-10-26,221,Faringoamigdalitis estreptocòccica,9
+2026-12-07,325,Grip,25
 2026-11-23,7,Faringoamigdalitis estreptocòccica,1
 2026-11-30,259,Impetigen,1
 2026-11-09,93,COVID-19,1
+2026-12-07,173,Grip,21
 2026-11-09,5,Impetigen,2
 2026-11-16,124,Grip,18
 2026-11-09,177,Altres IRA,28
@@ -2018,9 +2006,11 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,254,Faringoamigdalitis estreptocòccica,9
 2026-11-09,114,COVID-19,2
 2026-11-02,93,Faringoamigdalitis estreptocòccica,3
+2026-12-07,377,Faringoamigdalitis estreptocòccica,6
 2026-11-02,82,Grip,7
 2026-11-02,119,Impetigen,4
 2026-11-09,330,Grip,10
+2026-12-07,167,COVID-19,1
 2026-10-26,92,Faringoamigdalitis,8
 2026-11-23,127,Impetigen,1
 2026-10-19,7,Faringoamigdalitis estreptocòccica,6
@@ -2028,34 +2018,29 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,179,Bronquiolitis,1
 2026-11-16,102,Bronquiolitis,1
 2026-11-02,82,Faringoamigdalitis estreptocòccica,6
-2026-10-12,124,Faringoamigdalitis estreptocòccica,6
 2026-11-16,93,Pneumònia,5
 2026-11-23,171,Impetigen,6
 2026-10-26,347,Pneumònia,1
+2026-12-07,15,COVID-19,3
 2026-10-26,172,Pneumònia,5
-2026-10-12,217,Altres IRA,23
-2026-10-12,82,Pneumònia,4
 2026-10-26,212,Faringoamigdalitis estreptocòccica,5
 2026-10-19,119,Impetigen,20
 2026-11-02,253,Faringoamigdalitis,8
 2026-10-26,377,Pneumònia,1
 2026-10-19,258,Bronquiolitis,1
-2026-10-12,185,Faringoamigdalitis,8
 2026-10-19,267,Pneumònia,2
 2026-10-19,172,Grip,8
 2026-11-16,80,Altres IRA,26
+2026-12-07,126,Escarlatina,2
 2026-11-09,189,Pneumònia,3
-2026-11-30,234,Faringoamigdalitis estreptocòccica,21
+2026-11-30,234,Faringoamigdalitis estreptocòccica,22
 2026-11-16,189,Impetigen,12
 2026-11-09,147,Grip,14
 2026-11-16,221,Bronquiolitis,2
-2026-10-12,83,Impetigen,6
 2026-11-30,377,Pneumònia,5
-2026-10-12,172,Faringoamigdalitis,37
 2026-11-23,128,Grip,14
 2026-11-30,102,Pneumònia,1
 2026-11-23,80,Altres IRA,29
-2026-10-12,180,COVID-19,8
 2026-11-09,238,Grip,7
 2026-11-30,90,Faringoamigdalitis estreptocòccica,9
 2026-11-02,267,Faringoamigdalitis,14
@@ -2063,17 +2048,20 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,147,Impetigen,3
 2026-11-30,93,COVID-19,1
 2026-11-23,143,Pneumònia,4
+2026-12-07,98,Faringoamigdalitis,5
 2026-11-02,146,Pneumònia,3
 2026-11-09,83,Faringoamigdalitis,5
 2026-11-30,231,Faringoamigdalitis,19
 2026-11-16,236,Impetigen,1
+2026-12-07,217,Pneumònia,1
 2026-11-09,125,Faringoamigdalitis estreptocòccica,12
 2026-11-02,7,Grip,4
 2026-11-23,199,Bronquiolitis,2
 2026-11-02,187,Escarlatina,1
 2026-10-26,325,Bronquiolitis,3
+2026-12-07,7,Pneumònia,2
 2026-10-26,172,Grip,13
-2026-10-12,236,Faringoamigdalitis,22
+2026-12-07,101,Impetigen,3
 2026-11-09,231,Impetigen,3
 2026-11-09,343,Altres IRA,21
 2026-11-23,15,Altres IRA,159
@@ -2085,6 +2073,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,102,COVID-19,6
 2026-11-16,409,Pneumònia,1
 2026-10-19,325,Impetigen,6
+2026-12-07,124,Altres IRA,115
 2026-11-02,100,Altres IRA,145
 2026-10-19,80,Faringoamigdalitis,5
 2026-11-02,187,COVID-19,4
@@ -2092,14 +2081,12 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,169,Pneumònia,1
 2026-11-09,346,Bronquiolitis,1
 2026-10-26,85,Faringoamigdalitis estreptocòccica,16
-2026-10-12,231,Pneumònia,2
 2026-10-19,88,COVID-19,1
 2026-11-16,147,Bronquiolitis,4
 2026-11-23,187,COVID-19,2
 2026-11-09,180,Faringoamigdalitis estreptocòccica,9
 2026-11-02,267,COVID-19,4
 2026-10-26,159,Faringoamigdalitis estreptocòccica,8
-2026-10-12,133,Faringoamigdalitis estreptocòccica,4
 2026-10-19,146,Impetigen,10
 2026-10-19,143,Faringoamigdalitis estreptocòccica,17
 2026-10-19,215,Bronquiolitis,1
@@ -2110,10 +2097,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,267,Grip,6
 2026-10-19,173,Pneumònia,4
 2026-11-02,128,Faringoamigdalitis,10
-2026-10-12,217,COVID-19,2
-2026-10-12,325,Bronquiolitis,3
 2026-10-19,253,Grip,3
-2026-10-12,172,Grip,6
 2026-10-19,148,Faringoamigdalitis estreptocòccica,6
 2026-10-19,347,Faringoamigdalitis,3
 2026-11-23,127,Bronquiolitis,1
@@ -2122,30 +2106,34 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,174,Faringoamigdalitis estreptocòccica,1
 2026-10-19,238,Faringoamigdalitis estreptocòccica,7
 2026-11-16,171,Escarlatina,1
+2026-12-07,174,Altres IRA,17
 2026-11-02,125,Faringoamigdalitis,30
-2026-10-12,134,Altres IRA,32
 2026-11-23,125,Altres IRA,147
 2026-11-30,98,Impetigen,3
 2026-11-09,199,COVID-19,3
 2026-10-19,127,Pneumònia,4
 2026-11-09,377,Escarlatina,1
 2026-10-19,148,Grip,6
+2026-12-07,219,Faringoamigdalitis,27
 2026-11-02,96,Altres IRA,30
 2026-10-26,172,Impetigen,9
-2026-10-12,88,Faringoamigdalitis estreptocòccica,6
 2026-11-30,133,Pneumònia,3
 2026-11-30,351,Pneumònia,3
 2026-10-19,174,Altres IRA,23
 2026-10-19,187,Faringoamigdalitis,18
 2026-11-30,200,COVID-19,1
 2026-11-09,172,Bronquiolitis,1
+2026-12-07,103,Escarlatina,1
 2026-11-30,15,Altres IRA,145
+2026-12-07,8,Pneumònia,1
 2026-10-26,114,Grip,3
+2026-12-07,351,Altres IRA,135
 2026-11-30,267,COVID-19,3
 2026-11-23,238,Faringoamigdalitis estreptocòccica,2
+2026-12-07,169,Faringoamigdalitis,5
 2026-11-16,254,Altres IRA,70
 2026-11-09,233,Impetigen,4
-2026-10-19,211,Altres IRA,49
+2026-10-19,211,Altres IRA,50
 2026-10-19,8,COVID-19,2
 2026-11-02,330,Faringoamigdalitis estreptocòccica,6
 2026-11-16,172,Faringoamigdalitis,31
@@ -2154,7 +2142,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,8,Impetigen,3
 2026-10-19,233,Faringoamigdalitis,18
 2026-10-19,377,Faringoamigdalitis,13
-2026-10-12,258,Bronquiolitis,2
 2026-11-16,253,Grip,4
 2026-10-26,185,Impetigen,1
 2026-11-16,180,Faringoamigdalitis,21
@@ -2165,19 +2152,20 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,347,Impetigen,3
 2026-11-09,119,Faringoamigdalitis,38
 2026-11-23,88,Impetigen,1
-2026-11-30,350,Altres IRA,136
+2026-11-30,350,Altres IRA,135
 2026-10-19,330,Altres IRA,80
 2026-11-02,5,Faringoamigdalitis,13
 2026-10-26,221,Faringoamigdalitis,16
 2026-11-16,85,Altres IRA,215
-2026-11-23,172,Faringoamigdalitis estreptocòccica,14
+2026-11-23,172,Faringoamigdalitis estreptocòccica,15
 2026-11-02,172,Bronquiolitis,2
+2026-12-07,15,Faringoamigdalitis estreptocòccica,16
 2026-11-30,258,Altres IRA,69
 2026-10-19,215,Impetigen,6
 2026-11-09,173,Grip,12
 2026-10-19,236,COVID-19,2
 2026-11-09,148,COVID-19,5
-2026-11-30,127,Altres IRA,80
+2026-11-30,127,Altres IRA,79
 2026-11-02,231,Faringoamigdalitis estreptocòccica,10
 2026-11-16,254,Bronquiolitis,1
 2026-11-09,82,COVID-19,4
@@ -2185,8 +2173,10 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,254,COVID-19,5
 2026-11-23,174,Altres IRA,23
 2026-11-16,350,Altres IRA,102
+2026-12-07,212,Faringoamigdalitis,15
 2026-10-26,346,Impetigen,2
-2026-11-30,211,Impetigen,5
+2026-12-07,189,Faringoamigdalitis estreptocòccica,19
+2026-11-30,211,Impetigen,4
 2026-11-16,221,Faringoamigdalitis estreptocòccica,11
 2026-10-19,124,COVID-19,2
 2026-11-23,142,Faringoamigdalitis,49
@@ -2200,20 +2190,17 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,179,Grip,4
 2026-10-26,325,Impetigen,10
 2026-11-09,143,Bronquiolitis,2
+2026-12-07,330,Impetigen,4
 2026-11-09,127,Bronquiolitis,1
 2026-11-16,128,Faringoamigdalitis estreptocòccica,3
 2026-11-30,126,Impetigen,4
 2026-11-23,325,Grip,31
 2026-10-26,346,Grip,1
-2026-10-12,259,Impetigen,4
-2026-10-12,254,Faringoamigdalitis estreptocòccica,8
+2026-12-07,83,Altres IRA,30
 2026-11-23,5,Pneumònia,2
-2026-10-12,133,COVID-19,1
 2026-11-23,8,Faringoamigdalitis estreptocòccica,7
-2026-10-12,90,COVID-19,2
 2026-11-02,142,Faringoamigdalitis estreptocòccica,13
 2026-11-23,82,Faringoamigdalitis,19
-2026-10-12,7,COVID-19,3
 2026-11-30,199,Pneumònia,4
 2026-11-16,103,Pneumònia,6
 2026-11-23,15,Impetigen,15
@@ -2221,7 +2208,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,93,Escarlatina,1
 2026-11-02,90,Faringoamigdalitis,14
 2026-11-23,199,COVID-19,3
-2026-10-12,377,Faringoamigdalitis,8
 2026-11-23,211,Grip,8
 2026-10-19,134,COVID-19,1
 2026-10-26,336,Faringoamigdalitis,16
@@ -2230,12 +2216,14 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,114,COVID-19,6
 2026-11-02,148,Bronquiolitis,1
 2026-11-23,88,Pneumònia,1
+2026-12-07,127,Faringoamigdalitis,12
 2026-10-19,143,Altres IRA,169
 2026-11-09,114,Altres IRA,71
 2026-11-30,238,Altres IRA,71
 2026-11-23,96,Altres IRA,23
 2026-11-23,233,Faringoamigdalitis,21
-2026-10-12,330,Impetigen,4
+2026-12-07,217,Impetigen,1
+2026-12-07,98,Pneumònia,1
 2026-11-23,238,Pneumònia,2
 2026-11-09,171,Pneumònia,4
 2026-10-19,15,Grip,4
@@ -2243,27 +2231,32 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,11,Faringoamigdalitis,20
 2026-11-23,254,Grip,6
 2026-11-23,234,Escarlatina,2
+2026-12-07,177,Bronquiolitis,1
+2026-12-07,217,Grip,2
 2026-10-26,88,Faringoamigdalitis,8
-2026-10-12,11,COVID-19,1
-2026-10-12,233,Bronquiolitis,1
 2026-11-02,350,Pneumònia,4
 2026-11-09,189,Faringoamigdalitis,24
+2026-12-07,114,Faringoamigdalitis estreptocòccica,6
+2026-12-07,82,COVID-19,1
+2026-12-07,185,Faringoamigdalitis,5
 2026-11-09,11,COVID-19,4
 2026-11-30,134,Faringoamigdalitis estreptocòccica,6
 2026-11-09,267,Pneumònia,5
-2026-10-12,128,Impetigen,3
 2026-10-26,336,COVID-19,4
+2026-12-07,325,Faringoamigdalitis,32
 2026-11-16,85,Impetigen,5
 2026-11-16,126,Pneumònia,6
 2026-10-26,267,Grip,7
 2026-11-02,409,Escarlatina,1
 2026-10-19,231,Pneumònia,1
+2026-12-07,147,Altres IRA,74
 2026-10-19,325,Escarlatina,1
 2026-11-16,102,Faringoamigdalitis estreptocòccica,8
-2026-10-12,171,Pneumònia,7
+2026-12-07,211,Altres IRA,68
 2026-11-02,84,Faringoamigdalitis estreptocòccica,15
 2026-11-30,377,Grip,6
-2026-11-09,84,Altres IRA,94
+2026-11-09,84,Altres IRA,95
+2026-12-07,119,Altres IRA,225
 2026-11-23,189,Pneumònia,8
 2026-11-09,200,Bronquiolitis,2
 2026-11-30,199,Faringoamigdalitis estreptocòccica,27
@@ -2283,11 +2276,11 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,173,Altres IRA,102
 2026-11-16,180,Impetigen,2
 2026-10-26,119,COVID-19,7
-2026-10-12,350,Grip,10
 2026-11-09,103,Pneumònia,1
 2026-11-16,377,Pneumònia,4
 2026-10-19,237,Impetigen,3
 2026-11-02,127,Bronquiolitis,1
+2026-12-07,103,Faringoamigdalitis,33
 2026-10-19,254,Altres IRA,87
 2026-11-02,200,Bronquiolitis,2
 2026-11-23,93,Grip,12
@@ -2304,12 +2297,9 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,173,Faringoamigdalitis,24
 2026-11-09,142,Faringoamigdalitis estreptocòccica,14
 2026-11-02,231,COVID-19,1
-2026-10-12,238,Faringoamigdalitis estreptocòccica,6
-2026-10-12,325,Faringoamigdalitis estreptocòccica,24
 2026-10-26,96,Impetigen,3
 2026-11-02,84,Pneumònia,3
 2026-11-02,254,Grip,2
-2026-10-12,147,COVID-19,4
 2026-11-16,125,Pneumònia,8
 2026-11-16,336,Faringoamigdalitis,27
 2026-11-02,236,Faringoamigdalitis,28
@@ -2323,11 +2313,8 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,5,COVID-19,2
 2026-11-02,237,Impetigen,3
 2026-11-02,92,Faringoamigdalitis estreptocòccica,6
-2026-10-12,144,Pneumònia,1
 2026-11-02,134,Altres IRA,53
-2026-10-12,351,Escarlatina,1
 2026-10-26,231,Pneumònia,4
-2026-10-12,100,Pneumònia,4
 2026-10-26,101,Faringoamigdalitis estreptocòccica,2
 2026-11-16,189,COVID-19,2
 2026-11-16,127,Faringoamigdalitis estreptocòccica,7
@@ -2338,50 +2325,53 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,98,Faringoamigdalitis,9
 2026-11-23,169,Grip,4
 2026-10-19,185,Impetigen,1
-2026-10-12,128,Altres IRA,70
 2026-11-02,11,Grip,6
 2026-11-09,102,Pneumònia,2
 2026-11-30,145,COVID-19,2
+2026-12-07,98,Altres IRA,56
 2026-11-02,114,COVID-19,2
 2026-11-23,128,Faringoamigdalitis,10
+2026-12-07,148,Grip,14
 2026-10-19,101,Escarlatina,1
 2026-11-30,114,Altres IRA,81
-2026-10-26,145,Altres IRA,118
+2026-12-07,171,Altres IRA,196
+2026-10-26,145,Altres IRA,117
 2026-10-26,144,Altres IRA,85
 2026-11-23,180,Faringoamigdalitis,6
 2026-11-30,124,COVID-19,2
-2026-10-12,215,Pneumònia,1
+2026-12-07,253,Faringoamigdalitis,11
 2026-10-26,93,Faringoamigdalitis,14
 2026-10-19,84,Grip,2
+2026-12-07,377,Faringoamigdalitis,15
 2026-11-09,93,Faringoamigdalitis estreptocòccica,4
-2026-10-12,82,Bronquiolitis,2
 2026-11-02,212,Faringoamigdalitis,5
 2026-11-16,85,Grip,40
 2026-11-30,258,Grip,7
+2026-12-07,171,Pneumònia,7
 2026-11-02,15,Bronquiolitis,2
 2026-10-26,259,Pneumònia,5
 2026-11-02,15,Impetigen,13
 2026-10-19,409,Faringoamigdalitis,10
 2026-11-09,102,Grip,8
 2026-11-09,83,Bronquiolitis,2
+2026-12-07,219,Faringoamigdalitis estreptocòccica,7
 2026-11-02,179,Faringoamigdalitis,5
 2026-11-02,187,Faringoamigdalitis,11
 2026-10-19,98,Altres IRA,70
+2026-12-07,233,Pneumònia,5
 2026-10-19,126,Altres IRA,132
 2026-11-30,144,Pneumònia,3
 2026-11-30,5,Faringoamigdalitis,14
+2026-12-07,347,Impetigen,1
 2026-10-19,200,Pneumònia,1
 2026-10-26,259,Altres IRA,50
 2026-11-16,143,Faringoamigdalitis estreptocòccica,12
-2026-10-12,231,Grip,7
 2026-11-23,101,Faringoamigdalitis estreptocòccica,4
-2026-10-12,267,Grip,4
 2026-11-23,231,Faringoamigdalitis estreptocòccica,9
 2026-10-19,211,Impetigen,1
 2026-11-23,101,Grip,5
 2026-11-16,171,Altres IRA,159
 2026-10-26,347,Faringoamigdalitis estreptocòccica,5
-2026-10-12,167,Grip,2
 2026-10-26,102,Grip,11
 2026-11-09,119,Faringoamigdalitis estreptocòccica,15
 2026-10-19,130,Altres IRA,12
@@ -2389,8 +2379,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,102,Faringoamigdalitis,12
 2026-11-09,159,Pneumònia,2
 2026-11-02,347,Altres IRA,26
-2026-10-12,217,Grip,2
-2026-10-12,199,Pneumònia,5
 2026-10-19,142,Impetigen,5
 2026-11-30,147,Grip,17
 2026-10-19,96,Grip,1
@@ -2400,42 +2388,40 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,211,Pneumònia,3
 2026-10-19,330,Pneumònia,2
 2026-11-02,134,Grip,4
-2026-10-12,208,Faringoamigdalitis,26
-2026-10-12,377,Grip,3
 2026-10-26,7,Grip,7
-2026-10-12,187,Impetigen,3
+2026-12-07,144,Grip,27
+2026-12-07,130,Impetigen,1
 2026-10-26,128,Grip,7
 2026-11-09,199,Pneumònia,6
 2026-11-16,351,Impetigen,6
 2026-10-19,103,Faringoamigdalitis,23
-2026-10-12,148,Bronquiolitis,2
 2026-11-09,212,Altres IRA,40
 2026-11-23,133,Altres IRA,36
 2026-11-02,350,COVID-19,5
 2026-10-26,351,Pneumònia,4
 2026-11-23,90,Pneumònia,2
-2026-10-12,171,Bronquiolitis,4
+2026-12-07,93,Bronquiolitis,5
 2026-11-23,238,Grip,6
 2026-11-30,199,Impetigen,13
-2026-10-12,93,Faringoamigdalitis estreptocòccica,6
 2026-10-19,325,Altres IRA,207
 2026-11-16,173,Impetigen,3
 2026-11-23,124,COVID-19,2
 2026-11-23,200,Faringoamigdalitis estreptocòccica,5
 2026-11-02,221,Faringoamigdalitis,20
 2026-11-02,90,COVID-19,3
-2026-10-12,212,Faringoamigdalitis,4
 2026-11-02,211,Bronquiolitis,1
-2026-11-30,82,Faringoamigdalitis,20
+2026-11-30,82,Faringoamigdalitis,21
 2026-11-23,167,Faringoamigdalitis,12
 2026-10-19,258,Escarlatina,1
 2026-10-19,11,Altres IRA,46
 2026-11-02,259,Impetigen,2
+2026-12-07,211,COVID-19,2
 2026-11-30,185,COVID-19,1
 2026-11-23,96,Faringoamigdalitis,5
+2026-12-07,325,Faringoamigdalitis estreptocòccica,13
+2026-12-07,347,Altres IRA,15
 2026-11-16,169,Pneumònia,1
-2026-10-12,126,Altres IRA,123
-2026-10-12,221,Faringoamigdalitis estreptocòccica,8
+2026-12-07,90,Altres IRA,86
 2026-11-30,133,Grip,8
 2026-11-09,219,Pneumònia,2
 2026-10-26,185,Faringoamigdalitis estreptocòccica,2
@@ -2443,11 +2429,10 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,124,Faringoamigdalitis,10
 2026-11-02,169,COVID-19,2
 2026-11-23,238,Impetigen,7
-2026-11-30,80,Grip,2
 2026-11-23,259,Impetigen,1
+2026-11-30,80,Grip,3
 2026-11-02,351,Faringoamigdalitis,19
 2026-11-02,237,Altres IRA,45
-2026-10-12,267,Faringoamigdalitis estreptocòccica,6
 2026-11-02,148,Altres IRA,101
 2026-11-23,173,Faringoamigdalitis estreptocòccica,8
 2026-10-19,84,COVID-19,1
@@ -2457,44 +2442,50 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,259,Pneumònia,4
 2026-11-09,215,Impetigen,5
 2026-11-02,343,Faringoamigdalitis,6
+2026-12-07,330,Altres IRA,73
 2026-10-26,409,Altres IRA,52
 2026-11-30,267,Faringoamigdalitis,22
 2026-10-26,142,COVID-19,3
 2026-10-26,173,COVID-19,8
 2026-11-02,100,Pneumònia,4
+2026-12-07,134,Faringoamigdalitis,8
 2026-11-23,85,Altres IRA,241
 2026-10-26,126,Pneumònia,5
 2026-11-02,325,Bronquiolitis,1
-2026-10-12,180,Faringoamigdalitis estreptocòccica,1
 2026-10-26,208,Impetigen,7
+2026-12-07,346,Altres IRA,17
+2026-12-07,343,Pneumònia,3
 2026-11-30,101,Faringoamigdalitis estreptocòccica,9
 2026-10-19,7,Altres IRA,32
+2026-12-07,147,COVID-19,1
 2026-11-09,148,Faringoamigdalitis,17
 2026-11-16,125,COVID-19,1
 2026-11-23,100,COVID-19,2
 2026-11-02,11,Faringoamigdalitis,16
-2026-10-12,215,Faringoamigdalitis,16
-2026-10-12,114,Altres IRA,63
+2026-12-07,7,Faringoamigdalitis estreptocòccica,2
 2026-11-09,258,COVID-19,1
 2026-11-30,234,Impetigen,8
 2026-11-02,103,Pneumònia,2
 2026-10-19,377,Pneumònia,3
+2026-12-07,171,Faringoamigdalitis estreptocòccica,24
 2026-11-02,101,Impetigen,8
-2026-10-12,234,Altres IRA,107
 2026-11-30,173,Escarlatina,1
 2026-11-30,177,COVID-19,2
 2026-11-09,92,Faringoamigdalitis,7
 2026-11-02,231,Grip,9
-2026-11-23,124,Altres IRA,93
+2026-11-23,124,Altres IRA,94
 2026-10-26,351,COVID-19,2
+2026-12-07,88,Grip,5
 2026-11-09,208,Grip,10
 2026-11-23,234,Altres IRA,105
+2026-12-07,147,Faringoamigdalitis,19
 2026-11-16,325,Pneumònia,2
 2026-11-23,84,Faringoamigdalitis,27
 2026-11-23,377,Pneumònia,7
 2026-11-30,173,Grip,23
-2026-10-12,128,Faringoamigdalitis,12
+2026-12-07,100,Grip,21
 2026-11-23,350,Faringoamigdalitis estreptocòccica,13
+2026-12-07,346,Faringoamigdalitis estreptocòccica,1
 2026-11-02,231,Bronquiolitis,2
 2026-11-02,259,Grip,10
 2026-10-26,237,Bronquiolitis,1
@@ -2508,6 +2499,8 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,114,Bronquiolitis,1
 2026-11-16,83,Impetigen,5
 2026-11-30,325,Grip,31
+2026-12-07,11,COVID-19,1
+2026-12-07,234,Faringoamigdalitis estreptocòccica,19
 2026-10-19,85,Altres IRA,189
 2026-11-23,180,Bronquiolitis,1
 2026-11-23,126,COVID-19,2
@@ -2516,15 +2509,20 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,143,Bronquiolitis,2
 2026-11-02,185,Impetigen,3
 2026-11-16,90,COVID-19,1
+2026-12-07,11,Impetigen,1
+2026-12-07,351,Bronquiolitis,1
+2026-12-07,169,Pneumònia,3
 2026-10-19,147,Grip,5
 2026-11-23,238,Escarlatina,1
 2026-11-23,128,Pneumònia,2
 2026-11-30,128,Faringoamigdalitis estreptocòccica,6
 2026-11-02,185,Faringoamigdalitis estreptocòccica,1
+2026-12-07,180,Grip,4
 2026-11-16,233,Altres IRA,91
 2026-11-02,148,COVID-19,7
 2026-11-23,7,Grip,7
 2026-11-30,234,Bronquiolitis,1
+2026-12-07,236,Bronquiolitis,2
 2026-11-02,119,Bronquiolitis,2
 2026-11-16,267,COVID-19,6
 2026-11-16,343,Pneumònia,3
@@ -2532,24 +2530,19 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,80,Grip,3
 2026-11-23,173,Escarlatina,1
 2026-10-19,253,Altres IRA,54
-2026-10-12,179,Pneumònia,1
 2026-11-30,236,Altres IRA,118
 2026-11-09,351,Faringoamigdalitis,13
 2026-11-23,221,Faringoamigdalitis estreptocòccica,9
 2026-11-09,93,Faringoamigdalitis,15
-2026-10-12,134,Impetigen,1
 2026-11-30,231,Faringoamigdalitis estreptocòccica,8
-2026-10-12,124,Bronquiolitis,1
 2026-11-23,127,Faringoamigdalitis estreptocòccica,8
-2026-10-12,237,Bronquiolitis,1
 2026-11-09,200,Faringoamigdalitis estreptocòccica,4
 2026-10-19,98,Faringoamigdalitis estreptocòccica,3
-2026-10-12,325,Faringoamigdalitis,43
 2026-10-19,143,Faringoamigdalitis,44
-2026-10-12,217,Pneumònia,1
 2026-11-09,124,Escarlatina,1
 2026-11-23,82,Altres IRA,79
 2026-10-19,146,Grip,8
+2026-12-07,336,COVID-19,2
 2026-11-16,90,Faringoamigdalitis,13
 2026-11-16,142,Grip,20
 2026-11-30,221,Impetigen,2
@@ -2557,18 +2550,25 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,142,Faringoamigdalitis,46
 2026-10-19,125,Grip,23
 2026-11-16,234,Altres IRA,97
-2026-10-12,177,Altres IRA,39
 2026-11-23,231,Faringoamigdalitis,14
+2026-12-07,254,COVID-19,1
 2026-11-09,98,Impetigen,1
+2026-12-07,85,Impetigen,6
 2026-10-26,100,Altres IRA,122
+2026-12-07,126,COVID-19,2
+2026-12-07,219,COVID-19,2
+2026-12-07,259,Bronquiolitis,2
 2026-11-16,350,Faringoamigdalitis,21
 2026-11-02,147,COVID-19,10
 2026-11-02,7,Pneumònia,1
 2026-11-16,7,Faringoamigdalitis estreptocòccica,1
+2026-12-07,171,Grip,37
 2026-11-09,173,COVID-19,6
 2026-10-26,83,Faringoamigdalitis,4
+2026-12-07,236,COVID-19,1
 2026-11-09,93,Impetigen,4
 2026-11-23,15,Faringoamigdalitis,46
+2026-12-07,127,Pneumònia,5
 2026-10-26,90,COVID-19,2
 2026-11-09,125,Pneumònia,6
 2026-11-09,237,Impetigen,2
@@ -2576,12 +2576,11 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,208,Pneumònia,2
 2026-10-26,351,Escarlatina,1
 2026-10-26,126,Impetigen,9
-2026-10-12,253,Bronquiolitis,1
 2026-10-19,83,Altres IRA,27
 2026-11-30,187,Grip,5
-2026-11-30,130,Altres IRA,25
+2026-11-30,130,Altres IRA,24
 2026-10-26,377,Altres IRA,36
-2026-10-12,84,Grip,2
+2026-12-07,233,Grip,11
 2026-11-02,325,Faringoamigdalitis,44
 2026-11-30,347,Faringoamigdalitis,8
 2026-11-09,125,Faringoamigdalitis,22
@@ -2589,7 +2588,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,169,Pneumònia,3
 2026-11-09,185,Impetigen,2
 2026-11-02,185,COVID-19,1
-2026-10-12,114,Pneumònia,1
+2026-12-07,145,Faringoamigdalitis estreptocòccica,14
 2026-11-30,15,Faringoamigdalitis,32
 2026-10-19,127,Impetigen,2
 2026-11-02,325,Grip,31
@@ -2618,26 +2617,26 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,267,Pneumònia,5
 2026-10-19,145,Faringoamigdalitis estreptocòccica,5
 2026-10-19,180,Faringoamigdalitis estreptocòccica,3
-2026-10-12,221,Faringoamigdalitis,22
+2026-12-07,143,Grip,41
 2026-11-23,102,Faringoamigdalitis estreptocòccica,6
-2026-10-12,142,COVID-19,5
-2026-10-12,330,Altres IRA,77
 2026-11-30,144,Altres IRA,115
 2026-11-30,171,Faringoamigdalitis,50
+2026-12-07,189,Pneumònia,10
 2026-10-26,189,COVID-19,2
 2026-10-26,145,Faringoamigdalitis,16
 2026-11-30,142,Escarlatina,3
 2026-11-16,119,Altres IRA,243
-2026-10-12,146,Bronquiolitis,3
 2026-10-26,177,Altres IRA,53
-2026-10-12,258,Impetigen,7
 2026-11-02,234,Grip,29
 2026-11-02,83,Pneumònia,3
+2026-12-07,96,Altres IRA,23
 2026-11-16,347,Bronquiolitis,1
 2026-11-02,90,Impetigen,3
 2026-11-23,187,Impetigen,5
+2026-12-07,330,Faringoamigdalitis,19
 2026-11-30,114,Grip,11
 2026-11-23,134,Faringoamigdalitis,6
+2026-12-07,133,Altres IRA,62
 2026-11-16,114,Pneumònia,3
 2026-10-26,221,Bronquiolitis,2
 2026-11-16,96,Pneumònia,1
@@ -2648,10 +2647,13 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,346,Altres IRA,17
 2026-11-09,167,Faringoamigdalitis,15
 2026-11-09,119,Pneumònia,4
+2026-12-07,180,Pneumònia,3
 2026-11-23,134,Impetigen,1
 2026-11-09,173,Faringoamigdalitis estreptocòccica,15
 2026-10-26,90,Grip,7
+2026-12-07,199,Pneumònia,10
 2026-10-19,208,Faringoamigdalitis estreptocòccica,18
+2026-12-07,208,Pneumònia,5
 2026-10-19,96,Bronquiolitis,2
 2026-11-23,267,Pneumònia,1
 2026-10-19,128,Faringoamigdalitis,16
@@ -2659,41 +2661,37 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,103,COVID-19,4
 2026-11-23,346,Impetigen,1
 2026-11-09,336,Faringoamigdalitis estreptocòccica,5
-2026-10-12,238,Faringoamigdalitis,15
-2026-10-12,125,Faringoamigdalitis,25
 2026-11-23,172,Impetigen,9
 2026-11-23,148,Impetigen,9
 2026-11-23,8,Impetigen,3
 2026-11-16,82,Altres IRA,94
 2026-10-26,100,Faringoamigdalitis estreptocòccica,10
-2026-10-12,267,Altres IRA,37
+2026-12-07,134,Impetigen,2
 2026-10-26,173,Faringoamigdalitis,25
 2026-11-02,219,Grip,14
+2026-12-07,128,COVID-19,2
 2026-10-26,83,Pneumònia,2
 2026-11-30,159,Grip,11
 2026-11-23,258,Faringoamigdalitis,18
 2026-11-30,267,Bronquiolitis,1
 2026-11-23,254,Pneumònia,8
+2026-12-07,199,Escarlatina,6
 2026-11-23,128,Faringoamigdalitis estreptocòccica,2
 2026-10-26,336,Faringoamigdalitis estreptocòccica,5
 2026-10-26,127,Grip,13
-2026-10-12,98,COVID-19,5
+2026-12-07,351,Pneumònia,3
 2026-11-09,146,Altres IRA,96
+2026-12-07,100,Altres IRA,166
 2026-11-16,119,Bronquiolitis,2
 2026-11-23,142,Escarlatina,2
-2026-10-12,236,Pneumònia,6
+2026-12-07,208,Faringoamigdalitis,26
 2026-10-26,350,Impetigen,2
 2026-11-23,234,COVID-19,4
-2026-10-12,231,Altres IRA,59
 2026-11-02,180,Faringoamigdalitis,8
-2026-10-12,15,Faringoamigdalitis estreptocòccica,10
-2026-10-12,102,Faringoamigdalitis,14
 2026-10-26,82,Bronquiolitis,1
 2026-11-16,119,Impetigen,13
 2026-11-16,146,Faringoamigdalitis,19
-2026-10-12,145,Altres IRA,105
 2026-11-02,177,Impetigen,1
-2026-10-12,199,Escarlatina,1
 2026-11-02,100,Grip,26
 2026-10-19,231,COVID-19,4
 2026-11-09,208,Pneumònia,3
@@ -2701,7 +2699,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,130,Grip,1
 2026-11-09,15,Faringoamigdalitis,49
 2026-11-16,159,Altres IRA,68
-2026-10-12,189,Pneumònia,6
 2026-11-30,347,Altres IRA,34
 2026-10-19,172,COVID-19,5
 2026-10-19,119,Altres IRA,213
@@ -2709,22 +2706,20 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,185,Escarlatina,1
 2026-10-26,200,Escarlatina,1
 2026-11-16,98,COVID-19,2
-2026-10-12,179,Grip,2
+2026-12-07,172,Grip,18
 2026-10-19,11,Pneumònia,2
 2026-11-09,145,Impetigen,4
+2026-12-07,8,Impetigen,2
 2026-10-26,98,Altres IRA,75
 2026-11-23,208,Faringoamigdalitis estreptocòccica,17
 2026-11-09,11,Pneumònia,3
-2026-10-12,189,Grip,18
 2026-10-26,350,Altres IRA,124
-2026-10-12,172,Faringoamigdalitis estreptocòccica,17
 2026-10-19,347,Faringoamigdalitis estreptocòccica,2
-2026-10-12,377,Pneumònia,1
 2026-11-02,254,Altres IRA,80
+2026-12-07,126,Impetigen,5
 2026-11-30,167,Pneumònia,2
 2026-11-16,142,Bronquiolitis,3
 2026-11-30,119,Faringoamigdalitis estreptocòccica,24
-2026-10-12,124,Escarlatina,2
 2026-11-23,189,Faringoamigdalitis,34
 2026-11-02,199,Grip,52
 2026-10-26,171,COVID-19,2
@@ -2733,13 +2728,11 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,103,Altres IRA,79
 2026-11-23,174,Faringoamigdalitis estreptocòccica,7
 2026-10-19,258,COVID-19,1
-2026-10-12,180,Impetigen,1
 2026-10-19,221,Altres IRA,95
 2026-11-09,325,Grip,35
 2026-10-26,84,Grip,2
 2026-11-02,169,Faringoamigdalitis estreptocòccica,1
 2026-10-19,90,Grip,7
-2026-10-12,130,Faringoamigdalitis,4
 2026-11-09,15,Bronquiolitis,1
 2026-11-02,98,Grip,3
 2026-10-26,146,Bronquiolitis,2
@@ -2750,7 +2743,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,93,Altres IRA,144
 2026-11-02,15,Altres IRA,138
 2026-11-02,325,COVID-19,4
-2026-10-12,208,COVID-19,9
+2026-12-07,148,Pneumònia,6
 2026-10-26,350,Bronquiolitis,1
 2026-11-23,146,Pneumònia,2
 2026-11-16,172,Impetigen,5
@@ -2758,16 +2751,17 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,208,Grip,12
 2026-11-30,7,Faringoamigdalitis estreptocòccica,2
 2026-11-16,146,Altres IRA,88
+2026-12-07,144,Faringoamigdalitis,19
 2026-10-26,409,COVID-19,1
 2026-10-19,96,Faringoamigdalitis estreptocòccica,6
-2026-10-26,90,Altres IRA,100
+2026-10-26,90,Altres IRA,99
 2026-11-30,409,Faringoamigdalitis,11
 2026-11-02,130,Faringoamigdalitis estreptocòccica,1
 2026-11-23,98,Faringoamigdalitis,12
 2026-11-09,98,Grip,2
-2026-10-12,409,Impetigen,5
 2026-11-30,200,Grip,9
 2026-11-23,171,Grip,18
+2026-12-07,85,Altres IRA,243
 2026-11-16,92,COVID-19,2
 2026-11-30,253,Impetigen,2
 2026-11-09,102,Impetigen,3
@@ -2784,16 +2778,15 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,233,Grip,9
 2026-11-16,133,Grip,2
 2026-11-23,267,Impetigen,2
+2026-12-07,82,Faringoamigdalitis,30
 2026-10-19,199,Faringoamigdalitis estreptocòccica,22
 2026-11-02,143,Pneumònia,3
-2026-10-12,114,Faringoamigdalitis estreptocòccica,7
 2026-10-26,126,Altres IRA,117
 2026-11-23,133,COVID-19,1
 2026-10-26,15,Altres IRA,125
-2026-10-12,219,Faringoamigdalitis estreptocòccica,5
 2026-10-19,237,Bronquiolitis,2
 2026-11-16,11,Impetigen,1
-2026-11-09,119,Altres IRA,243
+2026-11-09,119,Altres IRA,244
 2026-11-02,233,Impetigen,3
 2026-10-26,173,Impetigen,10
 2026-11-02,101,Faringoamigdalitis estreptocòccica,1
@@ -2802,19 +2795,19 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,98,Faringoamigdalitis,8
 2026-11-09,93,Bronquiolitis,3
 2026-11-09,189,Altres IRA,128
-2026-10-12,173,Grip,10
 2026-11-23,147,Altres IRA,70
 2026-11-09,325,Altres IRA,214
+2026-12-07,169,Faringoamigdalitis estreptocòccica,1
 2026-11-30,180,Pneumònia,3
 2026-11-09,208,Faringoamigdalitis,29
 2026-11-16,325,Grip,24
 2026-11-23,212,Altres IRA,32
-2026-10-12,336,COVID-19,6
 2026-11-23,127,Escarlatina,1
-2026-11-16,351,COVID-19,4
+2026-11-16,351,COVID-19,5
 2026-11-02,189,Grip,15
 2026-11-23,125,Grip,29
 2026-11-09,169,Altres IRA,23
+2026-12-07,336,Grip,15
 2026-11-30,96,Faringoamigdalitis,4
 2026-11-09,124,Faringoamigdalitis estreptocòccica,7
 2026-10-26,145,Escarlatina,1
@@ -2826,16 +2819,19 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,171,Altres IRA,218
 2026-10-19,180,Faringoamigdalitis,3
 2026-11-16,267,Escarlatina,1
+2026-12-07,167,Pneumònia,2
 2026-11-09,80,Pneumònia,2
 2026-10-19,174,Impetigen,3
 2026-11-02,102,Faringoamigdalitis estreptocòccica,3
 2026-11-09,330,COVID-19,2
 2026-11-09,146,Bronquiolitis,2
 2026-10-26,124,Faringoamigdalitis,8
+2026-12-07,173,COVID-19,5
 2026-11-23,343,Altres IRA,31
+2026-12-07,101,Grip,13
 2026-11-16,15,Bronquiolitis,2
-2026-10-12,146,Escarlatina,2
 2026-11-16,180,Altres IRA,24
+2026-12-07,159,Faringoamigdalitis estreptocòccica,5
 2026-11-30,212,COVID-19,1
 2026-11-23,145,Faringoamigdalitis estreptocòccica,14
 2026-11-16,172,COVID-19,2
@@ -2844,21 +2840,19 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,148,Pneumònia,4
 2026-11-30,259,Faringoamigdalitis estreptocòccica,3
 2026-10-19,172,Pneumònia,2
-2026-10-12,127,Faringoamigdalitis,13
 2026-11-16,146,Impetigen,3
+2026-12-07,8,Grip,20
 2026-10-19,83,Grip,5
 2026-11-23,82,COVID-19,1
 2026-10-26,179,Faringoamigdalitis,2
-2026-10-12,90,Faringoamigdalitis,11
+2026-12-07,177,COVID-19,1
 2026-10-19,114,COVID-19,2
 2026-11-30,187,Pneumònia,2
-2026-10-12,350,COVID-19,7
 2026-11-30,144,Bronquiolitis,1
 2026-11-09,5,Grip,5
 2026-11-23,124,Pneumònia,4
 2026-10-26,343,Altres IRA,17
 2026-11-30,330,Faringoamigdalitis,11
-2026-10-12,103,Faringoamigdalitis,31
 2026-11-30,180,Impetigen,1
 2026-10-26,146,COVID-19,3
 2026-11-09,88,Altres IRA,28
@@ -2869,41 +2863,46 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,234,Faringoamigdalitis,41
 2026-11-09,325,Bronquiolitis,4
 2026-11-23,8,Faringoamigdalitis,8
+2026-12-07,346,Bronquiolitis,2
 2026-11-30,189,Bronquiolitis,1
 2026-11-09,215,Faringoamigdalitis,14
 2026-11-23,126,Pneumònia,1
 2026-11-30,5,Grip,18
+2026-12-07,90,Grip,10
 2026-10-26,179,Pneumònia,1
-2026-10-12,134,Grip,4
+2026-12-07,148,Faringoamigdalitis,26
+2026-12-07,84,COVID-19,2
 2026-10-26,253,Faringoamigdalitis,9
-2026-10-12,133,Pneumònia,3
 2026-11-16,377,Faringoamigdalitis,11
-2026-10-26,234,Faringoamigdalitis,35
+2026-10-26,234,Faringoamigdalitis,34
 2026-11-16,336,Altres IRA,99
 2026-11-02,254,Impetigen,3
 2026-11-16,211,Altres IRA,50
 2026-10-26,185,Faringoamigdalitis,7
 2026-10-19,172,Faringoamigdalitis estreptocòccica,6
+2026-12-07,212,Impetigen,2
 2026-11-09,237,Faringoamigdalitis estreptocòccica,1
 2026-11-09,351,Grip,15
 2026-11-02,145,Faringoamigdalitis,23
 2026-11-09,15,Grip,3
 2026-10-26,199,Impetigen,6
+2026-12-07,144,Pneumònia,1
 2026-11-23,84,Pneumònia,6
 2026-11-09,254,Faringoamigdalitis,29
 2026-11-30,217,Altres IRA,26
-2026-10-12,409,Altres IRA,34
 2026-11-02,127,Faringoamigdalitis,15
 2026-11-16,144,Pneumònia,4
 2026-10-26,11,Faringoamigdalitis,15
+2026-12-07,92,Faringoamigdalitis,1
+2026-12-07,133,Faringoamigdalitis,20
 2026-11-23,130,Pneumònia,2
 2026-11-23,177,Faringoamigdalitis,7
 2026-10-26,125,COVID-19,4
 2026-11-16,142,Pneumònia,7
 2026-11-02,126,Faringoamigdalitis estreptocòccica,22
 2026-11-30,351,Faringoamigdalitis estreptocòccica,11
+2026-12-07,351,Impetigen,2
 2026-11-02,350,Faringoamigdalitis,20
-2026-10-12,143,Pneumònia,5
 2026-11-09,93,Pneumònia,5
 2026-11-23,173,Impetigen,4
 2026-11-09,231,COVID-19,2
@@ -2911,29 +2910,27 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,179,COVID-19,1
 2026-10-26,96,Faringoamigdalitis estreptocòccica,2
 2026-11-30,169,Pneumònia,2
-2026-10-12,128,COVID-19,4
 2026-11-30,336,Pneumònia,3
-2026-10-26,124,Grip,12
+2026-10-26,124,Grip,13
 2026-11-23,351,Pneumònia,5
-2026-11-30,119,Pneumònia,5
+2026-11-30,119,Pneumònia,4
 2026-11-16,88,Faringoamigdalitis,8
 2026-11-23,127,Altres IRA,66
 2026-10-19,130,COVID-19,2
 2026-11-16,167,Grip,3
 2026-11-30,146,Altres IRA,99
+2026-12-07,189,Grip,16
 2026-10-19,325,Faringoamigdalitis,41
 2026-10-19,85,Bronquiolitis,2
 2026-10-26,98,Grip,8
 2026-11-02,238,Bronquiolitis,4
 2026-10-26,147,Faringoamigdalitis,14
-2026-10-12,142,Faringoamigdalitis estreptocòccica,12
 2026-11-30,134,Grip,7
+2026-12-07,90,COVID-19,1
 2026-10-26,336,Impetigen,10
 2026-11-09,172,Grip,10
-2026-10-12,347,Faringoamigdalitis estreptocòccica,1
 2026-10-19,133,Faringoamigdalitis,6
 2026-11-09,147,Faringoamigdalitis,17
-2026-10-12,231,Impetigen,3
 2026-10-26,259,Grip,6
 2026-10-26,254,Grip,6
 2026-11-02,82,Pneumònia,3
@@ -2944,8 +2941,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,90,Altres IRA,121
 2026-10-19,8,Escarlatina,1
 2026-10-26,258,Faringoamigdalitis estreptocòccica,9
-2026-10-12,144,Grip,15
-2026-10-12,102,Altres IRA,64
 2026-10-26,231,COVID-19,3
 2026-10-26,11,Pneumònia,1
 2026-11-23,114,Impetigen,4
@@ -2954,15 +2949,17 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,236,Grip,4
 2026-11-23,254,Faringoamigdalitis estreptocòccica,10
 2026-11-23,143,Grip,21
+2026-12-07,377,Impetigen,1
 2026-10-26,199,Faringoamigdalitis estreptocòccica,19
 2026-11-23,179,COVID-19,1
 2026-11-16,126,Bronquiolitis,2
 2026-11-23,101,Faringoamigdalitis,11
-2026-10-12,208,Altres IRA,118
 2026-10-26,128,Impetigen,4
+2026-12-07,80,Faringoamigdalitis,5
 2026-11-09,234,Faringoamigdalitis,34
 2026-11-02,377,Pneumònia,3
-2026-10-26,330,Altres IRA,64
+2026-10-26,330,Altres IRA,63
+2026-12-07,147,Faringoamigdalitis estreptocòccica,11
 2026-11-23,409,Grip,4
 2026-10-26,102,Faringoamigdalitis estreptocòccica,4
 2026-11-16,130,Faringoamigdalitis,2
@@ -2970,47 +2967,47 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,159,Grip,7
 2026-11-02,217,Impetigen,1
 2026-11-30,146,Faringoamigdalitis,30
-2026-10-12,347,Grip,1
 2026-11-23,173,Pneumònia,10
 2026-10-26,11,Grip,4
 2026-11-09,350,Faringoamigdalitis,20
+2026-12-07,187,Faringoamigdalitis,14
 2026-11-02,98,COVID-19,1
 2026-10-19,215,Grip,4
 2026-10-19,167,Grip,2
 2026-10-19,127,Grip,7
 2026-10-26,101,Altres IRA,53
+2026-12-07,83,Faringoamigdalitis,6
 2026-11-16,211,Pneumònia,3
-2026-10-12,185,Pneumònia,1
-2026-10-12,200,Grip,4
 2026-11-23,114,Grip,3
 2026-11-16,215,Bronquiolitis,1
-2026-10-12,133,Altres IRA,32
 2026-10-19,199,Pneumònia,2
 2026-10-19,142,COVID-19,5
 2026-11-02,8,COVID-19,2
 2026-11-02,185,Altres IRA,18
+2026-12-07,219,Bronquiolitis,1
 2026-11-16,103,COVID-19,2
 2026-10-19,219,Pneumònia,1
 2026-10-26,130,COVID-19,1
 2026-11-23,133,Bronquiolitis,1
 2026-11-09,172,Escarlatina,1
 2026-10-19,144,Grip,12
-2026-10-12,96,Impetigen,1
 2026-11-09,259,Grip,3
 2026-11-09,5,Altres IRA,53
 2026-11-30,125,Escarlatina,1
+2026-12-07,143,Impetigen,1
 2026-11-23,336,Bronquiolitis,1
 2026-11-23,133,Escarlatina,1
 2026-10-26,169,Pneumònia,1
 2026-11-30,83,Grip,8
 2026-11-02,174,Grip,4
 2026-11-02,258,Pneumònia,3
+2026-12-07,100,Pneumònia,9
 2026-11-02,217,Faringoamigdalitis estreptocòccica,2
 2026-11-09,189,COVID-19,4
+2026-12-07,11,Altres IRA,49
 2026-11-30,144,Faringoamigdalitis estreptocòccica,15
 2026-11-02,90,Grip,4
 2026-11-02,189,Bronquiolitis,4
-2026-10-12,253,Faringoamigdalitis estreptocòccica,5
 2026-11-09,221,Altres IRA,109
 2026-11-30,231,Pneumònia,3
 2026-11-30,83,Altres IRA,20
@@ -3019,7 +3016,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,127,Faringoamigdalitis estreptocòccica,5
 2026-11-16,11,Faringoamigdalitis estreptocòccica,13
 2026-10-26,200,Grip,2
-2026-10-12,11,Impetigen,2
 2026-11-02,82,Altres IRA,94
 2026-11-02,219,Faringoamigdalitis estreptocòccica,5
 2026-11-02,171,Faringoamigdalitis,39
@@ -3027,9 +3023,9 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,231,Faringoamigdalitis,21
 2026-10-26,238,Bronquiolitis,4
 2026-11-02,234,Impetigen,2
-2026-11-16,236,Altres IRA,89
-2026-10-12,84,Pneumònia,3
-2026-11-23,142,Altres IRA,267
+2026-11-16,236,Altres IRA,90
+2026-12-07,124,COVID-19,2
+2026-11-23,142,Altres IRA,266
 2026-10-19,8,Faringoamigdalitis,18
 2026-11-09,133,Faringoamigdalitis estreptocòccica,7
 2026-10-19,199,Escarlatina,1
@@ -3040,21 +3036,21 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,127,Grip,15
 2026-10-26,172,Escarlatina,1
 2026-11-09,119,COVID-19,4
+2026-12-07,350,Impetigen,2
 2026-11-16,15,Faringoamigdalitis estreptocòccica,24
 2026-11-30,92,Altres IRA,12
 2026-11-16,148,Faringoamigdalitis estreptocòccica,9
 2026-10-19,92,Faringoamigdalitis estreptocòccica,4
-2026-10-12,90,Faringoamigdalitis estreptocòccica,3
+2026-12-07,126,Grip,32
 2026-11-09,200,Altres IRA,40
 2026-11-30,267,Impetigen,1
 2026-11-09,167,Grip,9
+2026-12-07,177,Faringoamigdalitis estreptocòccica,4
 2026-11-09,347,Pneumònia,1
 2026-11-02,147,Pneumònia,5
 2026-10-19,83,Bronquiolitis,1
-2026-10-12,217,Faringoamigdalitis estreptocòccica,2
 2026-11-23,142,Pneumònia,9
-2026-11-30,125,Altres IRA,149
-2026-10-12,343,Faringoamigdalitis,5
+2026-11-30,125,Altres IRA,151
 2026-10-26,127,Altres IRA,57
 2026-10-26,127,Faringoamigdalitis,12
 2026-11-30,100,Bronquiolitis,6
@@ -3068,8 +3064,9 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,5,Pneumònia,3
 2026-11-02,237,Faringoamigdalitis,11
 2026-11-16,126,Altres IRA,154
+2026-12-07,238,Bronquiolitis,1
 2026-11-16,236,Faringoamigdalitis estreptocòccica,18
-2026-10-12,351,Faringoamigdalitis,20
+2026-12-07,128,Faringoamigdalitis,8
 2026-11-09,8,Altres IRA,50
 2026-11-02,144,Impetigen,3
 2026-11-16,142,Faringoamigdalitis,56
@@ -3079,24 +3076,28 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,172,COVID-19,12
 2026-11-09,267,Faringoamigdalitis,11
 2026-11-16,174,Altres IRA,27
+2026-12-07,174,Grip,7
 2026-11-09,145,Bronquiolitis,2
 2026-10-26,145,Faringoamigdalitis estreptocòccica,7
 2026-11-09,174,Impetigen,2
-2026-10-12,127,Faringoamigdalitis estreptocòccica,2
+2026-12-07,167,Altres IRA,50
 2026-11-09,8,Impetigen,3
-2026-10-12,145,COVID-19,7
+2026-12-07,102,Grip,15
+2026-12-07,258,Faringoamigdalitis,20
 2026-11-23,189,Grip,11
 2026-11-02,409,Impetigen,4
-2026-10-12,211,Faringoamigdalitis estreptocòccica,1
+2026-12-07,187,Impetigen,2
 2026-11-16,84,Faringoamigdalitis estreptocòccica,17
-2026-11-02,215,Altres IRA,75
+2026-11-02,215,Altres IRA,74
 2026-11-30,84,Pneumònia,4
 2026-11-30,8,Faringoamigdalitis estreptocòccica,5
 2026-11-09,231,Grip,8
+2026-12-07,238,Faringoamigdalitis,9
 2026-11-23,85,Pneumònia,7
 2026-11-23,350,Bronquiolitis,2
 2026-11-09,148,Faringoamigdalitis estreptocòccica,8
-2026-10-12,11,Altres IRA,31
+2026-12-07,114,Pneumònia,3
+2026-12-07,336,Altres IRA,107
 2026-11-02,167,COVID-19,5
 2026-11-02,267,Altres IRA,67
 2026-11-02,219,Altres IRA,83
@@ -3106,7 +3107,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,145,COVID-19,5
 2026-10-26,143,Pneumònia,3
 2026-11-09,189,Impetigen,6
-2026-10-12,267,COVID-19,2
 2026-11-02,100,COVID-19,5
 2026-11-02,96,Impetigen,2
 2026-11-09,11,Faringoamigdalitis estreptocòccica,14
@@ -3121,45 +3121,38 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,146,Faringoamigdalitis,21
 2026-11-02,336,Grip,21
 2026-10-19,215,COVID-19,5
-2026-10-12,215,Bronquiolitis,1
 2026-10-19,134,Impetigen,1
+2026-12-07,231,COVID-19,1
 2026-11-30,211,Escarlatina,1
 2026-10-19,11,Grip,10
+2026-12-07,8,COVID-19,2
 2026-11-02,5,Faringoamigdalitis estreptocòccica,5
 2026-11-16,211,COVID-19,2
-2026-10-12,233,Faringoamigdalitis estreptocòccica,5
-2026-10-12,231,COVID-19,3
 2026-11-16,336,Grip,20
 2026-11-23,145,Grip,11
-2026-10-12,177,Faringoamigdalitis estreptocòccica,2
-2026-10-12,83,Faringoamigdalitis,4
 2026-11-02,101,Pneumònia,1
-2026-10-12,147,Impetigen,2
 2026-11-09,179,Grip,4
 2026-11-30,103,Faringoamigdalitis,32
-2026-10-12,15,Grip,5
 2026-11-23,103,Grip,20
 2026-11-02,88,Altres IRA,37
+2026-12-07,92,Pneumònia,1
 2026-11-16,146,COVID-19,5
 2026-11-09,80,Grip,5
+2026-12-07,103,Impetigen,3
 2026-10-19,233,Altres IRA,78
-2026-10-12,98,Impetigen,2
 2026-11-16,124,Escarlatina,2
 2026-11-23,147,Pneumònia,3
-2026-10-12,5,Grip,4
 2026-11-09,90,Faringoamigdalitis estreptocòccica,4
 2026-10-26,144,Escarlatina,1
 2026-11-16,346,Pneumònia,1
-2026-10-12,15,Altres IRA,103
-2026-11-23,148,Faringoamigdalitis,25
+2026-12-07,96,Grip,4
+2026-11-23,148,Faringoamigdalitis,24
 2026-11-30,128,Impetigen,1
 2026-10-26,159,Pneumònia,1
 2026-11-02,217,Altres IRA,30
 2026-11-23,171,COVID-19,3
 2026-10-19,128,COVID-19,7
-2026-10-12,96,Faringoamigdalitis,4
-2026-10-12,215,Grip,3
-2026-10-12,259,Bronquiolitis,1
+2026-12-07,254,Grip,7
 2026-11-09,174,Faringoamigdalitis,9
 2026-11-30,125,Grip,19
 2026-11-02,171,Faringoamigdalitis estreptocòccica,18
@@ -3170,6 +3163,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,234,Faringoamigdalitis,32
 2026-10-19,100,Bronquiolitis,5
 2026-11-16,90,Grip,2
+2026-12-07,15,Altres IRA,124
 2026-10-19,211,Faringoamigdalitis,12
 2026-11-16,179,Faringoamigdalitis estreptocòccica,1
 2026-11-09,212,Pneumònia,1
@@ -3177,62 +3171,64 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,238,Faringoamigdalitis,11
 2026-10-26,185,Grip,1
 2026-11-30,267,Faringoamigdalitis estreptocòccica,17
-2026-10-12,146,Pneumònia,1
 2026-10-26,236,Faringoamigdalitis estreptocòccica,12
 2026-11-16,8,COVID-19,3
 2026-11-02,221,Pneumònia,1
 2026-11-16,346,Altres IRA,18
 2026-10-26,234,Impetigen,10
 2026-10-19,145,Pneumònia,3
-2026-10-12,119,Bronquiolitis,2
 2026-11-16,159,Bronquiolitis,1
+2026-12-07,180,Faringoamigdalitis,8
 2026-11-16,215,Faringoamigdalitis estreptocòccica,12
 2026-10-19,211,COVID-19,6
-2026-10-12,174,Faringoamigdalitis estreptocòccica,2
 2026-11-02,100,Escarlatina,1
 2026-11-09,187,Faringoamigdalitis estreptocòccica,7
 2026-10-19,103,Altres IRA,92
 2026-11-16,142,Faringoamigdalitis estreptocòccica,16
 2026-11-02,258,Bronquiolitis,1
 2026-11-23,15,Faringoamigdalitis estreptocòccica,17
+2026-12-07,259,Altres IRA,51
+2026-12-07,126,Altres IRA,152
 2026-11-23,351,Escarlatina,1
-2026-10-26,159,Altres IRA,49
+2026-10-26,159,Altres IRA,48
 2026-11-02,11,Pneumònia,1
+2026-12-07,234,Grip,41
 2026-11-16,347,Grip,1
 2026-11-02,221,Impetigen,8
+2026-12-07,84,Bronquiolitis,4
 2026-11-30,200,Bronquiolitis,1
 2026-11-02,148,Grip,2
 2026-10-26,127,Faringoamigdalitis estreptocòccica,6
+2026-12-07,189,Bronquiolitis,2
+2026-12-07,185,Impetigen,2
 2026-10-19,171,COVID-19,5
-2026-10-12,258,Altres IRA,63
-2026-10-12,144,Faringoamigdalitis estreptocòccica,10
 2026-10-19,267,Faringoamigdalitis estreptocòccica,6
+2026-12-07,142,Faringoamigdalitis,25
 2026-11-23,177,Altres IRA,33
 2026-10-19,173,Bronquiolitis,1
 2026-11-09,85,Escarlatina,1
-2026-10-12,258,Faringoamigdalitis,26
 2026-11-02,126,Altres IRA,160
+2026-12-07,147,Grip,23
 2026-11-09,145,Grip,5
 2026-11-23,212,Pneumònia,3
 2026-11-02,133,Altres IRA,45
 2026-11-16,114,Bronquiolitis,3
 2026-11-16,114,Faringoamigdalitis estreptocòccica,11
 2026-11-02,124,Pneumònia,3
-2026-10-12,133,Grip,3
 2026-10-19,146,Faringoamigdalitis,20
-2026-10-12,350,Faringoamigdalitis,8
 2026-11-02,238,Impetigen,2
-2026-10-12,211,Faringoamigdalitis,6
 2026-11-02,200,Faringoamigdalitis estreptocòccica,1
+2026-12-07,92,Altres IRA,14
 2026-11-16,199,Faringoamigdalitis estreptocòccica,22
 2026-10-19,133,Impetigen,1
 2026-10-19,85,Pneumònia,10
 2026-11-02,130,Impetigen,1
+2026-12-07,15,Faringoamigdalitis,37
 2026-11-30,208,Grip,14
 2026-11-16,114,Grip,4
 2026-11-16,217,Altres IRA,21
 2026-11-02,90,Faringoamigdalitis estreptocòccica,3
-2026-10-12,377,COVID-19,6
+2026-12-07,8,Faringoamigdalitis,14
 2026-11-09,343,Pneumònia,3
 2026-10-26,267,Impetigen,4
 2026-11-23,267,Bronquiolitis,1
@@ -3242,18 +3238,18 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,221,Pneumònia,3
 2026-11-02,174,Bronquiolitis,1
 2026-11-09,80,COVID-19,1
-2026-10-26,234,Faringoamigdalitis estreptocòccica,14
+2026-10-26,234,Faringoamigdalitis estreptocòccica,13
 2026-11-23,159,Faringoamigdalitis estreptocòccica,9
 2026-11-02,83,Faringoamigdalitis,2
 2026-11-30,101,Impetigen,2
 2026-11-02,8,Pneumònia,1
 2026-10-26,134,Bronquiolitis,1
+2026-12-07,85,Faringoamigdalitis estreptocòccica,11
 2026-11-30,90,Pneumònia,1
 2026-10-19,377,Grip,1
 2026-11-02,124,Faringoamigdalitis,22
 2026-11-16,236,Grip,6
 2026-11-09,231,Escarlatina,2
-2026-10-12,102,Faringoamigdalitis estreptocòccica,2
 2026-11-23,208,COVID-19,1
 2026-10-26,254,Faringoamigdalitis,17
 2026-11-23,236,Grip,21
@@ -3262,57 +3258,61 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,159,Faringoamigdalitis,14
 2026-11-09,147,Pneumònia,1
 2026-10-19,90,Bronquiolitis,1
-2026-11-16,103,Bronquiolitis,1
 2026-11-16,234,Faringoamigdalitis estreptocòccica,17
+2026-11-16,103,Bronquiolitis,2
 2026-10-19,114,Escarlatina,1
+2026-12-07,234,Altres IRA,108
+2026-12-07,221,Faringoamigdalitis,31
 2026-11-30,145,Faringoamigdalitis,26
 2026-11-02,128,Grip,5
 2026-11-23,336,Altres IRA,102
 2026-10-19,212,Faringoamigdalitis,4
 2026-10-26,82,COVID-19,3
 2026-10-26,93,Faringoamigdalitis estreptocòccica,4
+2026-12-07,254,Faringoamigdalitis estreptocòccica,14
 2026-11-09,217,COVID-19,3
 2026-11-23,199,Faringoamigdalitis estreptocòccica,17
 2026-11-02,133,Faringoamigdalitis estreptocòccica,8
 2026-11-02,15,Grip,17
+2026-12-07,146,Faringoamigdalitis,28
 2026-10-19,159,COVID-19,4
 2026-11-02,130,Grip,3
 2026-11-02,200,Faringoamigdalitis,6
 2026-11-02,351,Escarlatina,1
 2026-10-26,199,Pneumònia,3
 2026-10-19,258,Pneumònia,1
-2026-10-12,126,Grip,9
+2026-12-07,125,Faringoamigdalitis estreptocòccica,9
 2026-11-23,126,Bronquiolitis,2
 2026-10-19,83,Faringoamigdalitis,5
 2026-10-26,233,Grip,5
 2026-11-30,211,COVID-19,1
 2026-11-02,180,Pneumònia,1
-2026-10-12,98,Faringoamigdalitis,8
+2026-12-07,143,Faringoamigdalitis estreptocòccica,9
 2026-10-19,172,Impetigen,10
-2026-11-30,5,Altres IRA,70
+2026-11-30,5,Altres IRA,71
 2026-11-30,236,Faringoamigdalitis,43
 2026-11-09,88,COVID-19,1
-2026-10-12,142,Grip,14
+2026-12-07,254,Faringoamigdalitis,28
 2026-11-16,350,Bronquiolitis,2
 2026-11-23,167,Pneumònia,1
 2026-10-19,84,Faringoamigdalitis,30
 2026-10-19,142,Grip,18
 2026-10-19,90,Faringoamigdalitis,10
 2026-10-19,236,Grip,5
+2026-12-07,330,COVID-19,1
+2026-12-07,179,Altres IRA,25
 2026-11-30,217,Impetigen,1
 2026-11-23,233,Faringoamigdalitis estreptocòccica,8
 2026-11-30,82,COVID-19,3
 2026-11-02,85,Impetigen,4
 2026-11-09,126,Pneumònia,7
-2026-10-12,350,Faringoamigdalitis estreptocòccica,3
 2026-11-16,144,Impetigen,4
-2026-10-12,212,Grip,1
 2026-10-26,134,Altres IRA,30
 2026-11-02,101,Grip,12
 2026-11-09,142,Altres IRA,257
 2026-11-30,346,Faringoamigdalitis,3
 2026-11-09,172,Pneumònia,7
-2026-10-26,169,Altres IRA,17
+2026-10-26,169,Altres IRA,18
 2026-11-23,233,Escarlatina,1
 2026-11-09,8,COVID-19,1
 2026-11-09,343,Faringoamigdalitis,6
@@ -3320,34 +3320,31 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,103,Faringoamigdalitis estreptocòccica,5
 2026-11-02,200,Impetigen,2
 2026-11-30,15,Faringoamigdalitis estreptocòccica,18
-2026-10-12,147,Bronquiolitis,1
+2026-12-07,80,Faringoamigdalitis estreptocòccica,3
 2026-10-19,237,Altres IRA,48
 2026-11-09,85,Faringoamigdalitis estreptocòccica,23
 2026-11-30,336,Bronquiolitis,1
 2026-11-16,7,Grip,9
 2026-11-30,92,Faringoamigdalitis estreptocòccica,1
-2026-10-12,187,Pneumònia,2
 2026-10-19,143,COVID-19,10
 2026-11-09,409,Faringoamigdalitis estreptocòccica,6
 2026-11-30,159,COVID-19,2
-2026-10-12,5,COVID-19,2
-2026-10-12,253,Altres IRA,57
-2026-10-12,148,Impetigen,9
 2026-10-26,124,Faringoamigdalitis estreptocòccica,4
 2026-11-30,343,Bronquiolitis,1
 2026-11-30,259,Pneumònia,2
 2026-11-30,128,Altres IRA,82
 2026-11-09,125,COVID-19,2
 2026-11-23,258,Grip,5
-2026-10-12,212,Impetigen,2
 2026-11-30,148,COVID-19,1
+2026-12-07,259,Faringoamigdalitis estreptocòccica,3
 2026-11-16,148,Escarlatina,1
 2026-10-19,200,Impetigen,4
 2026-10-26,130,Impetigen,1
 2026-11-30,221,Faringoamigdalitis estreptocòccica,12
 2026-11-09,199,Impetigen,13
+2026-12-07,236,Grip,52
 2026-11-02,134,COVID-19,1
-2026-10-12,259,Altres IRA,45
+2026-12-07,173,Impetigen,2
 2026-11-02,124,Impetigen,6
 2026-11-23,147,Escarlatina,1
 2026-11-09,5,Faringoamigdalitis estreptocòccica,8
@@ -3356,31 +3353,28 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,211,Faringoamigdalitis estreptocòccica,5
 2026-10-19,234,Pneumònia,4
 2026-11-23,208,Pneumònia,3
+2026-12-07,187,COVID-19,2
+2026-12-07,133,Impetigen,1
 2026-11-23,231,Escarlatina,2
 2026-10-26,82,Faringoamigdalitis estreptocòccica,1
-2026-10-12,221,Altres IRA,86
+2026-12-07,258,Bronquiolitis,1
 2026-10-19,147,Altres IRA,72
 2026-10-26,142,Pneumònia,1
 2026-10-19,103,Escarlatina,1
-2026-10-26,119,Altres IRA,194
-2026-10-12,143,Impetigen,5
-2026-10-12,148,Altres IRA,86
+2026-10-26,119,Altres IRA,193
 2026-11-23,8,Bronquiolitis,1
 2026-11-02,237,COVID-19,3
-2026-10-12,119,Faringoamigdalitis estreptocòccica,19
 2026-11-16,211,Faringoamigdalitis estreptocòccica,6
 2026-11-09,212,Faringoamigdalitis,19
 2026-11-30,215,Faringoamigdalitis,15
+2026-12-07,146,COVID-19,1
 2026-11-23,208,Grip,12
-2026-10-12,212,Altres IRA,30
 2026-10-26,253,Altres IRA,48
 2026-11-02,200,COVID-19,1
 2026-11-30,92,Faringoamigdalitis,1
 2026-11-02,259,Faringoamigdalitis,7
-2026-10-12,409,Bronquiolitis,2
 2026-10-19,100,Faringoamigdalitis estreptocòccica,10
 2026-11-16,350,Impetigen,6
-2026-10-12,92,Faringoamigdalitis,7
 2026-11-23,259,Grip,2
 2026-11-23,217,Altres IRA,24
 2026-10-26,144,COVID-19,4
@@ -3393,12 +3387,11 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,11,COVID-19,1
 2026-11-09,253,Altres IRA,68
 2026-11-02,142,Faringoamigdalitis,50
-2026-10-12,351,Faringoamigdalitis estreptocòccica,3
+2026-12-07,159,Altres IRA,55
 2026-10-26,219,Altres IRA,85
 2026-11-09,231,Faringoamigdalitis,22
-2026-11-23,219,Faringoamigdalitis,15
 2026-10-19,208,Impetigen,11
-2026-10-12,133,Impetigen,2
+2026-11-23,219,Faringoamigdalitis,16
 2026-11-02,238,Faringoamigdalitis,16
 2026-11-23,7,Altres IRA,37
 2026-10-26,114,Faringoamigdalitis estreptocòccica,8
@@ -3410,11 +3403,11 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,88,Impetigen,1
 2026-11-09,336,Impetigen,5
 2026-11-16,185,Faringoamigdalitis estreptocòccica,2
-2026-10-12,5,Pneumònia,2
+2026-12-07,336,Bronquiolitis,1
 2026-11-23,336,Faringoamigdalitis estreptocòccica,4
 2026-10-19,128,Altres IRA,96
-2026-10-19,215,Altres IRA,70
-2026-10-12,11,Faringoamigdalitis,9
+2026-10-19,215,Altres IRA,69
+2026-12-07,185,Altres IRA,24
 2026-11-16,258,Grip,4
 2026-11-16,100,COVID-19,5
 2026-11-02,7,Faringoamigdalitis,14
@@ -3422,15 +3415,13 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,159,Grip,6
 2026-11-02,212,Altres IRA,30
 2026-11-09,234,Impetigen,3
+2026-12-07,159,Grip,13
 2026-11-09,185,Faringoamigdalitis estreptocòccica,1
-2026-10-12,143,Faringoamigdalitis estreptocòccica,12
 2026-11-23,133,Faringoamigdalitis estreptocòccica,4
-2026-10-12,377,Faringoamigdalitis estreptocòccica,2
 2026-11-16,85,Bronquiolitis,1
 2026-11-16,238,Pneumònia,5
-2026-10-12,254,COVID-19,6
 2026-11-30,147,COVID-19,7
-2026-11-30,234,Altres IRA,128
+2026-11-30,234,Altres IRA,133
 2026-11-09,171,Impetigen,14
 2026-11-09,185,Pneumònia,1
 2026-11-16,237,Pneumònia,1
@@ -3440,35 +3431,36 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,159,Pneumònia,1
 2026-11-02,330,Pneumònia,3
 2026-10-26,189,Pneumònia,12
-2026-10-12,82,Impetigen,6
-2026-11-30,187,Altres IRA,93
+2026-11-30,187,Altres IRA,91
 2026-11-23,409,Altres IRA,53
 2026-11-30,93,Faringoamigdalitis estreptocòccica,21
-2026-10-12,93,Grip,17
 2026-10-19,8,Altres IRA,57
 2026-11-23,259,Faringoamigdalitis,15
 2026-10-19,101,Faringoamigdalitis,8
+2026-12-07,236,Faringoamigdalitis,31
 2026-11-23,100,Altres IRA,149
-2026-10-12,7,Pneumònia,1
+2026-12-07,259,Grip,4
 2026-11-16,231,Faringoamigdalitis,21
 2026-11-23,258,Impetigen,2
-2026-11-23,259,Altres IRA,47
+2026-11-23,259,Altres IRA,48
 2026-10-19,85,Grip,34
-2026-11-23,233,Pneumònia,2
+2026-11-23,233,Pneumònia,3
 2026-11-30,126,Faringoamigdalitis estreptocòccica,20
 2026-11-16,124,Altres IRA,90
+2026-12-07,215,Altres IRA,78
 2026-11-02,253,Grip,9
+2026-12-07,103,Faringoamigdalitis estreptocòccica,9
 2026-11-30,114,Pneumònia,6
-2026-10-12,236,Grip,3
 2026-11-16,237,Grip,2
 2026-11-16,127,Bronquiolitis,2
 2026-11-23,258,Altres IRA,90
+2026-12-07,172,Bronquiolitis,3
 2026-11-16,253,COVID-19,1
+2026-12-07,90,Impetigen,4
 2026-11-16,219,Altres IRA,85
+2026-12-07,350,Faringoamigdalitis,27
 2026-11-30,15,Bronquiolitis,2
-2026-11-30,234,Faringoamigdalitis,43
-2026-10-12,143,Altres IRA,146
-2026-10-12,258,Pneumònia,4
+2026-11-30,234,Faringoamigdalitis,44
 2026-11-23,98,Pneumònia,1
 2026-11-16,96,Faringoamigdalitis,4
 2026-10-26,336,Escarlatina,1
@@ -3476,34 +3468,34 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,347,Faringoamigdalitis estreptocòccica,3
 2026-11-02,169,Altres IRA,19
 2026-10-19,145,Impetigen,5
-2026-10-12,172,Bronquiolitis,1
 2026-11-30,219,Faringoamigdalitis estreptocòccica,6
 2026-11-16,80,Grip,4
-2026-10-12,159,Altres IRA,47
-2026-10-12,148,COVID-19,7
+2026-12-07,100,Bronquiolitis,2
 2026-11-16,187,Grip,3
 2026-10-26,127,Pneumònia,5
 2026-10-26,234,COVID-19,4
 2026-11-09,167,Pneumònia,2
 2026-11-30,253,Altres IRA,41
 2026-11-02,219,Faringoamigdalitis,14
+2026-12-07,119,COVID-19,3
 2026-10-26,8,Pneumònia,3
 2026-11-02,88,Impetigen,2
 2026-11-23,84,Faringoamigdalitis estreptocòccica,13
-2026-11-30,15,COVID-19,3
+2026-11-30,15,COVID-19,4
 2026-11-02,82,COVID-19,9
 2026-11-23,147,Faringoamigdalitis estreptocòccica,10
 2026-11-23,142,Grip,35
+2026-12-07,187,Grip,1
 2026-10-26,253,Faringoamigdalitis estreptocòccica,1
 2026-11-30,200,Impetigen,1
-2026-10-12,409,Grip,2
 2026-10-19,179,Altres IRA,21
 2026-10-19,171,Escarlatina,1
 2026-10-19,199,Grip,28
+2026-12-07,142,Bronquiolitis,3
+2026-12-07,253,Pneumònia,1
 2026-10-19,100,Impetigen,4
 2026-11-09,217,Impetigen,2
 2026-10-19,15,Pneumònia,5
-2026-10-12,83,Altres IRA,20
 2026-11-09,145,Altres IRA,119
 2026-10-26,180,Faringoamigdalitis,4
 2026-10-19,173,Faringoamigdalitis estreptocòccica,5
@@ -3512,13 +3504,10 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,100,Pneumònia,5
 2026-11-02,83,Faringoamigdalitis estreptocòccica,1
 2026-11-30,146,Grip,18
-2026-10-12,146,Impetigen,3
-2026-10-12,93,Bronquiolitis,2
-2026-10-12,253,Faringoamigdalitis,12
+2026-12-07,126,Pneumònia,8
 2026-11-23,143,Bronquiolitis,1
 2026-11-09,215,Grip,5
 2026-11-30,143,Faringoamigdalitis estreptocòccica,10
-2026-10-12,96,Altres IRA,23
 2026-11-02,179,Pneumònia,1
 2026-10-26,238,Pneumònia,3
 2026-11-09,142,Grip,32
@@ -3526,40 +3515,46 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,259,COVID-19,1
 2026-11-23,200,Impetigen,2
 2026-10-26,177,Faringoamigdalitis estreptocòccica,2
+2026-12-07,130,COVID-19,1
+2026-12-07,98,COVID-19,2
 2026-10-26,221,Altres IRA,76
 2026-10-26,84,Bronquiolitis,1
 2026-11-16,102,Impetigen,2
 2026-11-09,325,COVID-19,4
 2026-11-16,350,Grip,15
-2026-10-12,351,COVID-19,2
 2026-11-23,144,Faringoamigdalitis estreptocòccica,14
 2026-11-09,208,Impetigen,6
 2026-10-26,100,Faringoamigdalitis,23
 2026-10-19,147,Faringoamigdalitis estreptocòccica,7
 2026-11-30,221,Bronquiolitis,1
-2026-10-12,85,Impetigen,8
 2026-11-09,146,Faringoamigdalitis,25
 2026-10-26,133,Grip,14
 2026-11-09,238,COVID-19,3
 2026-11-23,236,Pneumònia,3
+2026-12-07,199,Bronquiolitis,2
+2026-12-07,5,Faringoamigdalitis,13
 2026-11-30,233,Faringoamigdalitis estreptocòccica,4
 2026-11-09,119,Bronquiolitis,1
+2026-12-07,215,Bronquiolitis,1
+2026-12-07,126,Faringoamigdalitis,31
 2026-10-19,187,Bronquiolitis,1
 2026-10-26,208,Faringoamigdalitis,26
+2026-12-07,219,Grip,15
 2026-11-23,174,COVID-19,1
 2026-10-19,146,Altres IRA,82
-2026-10-12,85,Altres IRA,210
 2026-11-09,92,COVID-19,1
 2026-10-26,148,Grip,4
 2026-10-26,126,Faringoamigdalitis,25
 2026-10-19,130,Impetigen,1
-2026-10-12,172,Pneumònia,5
 2026-11-30,187,Escarlatina,1
+2026-12-07,172,Escarlatina,1
 2026-11-30,124,Faringoamigdalitis estreptocòccica,8
 2026-11-02,144,COVID-19,6
+2026-12-07,100,Faringoamigdalitis,26
 2026-11-30,215,Grip,17
 2026-11-30,125,Faringoamigdalitis,27
-2026-11-30,8,Altres IRA,72
+2026-12-07,125,Altres IRA,163
+2026-11-30,8,Altres IRA,73
 2026-11-16,93,Impetigen,3
 2026-10-26,231,Faringoamigdalitis estreptocòccica,6
 2026-11-02,377,COVID-19,2
@@ -3574,25 +3569,23 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,80,Altres IRA,22
 2026-11-23,199,Grip,19
 2026-10-26,171,Pneumònia,8
-2026-10-12,159,Pneumònia,1
 2026-10-19,159,Faringoamigdalitis estreptocòccica,4
 2026-11-23,8,Pneumònia,1
 2026-11-23,253,Pneumònia,1
-2026-10-12,11,Faringoamigdalitis estreptocòccica,7
 2026-11-16,84,Faringoamigdalitis,47
+2026-12-07,237,Grip,17
+2026-12-07,11,Grip,10
 2026-10-19,101,COVID-19,2
-2026-10-12,351,Bronquiolitis,1
 2026-11-30,343,Faringoamigdalitis estreptocòccica,4
-2026-10-12,409,Faringoamigdalitis,5
 2026-11-30,236,Impetigen,4
 2026-11-23,254,Altres IRA,111
-2026-10-12,103,Grip,13
 2026-10-19,134,Faringoamigdalitis estreptocòccica,13
 2026-10-26,85,Altres IRA,225
 2026-11-30,114,Faringoamigdalitis estreptocòccica,8
 2026-11-30,377,Faringoamigdalitis estreptocòccica,5
 2026-11-09,236,Bronquiolitis,2
 2026-11-09,83,Altres IRA,29
+2026-12-07,102,Bronquiolitis,1
 2026-11-23,11,Faringoamigdalitis,18
 2026-11-30,98,Grip,4
 2026-11-23,231,Grip,11
@@ -3600,10 +3593,10 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,127,Altres IRA,80
 2026-11-02,101,COVID-19,2
 2026-11-23,177,Grip,10
+2026-12-07,93,Pneumònia,5
 2026-10-19,126,Bronquiolitis,2
 2026-11-02,347,Impetigen,4
-2026-11-16,119,Pneumònia,10
-2026-10-12,347,Pneumònia,1
+2026-11-16,119,Pneumònia,9
 2026-11-23,221,Bronquiolitis,4
 2026-11-02,409,Grip,5
 2026-11-02,233,Grip,4
@@ -3612,7 +3605,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,114,Altres IRA,61
 2026-11-09,127,Faringoamigdalitis,7
 2026-11-30,325,Altres IRA,201
-2026-10-12,126,Faringoamigdalitis estreptocòccica,11
 2026-10-19,101,Grip,6
 2026-11-02,84,Impetigen,5
 2026-11-02,212,Impetigen,1
@@ -3620,70 +3612,63 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,199,Pneumònia,7
 2026-11-02,254,Faringoamigdalitis estreptocòccica,6
 2026-11-23,179,Faringoamigdalitis,5
-2026-10-12,90,Pneumònia,3
-2026-10-12,92,COVID-19,4
+2026-12-07,11,Pneumònia,2
 2026-10-19,11,COVID-19,5
 2026-11-30,124,Pneumònia,3
 2026-11-30,169,Altres IRA,31
 2026-11-16,101,Grip,6
-2026-10-12,100,Faringoamigdalitis,26
 2026-11-16,142,Impetigen,5
 2026-10-26,189,Bronquiolitis,1
 2026-11-16,208,Faringoamigdalitis,34
 2026-11-30,189,Altres IRA,162
 2026-11-09,237,Pneumònia,3
-2026-10-12,7,Faringoamigdalitis estreptocòccica,1
 2026-11-16,15,Faringoamigdalitis,57
 2026-11-16,146,Escarlatina,1
 2026-11-30,142,Faringoamigdalitis estreptocòccica,12
 2026-11-30,84,Impetigen,2
-2026-10-12,351,Altres IRA,122
 2026-10-19,127,Faringoamigdalitis,8
 2026-10-26,146,Faringoamigdalitis,20
-2026-11-02,172,Pneumònia,2
+2026-11-02,172,Pneumònia,3
 2026-11-30,211,Grip,17
 2026-10-19,189,Impetigen,15
 2026-11-09,125,Bronquiolitis,3
-2026-10-12,130,Impetigen,1
-2026-10-12,236,Bronquiolitis,2
 2026-10-26,90,Faringoamigdalitis estreptocòccica,3
 2026-10-19,234,Altres IRA,107
 2026-11-30,84,Grip,5
-2026-10-12,351,Grip,11
 2026-11-09,88,Faringoamigdalitis estreptocòccica,5
 2026-10-26,179,COVID-19,1
 2026-11-02,189,Pneumònia,9
 2026-11-09,103,Impetigen,2
 2026-11-02,336,Bronquiolitis,1
+2026-12-07,172,Altres IRA,118
 2026-11-09,7,Bronquiolitis,1
-2026-10-12,172,Impetigen,10
 2026-11-23,377,Grip,1
 2026-10-19,236,Impetigen,3
 2026-10-19,126,Faringoamigdalitis estreptocòccica,12
 2026-11-23,145,Altres IRA,100
 2026-11-16,200,Altres IRA,35
-2026-10-12,92,Grip,1
 2026-10-19,101,Faringoamigdalitis estreptocòccica,4
 2026-11-02,208,Bronquiolitis,1
 2026-10-26,233,Impetigen,1
 2026-11-30,88,Bronquiolitis,1
 2026-11-02,144,Bronquiolitis,1
 2026-11-09,377,COVID-19,1
-2026-11-30,330,Pneumònia,5
+2026-11-30,330,Pneumònia,4
 2026-10-26,102,Faringoamigdalitis,14
+2026-12-07,143,COVID-19,2
 2026-11-23,351,Impetigen,6
 2026-11-16,148,Impetigen,1
 2026-10-26,159,Faringoamigdalitis,10
 2026-11-02,84,Faringoamigdalitis,35
+2026-12-07,351,Grip,22
 2026-11-02,119,Faringoamigdalitis,50
 2026-10-26,133,Faringoamigdalitis estreptocòccica,7
 2026-10-26,347,Altres IRA,24
 2026-11-23,128,Altres IRA,89
-2026-10-12,343,Faringoamigdalitis estreptocòccica,3
-2026-10-12,219,Faringoamigdalitis,11
 2026-11-30,142,Faringoamigdalitis,47
 2026-11-16,173,Faringoamigdalitis,21
 2026-11-09,92,Faringoamigdalitis estreptocòccica,6
+2026-12-07,148,Faringoamigdalitis estreptocòccica,9
 2026-11-09,177,Faringoamigdalitis estreptocòccica,4
 2026-10-26,233,Faringoamigdalitis estreptocòccica,3
 2026-11-09,346,Faringoamigdalitis estreptocòccica,1
@@ -3692,11 +3677,11 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,258,Impetigen,7
 2026-11-23,208,Faringoamigdalitis,24
 2026-10-26,5,Faringoamigdalitis estreptocòccica,5
-2026-10-12,145,Grip,8
 2026-11-09,142,Impetigen,11
 2026-11-23,336,Grip,15
+2026-12-07,208,Faringoamigdalitis estreptocòccica,16
 2026-11-30,219,COVID-19,4
-2026-10-12,238,Altres IRA,71
+2026-12-07,346,COVID-19,1
 2026-11-30,217,Pneumònia,1
 2026-10-26,409,Impetigen,6
 2026-11-16,350,COVID-19,2
@@ -3712,13 +3697,15 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,7,COVID-19,2
 2026-11-23,217,Grip,3
 2026-11-02,173,Impetigen,4
+2026-12-07,237,Altres IRA,40
+2026-12-07,258,Grip,4
 2026-11-09,258,Faringoamigdalitis,29
 2026-11-02,208,Grip,15
-2026-10-19,82,Grip,17
-2026-10-12,212,COVID-19,4
+2026-12-07,236,Pneumònia,6
+2026-10-19,82,Grip,16
+2026-12-07,159,Impetigen,2
 2026-11-23,219,COVID-19,1
-2026-10-12,259,Pneumònia,1
-2026-10-12,147,Faringoamigdalitis,16
+2026-12-07,233,Bronquiolitis,2
 2026-10-19,88,Faringoamigdalitis,11
 2026-11-02,101,Faringoamigdalitis,6
 2026-10-19,336,Pneumònia,2
@@ -3727,12 +3714,12 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,253,Altres IRA,59
 2026-11-02,219,Bronquiolitis,1
 2026-10-26,267,Faringoamigdalitis,11
-2026-10-26,215,Altres IRA,72
 2026-10-26,208,Faringoamigdalitis estreptocòccica,13
-2026-10-19,173,Altres IRA,74
+2026-10-26,215,Altres IRA,71
+2026-10-19,173,Altres IRA,75
 2026-10-19,125,Faringoamigdalitis estreptocòccica,4
 2026-11-30,177,Bronquiolitis,1
-2026-10-12,130,Pneumònia,2
+2026-12-07,134,Pneumònia,2
 2026-11-30,119,Bronquiolitis,6
 2026-10-26,233,Faringoamigdalitis,16
 2026-11-09,211,Impetigen,6
@@ -3741,38 +3728,33 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,237,Grip,1
 2026-11-23,350,Faringoamigdalitis,30
 2026-11-16,267,Grip,5
+2026-12-07,211,Pneumònia,2
 2026-11-09,174,Faringoamigdalitis estreptocòccica,2
 2026-10-26,8,Grip,14
 2026-10-19,346,Impetigen,2
 2026-11-02,146,Faringoamigdalitis estreptocòccica,9
-2026-10-12,126,Bronquiolitis,2
 2026-11-02,350,Faringoamigdalitis estreptocòccica,8
+2026-12-07,100,Impetigen,3
 2026-10-26,84,Faringoamigdalitis,29
 2026-11-23,177,Pneumònia,1
 2026-10-19,125,Bronquiolitis,4
 2026-11-02,173,Bronquiolitis,1
-2026-10-12,233,Altres IRA,71
-2026-10-12,325,Altres IRA,201
 2026-11-23,258,Bronquiolitis,2
 2026-11-16,377,Impetigen,7
-2026-10-19,231,Altres IRA,68
+2026-10-19,231,Altres IRA,69
 2026-11-09,409,Impetigen,2
 2026-11-09,142,COVID-19,3
-2026-10-12,145,Faringoamigdalitis,29
-2026-10-12,146,COVID-19,6
 2026-11-23,142,COVID-19,3
-2026-10-12,142,Faringoamigdalitis,52
-2026-10-12,336,Grip,9
+2026-12-07,236,Impetigen,1
 2026-11-16,5,Altres IRA,65
 2026-11-30,237,Grip,4
 2026-11-16,167,Faringoamigdalitis estreptocòccica,2
-2026-10-12,185,Impetigen,3
 2026-11-30,185,Escarlatina,2
 2026-10-19,221,Faringoamigdalitis,14
 2026-11-09,351,Faringoamigdalitis estreptocòccica,4
 2026-10-19,92,Faringoamigdalitis,7
+2026-12-07,173,Faringoamigdalitis estreptocòccica,5
 2026-11-16,208,Altres IRA,136
-2026-10-12,101,Faringoamigdalitis estreptocòccica,5
 2026-11-02,237,Pneumònia,1
 2026-11-16,124,Faringoamigdalitis,17
 2026-11-30,254,Bronquiolitis,4
@@ -3791,8 +3773,8 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,219,Bronquiolitis,2
 2026-10-19,146,Pneumònia,3
 2026-11-02,82,Impetigen,3
-2026-10-12,8,Impetigen,3
-2026-10-12,130,Altres IRA,24
+2026-12-07,179,Pneumònia,3
+2026-12-07,5,COVID-19,1
 2026-10-19,167,Impetigen,3
 2026-11-30,212,Faringoamigdalitis estreptocòccica,12
 2026-11-30,177,Faringoamigdalitis estreptocòccica,1
@@ -3801,41 +3783,42 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,177,COVID-19,1
 2026-11-30,179,Faringoamigdalitis estreptocòccica,2
 2026-11-23,93,Altres IRA,131
-2026-10-12,92,Altres IRA,18
 2026-10-26,80,Faringoamigdalitis estreptocòccica,1
-2026-10-12,234,Grip,28
 2026-11-09,171,Altres IRA,191
 2026-11-09,187,Escarlatina,1
+2026-12-07,96,Impetigen,1
 2026-11-16,167,Bronquiolitis,2
 2026-11-30,167,Impetigen,3
 2026-11-16,185,Impetigen,2
 2026-11-23,211,Faringoamigdalitis estreptocòccica,5
 2026-10-26,125,Altres IRA,116
+2026-12-07,102,Faringoamigdalitis,19
 2026-11-02,92,Altres IRA,20
-2026-10-12,130,Faringoamigdalitis estreptocòccica,1
 2026-11-23,90,Faringoamigdalitis,9
 2026-10-19,234,Faringoamigdalitis,36
 2026-11-09,185,Faringoamigdalitis,8
-2026-10-12,179,Altres IRA,16
-2026-10-12,330,Pneumònia,2
 2026-11-16,325,Faringoamigdalitis estreptocòccica,19
 2026-10-26,82,Altres IRA,102
 2026-11-09,146,Impetigen,9
 2026-11-09,80,Altres IRA,27
+2026-12-07,93,Grip,20
 2026-10-26,253,Impetigen,1
+2026-12-07,219,Pneumònia,1
 2026-11-23,237,Altres IRA,38
 2026-11-30,148,Grip,19
-2026-10-12,200,COVID-19,5
+2026-12-07,199,COVID-19,4
+2026-12-07,102,Escarlatina,1
 2026-11-02,98,Altres IRA,81
 2026-11-09,85,Grip,29
 2026-11-16,234,Grip,22
 2026-11-02,330,Grip,7
 2026-11-16,8,Faringoamigdalitis,13
 2026-11-23,124,Faringoamigdalitis estreptocòccica,7
-2026-11-30,142,Pneumònia,6
+2026-11-30,142,Pneumònia,7
 2026-10-19,102,COVID-19,8
+2026-12-07,267,Faringoamigdalitis,11
+2026-12-07,93,Faringoamigdalitis,25
 2026-11-09,173,Altres IRA,105
-2026-10-12,179,Faringoamigdalitis,7
 2026-10-26,103,Grip,8
 2026-10-26,134,Faringoamigdalitis estreptocòccica,12
 2026-11-23,233,Bronquiolitis,2
@@ -3846,43 +3829,41 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,177,Altres IRA,33
 2026-11-02,180,Faringoamigdalitis estreptocòccica,5
 2026-10-26,215,Faringoamigdalitis estreptocòccica,5
-2026-10-19,231,Grip,5
+2026-10-19,231,Grip,6
 2026-11-02,234,Altres IRA,106
-2026-10-12,15,Bronquiolitis,1
 2026-10-19,173,Faringoamigdalitis,15
 2026-10-19,219,Grip,15
 2026-10-19,84,Altres IRA,76
 2026-11-09,90,Pneumònia,5
 2026-10-19,102,Pneumònia,4
-2026-10-12,134,Pneumònia,1
 2026-11-16,101,Altres IRA,65
 2026-11-23,100,Grip,22
+2026-12-07,238,Grip,12
 2026-10-19,5,Impetigen,5
-2026-10-12,254,Impetigen,4
 2026-10-26,88,Bronquiolitis,1
 2026-11-23,377,Faringoamigdalitis estreptocòccica,6
-2026-10-12,187,Grip,3
 2026-11-23,350,Grip,5
 2026-11-23,7,Impetigen,2
 2026-11-23,148,Grip,7
 2026-11-16,173,Bronquiolitis,2
+2026-12-07,253,Faringoamigdalitis estreptocòccica,4
 2026-11-09,187,COVID-19,2
 2026-11-02,409,COVID-19,3
 2026-11-02,351,Altres IRA,146
 2026-11-30,174,Faringoamigdalitis,14
 2026-11-30,88,Grip,9
-2026-10-12,174,Impetigen,1
 2026-11-30,159,Altres IRA,51
 2026-11-09,8,Grip,16
-2026-10-26,119,Faringoamigdalitis,46
+2026-10-26,119,Faringoamigdalitis,47
+2026-12-07,234,Pneumònia,6
+2026-12-07,93,Impetigen,4
 2026-11-02,330,Bronquiolitis,1
+2026-12-07,88,Altres IRA,39
 2026-11-30,330,Grip,13
 2026-10-19,146,Faringoamigdalitis estreptocòccica,12
 2026-11-30,143,Pneumònia,1
 2026-11-09,236,Impetigen,3
 2026-11-16,98,Faringoamigdalitis estreptocòccica,8
-2026-10-12,180,Pneumònia,1
-2026-10-12,101,COVID-19,1
 2026-10-26,238,Altres IRA,80
 2026-11-23,119,COVID-19,5
 2026-11-30,92,Impetigen,1
@@ -3891,18 +3872,17 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,172,Altres IRA,121
 2026-11-16,167,Altres IRA,65
 2026-11-02,217,Pneumònia,2
-2026-10-12,336,Pneumònia,4
+2026-12-07,350,Grip,15
 2026-11-23,102,Grip,18
 2026-11-16,174,Faringoamigdalitis,12
 2026-11-23,187,Bronquiolitis,1
 2026-10-26,254,Pneumònia,2
-2026-10-12,147,Faringoamigdalitis estreptocòccica,6
+2026-12-07,85,Faringoamigdalitis,34
 2026-10-26,167,Faringoamigdalitis,9
 2026-11-23,179,Altres IRA,35
-2026-11-23,325,Altres IRA,173
+2026-11-23,325,Altres IRA,175
 2026-10-26,187,Pneumònia,1
 2026-10-26,208,COVID-19,7
-2026-10-12,330,Bronquiolitis,1
 2026-11-30,350,Faringoamigdalitis estreptocòccica,8
 2026-11-16,127,Pneumònia,3
 2026-10-19,236,Bronquiolitis,1
@@ -3918,25 +3898,27 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,80,Impetigen,2
 2026-11-30,211,Faringoamigdalitis estreptocòccica,7
 2026-10-19,259,Altres IRA,65
-2026-11-23,103,Bronquiolitis,4
+2026-11-23,103,Bronquiolitis,3
 2026-10-26,172,Faringoamigdalitis,27
-2026-10-12,100,Grip,12
+2026-12-07,347,Faringoamigdalitis,1
 2026-11-09,377,Grip,1
+2026-12-07,221,Grip,26
 2026-11-30,351,Escarlatina,3
 2026-10-19,351,Faringoamigdalitis estreptocòccica,9
 2026-11-23,267,Altres IRA,51
 2026-11-09,145,Faringoamigdalitis estreptocòccica,7
 2026-10-19,347,Altres IRA,17
 2026-10-19,267,Faringoamigdalitis,14
-2026-11-30,82,Faringoamigdalitis estreptocòccica,5
-2026-10-12,189,Faringoamigdalitis,33
+2026-11-30,82,Faringoamigdalitis estreptocòccica,6
 2026-11-16,167,Faringoamigdalitis,10
 2026-10-26,125,Grip,13
 2026-10-19,233,Grip,7
 2026-10-19,185,Faringoamigdalitis,7
 2026-11-23,221,Grip,18
 2026-10-26,236,Bronquiolitis,1
+2026-12-07,126,Bronquiolitis,2
 2026-11-02,267,Bronquiolitis,1
+2026-12-07,142,Altres IRA,232
 2026-11-16,212,Pneumònia,1
 2026-11-16,219,Pneumònia,1
 2026-11-02,114,Bronquiolitis,1
@@ -3947,30 +3929,35 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,217,Faringoamigdalitis,7
 2026-11-16,101,COVID-19,1
 2026-11-02,199,Faringoamigdalitis,48
-2026-11-02,336,Altres IRA,113
+2026-11-02,336,Altres IRA,114
 2026-11-09,128,Impetigen,3
+2026-12-07,102,Faringoamigdalitis estreptocòccica,6
 2026-11-30,7,Bronquiolitis,2
 2026-11-02,172,Faringoamigdalitis estreptocòccica,15
 2026-11-09,80,Faringoamigdalitis,3
 2026-10-26,144,Pneumònia,3
 2026-10-26,169,COVID-19,1
+2026-12-07,253,COVID-19,1
 2026-11-23,180,Impetigen,1
 2026-11-23,143,Faringoamigdalitis,32
 2026-11-30,173,COVID-19,2
 2026-11-23,83,Impetigen,2
+2026-12-07,127,COVID-19,3
 2026-10-26,347,Grip,2
 2026-11-30,234,Grip,33
 2026-11-02,142,Pneumònia,9
+2026-12-07,200,Faringoamigdalitis,5
 2026-11-02,167,Bronquiolitis,2
 2026-10-19,185,Grip,1
 2026-11-09,11,Impetigen,1
 2026-11-16,82,Faringoamigdalitis estreptocòccica,6
 2026-10-26,92,Faringoamigdalitis estreptocòccica,6
+2026-12-07,127,Faringoamigdalitis estreptocòccica,3
 2026-11-30,236,Pneumònia,9
 2026-11-23,267,COVID-19,1
 2026-11-16,130,Altres IRA,15
 2026-10-26,236,Grip,4
-2026-10-12,237,COVID-19,2
+2026-12-07,351,Faringoamigdalitis,22
 2026-11-23,330,Escarlatina,1
 2026-11-16,231,Altres IRA,81
 2026-10-26,83,Grip,4
@@ -3983,7 +3970,6 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,8,Faringoamigdalitis estreptocòccica,2
 2026-11-30,212,Faringoamigdalitis,18
 2026-11-02,88,Faringoamigdalitis,10
-2026-10-12,144,COVID-19,6
 2026-11-02,96,Grip,2
 2026-11-16,174,Grip,8
 2026-11-09,174,Pneumònia,1
@@ -3992,45 +3978,38 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,330,Impetigen,2
 2026-11-09,221,Impetigen,5
 2026-11-02,174,Pneumònia,3
-2026-10-12,325,Impetigen,10
 2026-11-09,127,Altres IRA,53
 2026-11-09,15,Impetigen,13
 2026-11-09,146,Grip,10
 2026-11-23,215,COVID-19,1
-2026-10-12,219,COVID-19,8
-2026-10-12,212,Faringoamigdalitis estreptocòccica,4
 2026-11-30,114,Bronquiolitis,2
 2026-11-02,144,Grip,23
 2026-10-19,159,Faringoamigdalitis,5
 2026-11-23,236,Altres IRA,81
 2026-10-26,5,Impetigen,1
 2026-11-09,173,Pneumònia,4
-2026-10-12,15,Faringoamigdalitis,25
-2026-10-12,330,Faringoamigdalitis,20
 2026-11-02,148,Impetigen,8
 2026-11-02,159,Altres IRA,71
 2026-11-09,169,Faringoamigdalitis,1
+2026-12-07,208,Bronquiolitis,1
 2026-11-23,219,Impetigen,1
 2026-11-23,82,Impetigen,2
 2026-11-09,127,COVID-19,2
-2026-10-12,147,Grip,9
 2026-10-19,254,COVID-19,5
-2026-10-12,83,Faringoamigdalitis estreptocòccica,1
-2026-10-12,147,Altres IRA,65
-2026-10-12,325,COVID-19,3
 2026-11-02,134,Faringoamigdalitis estreptocòccica,7
 2026-11-16,133,COVID-19,1
-2026-10-12,88,Grip,5
 2026-11-02,254,COVID-19,4
 2026-11-30,208,Pneumònia,3
 2026-11-02,187,Faringoamigdalitis estreptocòccica,6
+2026-12-07,343,Faringoamigdalitis,5
 2026-11-16,103,Grip,4
+2026-12-07,336,Pneumònia,2
 2026-11-23,215,Faringoamigdalitis,27
 2026-10-26,377,Faringoamigdalitis,6
 2026-10-19,351,Impetigen,2
 2026-10-19,88,Faringoamigdalitis estreptocòccica,3
 2026-11-23,189,COVID-19,2
-2026-11-30,237,Altres IRA,42
+2026-11-30,237,Altres IRA,43
 2026-11-23,125,Pneumònia,5
 2026-10-26,346,Bronquiolitis,1
 2026-11-23,221,Impetigen,3
@@ -4039,11 +4018,9 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,11,Impetigen,6
 2026-11-30,189,Pneumònia,5
 2026-11-16,145,Impetigen,5
-2026-10-12,259,Faringoamigdalitis estreptocòccica,4
 2026-11-23,146,Altres IRA,90
-2026-10-12,145,Pneumònia,3
 2026-11-02,238,COVID-19,3
-2026-10-12,144,Altres IRA,81
+2026-12-07,219,Altres IRA,78
 2026-10-19,143,Impetigen,13
 2026-11-23,93,COVID-19,1
 2026-10-19,103,Pneumònia,5
@@ -4057,21 +4034,22 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,133,Pneumònia,3
 2026-11-02,325,Impetigen,9
 2026-11-16,254,Grip,5
-2026-10-12,143,Faringoamigdalitis,40
 2026-11-23,199,Altres IRA,209
 2026-11-16,84,Bronquiolitis,2
 2026-10-26,189,Impetigen,7
-2026-11-09,90,Altres IRA,85
+2026-11-09,90,Altres IRA,86
 2026-11-16,103,Faringoamigdalitis,30
 2026-11-09,199,Escarlatina,1
 2026-11-02,336,Faringoamigdalitis estreptocòccica,11
+2026-12-07,177,Altres IRA,43
 2026-10-19,5,Pneumònia,3
-2026-10-12,5,Altres IRA,52
 2026-11-30,130,Grip,2
+2026-12-07,85,Bronquiolitis,2
 2026-11-30,221,Pneumònia,3
 2026-10-26,219,Pneumònia,2
 2026-11-23,8,Altres IRA,45
 2026-11-16,88,Grip,1
+2026-12-07,174,Impetigen,1
 2026-10-26,125,Impetigen,5
 2026-11-23,130,COVID-19,1
 2026-11-16,93,Grip,8
@@ -4080,39 +4058,37 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,96,COVID-19,1
 2026-11-30,126,Altres IRA,141
 2026-11-30,208,Impetigen,5
-2026-10-12,343,Altres IRA,19
 2026-11-16,83,Faringoamigdalitis,5
 2026-10-19,253,COVID-19,6
+2026-12-07,258,Impetigen,4
 2026-11-30,254,Impetigen,7
 2026-11-30,189,Impetigen,12
 2026-10-19,5,COVID-19,2
 2026-11-23,82,Pneumònia,4
 2026-11-16,126,Grip,15
-2026-10-12,82,COVID-19,3
 2026-10-19,125,Faringoamigdalitis,15
 2026-11-16,147,Impetigen,2
 2026-11-02,377,Faringoamigdalitis estreptocòccica,7
 2026-11-09,259,Faringoamigdalitis estreptocòccica,3
+2026-12-07,233,Faringoamigdalitis estreptocòccica,3
+2026-12-07,84,Pneumònia,8
 2026-10-26,128,Faringoamigdalitis estreptocòccica,4
 2026-10-26,211,Altres IRA,53
-2026-10-12,336,Impetigen,7
+2026-12-07,15,Bronquiolitis,3
 2026-11-23,134,Faringoamigdalitis estreptocòccica,1
 2026-11-23,212,Faringoamigdalitis estreptocòccica,7
 2026-11-02,93,Grip,26
-2026-10-12,171,Faringoamigdalitis,27
 2026-11-16,147,Faringoamigdalitis,16
-2026-10-12,167,Impetigen,5
 2026-11-09,7,Impetigen,1
-2026-11-30,173,Faringoamigdalitis,26
+2026-12-07,119,Faringoamigdalitis,58
+2026-11-30,173,Faringoamigdalitis,27
 2026-11-16,347,Faringoamigdalitis,4
 2026-11-30,350,Faringoamigdalitis,19
-2026-10-12,159,COVID-19,2
 2026-11-16,144,Faringoamigdalitis estreptocòccica,9
 2026-10-19,90,COVID-19,5
 2026-11-16,147,Grip,4
 2026-10-26,200,COVID-19,2
 2026-10-19,119,COVID-19,4
-2026-10-12,171,COVID-19,9
 2026-10-26,101,Impetigen,2
 2026-11-09,85,Impetigen,6
 2026-11-23,199,Faringoamigdalitis,42
@@ -4127,41 +4103,44 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,124,Faringoamigdalitis,21
 2026-11-30,90,Bronquiolitis,1
 2026-10-19,146,COVID-19,7
-2026-10-12,174,Altres IRA,19
+2026-12-07,96,Faringoamigdalitis estreptocòccica,4
 2026-11-30,133,Faringoamigdalitis estreptocòccica,2
 2026-11-09,180,Altres IRA,15
 2026-10-26,258,Altres IRA,71
+2026-12-07,189,Impetigen,8
 2026-10-19,8,Faringoamigdalitis estreptocòccica,9
 2026-10-26,124,Impetigen,3
 2026-11-23,147,COVID-19,3
 2026-11-16,124,Bronquiolitis,4
-2026-10-12,88,Faringoamigdalitis,14
-2026-10-12,199,Faringoamigdalitis,44
-2026-10-12,148,Escarlatina,1
+2026-12-07,133,Pneumònia,1
 2026-11-30,15,Pneumònia,11
 2026-11-16,142,Escarlatina,1
 2026-11-09,130,Impetigen,2
+2026-12-07,130,Altres IRA,26
 2026-11-16,351,Bronquiolitis,3
 2026-10-19,100,Altres IRA,151
 2026-10-19,88,Bronquiolitis,1
+2026-12-07,377,Altres IRA,45
 2026-11-16,180,Pneumònia,3
 2026-11-09,167,Altres IRA,62
+2026-12-07,253,Altres IRA,54
 2026-11-16,98,Faringoamigdalitis,18
 2026-11-23,119,Escarlatina,1
+2026-12-07,145,COVID-19,1
 2026-11-23,15,COVID-19,4
 2026-10-19,199,Faringoamigdalitis,37
 2026-11-09,145,COVID-19,8
 2026-10-19,234,Grip,23
-2026-10-12,124,Altres IRA,91
+2026-12-07,146,Grip,23
 2026-11-02,212,Faringoamigdalitis estreptocòccica,2
 2026-11-30,90,Impetigen,1
 2026-10-19,174,Faringoamigdalitis,8
-2026-10-12,254,Bronquiolitis,1
 2026-11-23,159,Altres IRA,35
 2026-11-02,199,Faringoamigdalitis estreptocòccica,19
 2026-11-23,7,Bronquiolitis,1
-2026-10-12,200,Faringoamigdalitis,3
+2026-12-07,128,Grip,8
 2026-11-16,15,Impetigen,10
+2026-12-07,8,Faringoamigdalitis estreptocòccica,3
 2026-11-09,84,Pneumònia,6
 2026-11-02,253,Impetigen,4
 2026-11-09,179,Impetigen,1
@@ -4174,26 +4153,28 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,189,COVID-19,6
 2026-11-02,126,Impetigen,4
 2026-11-02,80,Altres IRA,25
-2026-10-12,187,Faringoamigdalitis estreptocòccica,7
 2026-10-26,96,Pneumònia,2
 2026-11-16,258,Altres IRA,75
 2026-10-19,144,Bronquiolitis,1
 2026-11-16,143,Escarlatina,2
 2026-10-26,236,Faringoamigdalitis,21
+2026-12-07,325,Altres IRA,210
 2026-10-26,200,Bronquiolitis,1
 2026-10-19,134,Faringoamigdalitis,18
 2026-10-26,144,Bronquiolitis,2
-2026-11-23,234,Faringoamigdalitis estreptocòccica,14
+2026-11-23,234,Faringoamigdalitis estreptocòccica,13
 2026-11-02,208,Faringoamigdalitis,35
 2026-11-30,189,COVID-19,3
 2026-10-19,130,Grip,2
 2026-11-23,169,Altres IRA,28
 2026-11-23,409,Faringoamigdalitis,11
+2026-12-07,125,COVID-19,3
 2026-11-02,336,Impetigen,11
 2026-11-09,212,Impetigen,2
 2026-11-23,325,COVID-19,2
 2026-11-16,234,Impetigen,7
 2026-11-23,92,Escarlatina,1
+2026-12-07,114,Impetigen,4
 2026-10-19,336,Faringoamigdalitis estreptocòccica,3
 2026-11-16,82,Pneumònia,1
 2026-11-16,200,Pneumònia,1
@@ -4210,9 +4191,8 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,83,Pneumònia,1
 2026-11-23,171,Pneumònia,8
 2026-11-16,103,Faringoamigdalitis estreptocòccica,7
-2026-10-12,180,Faringoamigdalitis,1
 2026-11-16,169,Impetigen,4
-2026-11-02,146,Altres IRA,71
+2026-11-02,146,Altres IRA,70
 2026-10-26,5,Grip,6
 2026-11-16,143,Bronquiolitis,2
 2026-10-26,234,Grip,21
@@ -4221,9 +4201,10 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,93,Faringoamigdalitis,20
 2026-10-19,173,COVID-19,12
 2026-11-02,233,Altres IRA,103
-2026-10-12,169,Faringoamigdalitis,6
+2026-12-07,179,Faringoamigdalitis,6
 2026-11-16,254,Faringoamigdalitis,14
 2026-11-23,90,Bronquiolitis,1
+2026-12-07,143,Altres IRA,205
 2026-11-09,15,Faringoamigdalitis estreptocòccica,23
 2026-10-26,142,Impetigen,12
 2026-11-16,125,Altres IRA,163
@@ -4232,54 +4213,56 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,187,Impetigen,2
 2026-11-02,174,COVID-19,1
 2026-11-30,100,Faringoamigdalitis estreptocòccica,13
+2026-12-07,208,Grip,12
 2026-11-30,254,COVID-19,3
 2026-10-19,82,Faringoamigdalitis,19
 2026-11-02,325,Pneumònia,6
 2026-11-09,103,Grip,9
-2026-11-30,147,Altres IRA,78
+2026-12-07,125,Impetigen,9
+2026-11-30,147,Altres IRA,79
 2026-10-19,142,Escarlatina,1
 2026-10-26,127,Bronquiolitis,1
 2026-11-23,231,Altres IRA,58
 2026-11-02,125,Bronquiolitis,2
 2026-10-26,233,COVID-19,2
 2026-11-09,234,Grip,28
-2026-10-12,185,Faringoamigdalitis estreptocòccica,1
 2026-10-26,84,Faringoamigdalitis estreptocòccica,14
 2026-11-23,174,Grip,7
 2026-11-16,126,Impetigen,2
-2026-10-12,142,Altres IRA,215
+2026-12-07,189,Faringoamigdalitis,41
 2026-11-23,142,Impetigen,11
-2026-10-12,377,Bronquiolitis,1
 2026-10-19,90,Impetigen,2
-2026-10-12,200,Altres IRA,30
 2026-11-02,128,COVID-19,3
 2026-10-19,219,Bronquiolitis,2
 2026-10-19,5,Altres IRA,62
+2026-12-07,142,Pneumònia,3
 2026-11-09,147,Altres IRA,72
-2026-10-12,187,Bronquiolitis,1
 2026-10-19,127,COVID-19,2
 2026-10-26,254,Impetigen,5
 2026-11-16,258,Impetigen,3
+2026-12-07,102,Pneumònia,1
+2026-12-07,346,Grip,8
+2026-12-07,253,Impetigen,4
+2026-12-07,185,Grip,3
 2026-11-09,219,Faringoamigdalitis estreptocòccica,7
 2026-11-02,254,Faringoamigdalitis,16
-2026-10-12,351,Impetigen,2
 2026-10-26,200,Faringoamigdalitis,3
 2026-11-09,169,Grip,2
-2026-10-12,101,Grip,8
 2026-11-09,15,Altres IRA,155
+2026-12-07,217,Altres IRA,21
 2026-10-26,98,Escarlatina,1
 2026-11-16,148,Altres IRA,113
 2026-10-19,133,Altres IRA,33
 2026-10-26,189,Faringoamigdalitis,42
 2026-11-16,237,Faringoamigdalitis estreptocòccica,4
-2026-10-12,11,Grip,1
 2026-11-30,83,Impetigen,1
 2026-11-30,233,Bronquiolitis,3
 2026-11-09,351,Altres IRA,126
-2026-10-12,180,Grip,1
 2026-11-16,84,Impetigen,3
 2026-10-19,179,Faringoamigdalitis,1
+2026-12-07,167,Faringoamigdalitis estreptocòccica,2
 2026-10-19,199,Impetigen,14
+2026-12-07,134,Altres IRA,44
 2026-11-16,93,Altres IRA,120
 2026-11-09,146,Pneumònia,7
 2026-10-19,189,Faringoamigdalitis estreptocòccica,19
@@ -4287,21 +4270,22 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,350,Grip,7
 2026-11-09,126,Bronquiolitis,3
 2026-10-19,346,Pneumònia,1
-2026-10-12,126,Impetigen,10
 2026-10-19,179,COVID-19,2
+2026-12-07,231,Escarlatina,1
 2026-11-30,143,Grip,21
 2026-11-09,101,Faringoamigdalitis,8
 2026-10-26,180,Pneumònia,1
-2026-11-30,142,Grip,49
+2026-12-07,144,Faringoamigdalitis estreptocòccica,12
+2026-11-30,142,Grip,50
 2026-11-02,124,Grip,24
 2026-11-09,219,Faringoamigdalitis,16
+2026-12-07,114,Faringoamigdalitis,13
 2026-11-23,330,Pneumònia,9
 2026-11-16,145,Altres IRA,122
 2026-10-19,167,COVID-19,3
 2026-11-23,80,Grip,2
 2026-11-09,125,Impetigen,5
 2026-11-09,350,Bronquiolitis,3
-2026-10-12,173,COVID-19,12
 2026-11-30,233,Altres IRA,111
 2026-10-26,98,Faringoamigdalitis estreptocòccica,4
 2026-10-19,103,Grip,13
@@ -4314,23 +4298,24 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-23,172,Pneumònia,1
 2026-11-02,15,Faringoamigdalitis estreptocòccica,20
 2026-11-16,98,Altres IRA,62
-2026-10-12,98,Faringoamigdalitis estreptocòccica,5
+2026-12-07,189,Altres IRA,152
 2026-11-02,174,Faringoamigdalitis,7
 2026-11-16,84,Pneumònia,6
+2026-12-07,102,COVID-19,1
 2026-11-09,221,Pneumònia,7
-2026-10-12,221,Grip,20
+2026-12-07,212,Faringoamigdalitis estreptocòccica,10
 2026-10-26,15,Faringoamigdalitis estreptocòccica,22
 2026-11-30,238,Faringoamigdalitis,17
-2026-10-12,80,Bronquiolitis,1
 2026-11-23,258,Pneumònia,4
 2026-11-09,217,Altres IRA,20
 2026-11-23,238,Faringoamigdalitis,11
 2026-11-30,174,Pneumònia,3
 2026-10-19,211,Pneumònia,2
-2026-10-12,83,COVID-19,2
 2026-11-09,211,Grip,10
 2026-10-19,258,Grip,1
+2026-12-07,336,Faringoamigdalitis estreptocòccica,8
 2026-10-26,80,Altres IRA,15
+2026-12-07,169,Altres IRA,37
 2026-11-30,177,Faringoamigdalitis,7
 2026-11-09,101,Faringoamigdalitis estreptocòccica,5
 2026-10-26,351,Altres IRA,119
@@ -4339,18 +4324,15 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,346,COVID-19,1
 2026-10-26,258,Bronquiolitis,2
 2026-11-16,200,COVID-19,1
-2026-10-12,84,Faringoamigdalitis estreptocòccica,11
-2026-10-12,80,COVID-19,7
-2026-10-12,237,Impetigen,1
 2026-11-09,377,Altres IRA,40
 2026-11-16,180,Bronquiolitis,1
-2026-11-30,85,Altres IRA,214
+2026-11-30,85,Altres IRA,213
 2026-10-19,130,Pneumònia,4
 2026-11-16,173,Grip,22
 2026-10-19,8,Grip,11
 2026-10-26,171,Faringoamigdalitis estreptocòccica,19
-2026-10-12,100,Impetigen,5
 2026-11-16,233,Impetigen,5
+2026-12-07,347,Faringoamigdalitis estreptocòccica,1
 2026-11-30,172,Altres IRA,131
 2026-11-23,325,Escarlatina,2
 2026-10-26,82,Pneumònia,11
@@ -4360,13 +4342,14 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,217,Grip,6
 2026-11-16,189,Faringoamigdalitis,33
 2026-11-30,88,Faringoamigdalitis estreptocòccica,3
+2026-12-07,211,Faringoamigdalitis,9
 2026-11-09,100,Faringoamigdalitis,28
 2026-11-30,93,Grip,22
 2026-10-19,114,Altres IRA,56
+2026-12-07,238,Altres IRA,60
 2026-11-02,177,Grip,3
 2026-10-26,346,Faringoamigdalitis estreptocòccica,1
 2026-10-19,144,COVID-19,4
-2026-10-12,169,Altres IRA,19
 2026-10-19,171,Altres IRA,175
 2026-11-30,159,Faringoamigdalitis,9
 2026-11-23,98,Grip,6
@@ -4377,6 +4360,7 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,102,COVID-19,2
 2026-10-26,11,Bronquiolitis,1
 2026-11-09,143,Faringoamigdalitis estreptocòccica,8
+2026-12-07,171,Faringoamigdalitis,35
 2026-11-09,173,Faringoamigdalitis,37
 2026-11-23,93,Faringoamigdalitis estreptocòccica,16
 2026-11-09,100,Impetigen,8
@@ -4390,15 +4374,13 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-19,217,Faringoamigdalitis,4
 2026-11-02,179,Faringoamigdalitis estreptocòccica,3
 2026-11-02,169,Grip,4
-2026-10-12,211,COVID-19,12
+2026-12-07,130,Faringoamigdalitis,6
 2026-11-16,330,Pneumònia,3
 2026-10-19,217,Grip,1
 2026-11-16,221,Altres IRA,94
-2026-10-12,177,COVID-19,2
 2026-11-23,93,Pneumònia,3
 2026-11-02,343,Grip,1
 2026-11-23,127,Grip,10
-2026-10-12,173,Pneumònia,1
 2026-11-16,145,Faringoamigdalitis,30
 2026-11-09,100,Altres IRA,136
 2026-10-26,167,COVID-19,4
@@ -4415,10 +4397,13 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,7,Faringoamigdalitis,14
 2026-11-16,259,Impetigen,1
 2026-11-23,208,Impetigen,4
+2026-12-07,347,Pneumònia,1
 2026-11-02,258,Faringoamigdalitis estreptocòccica,15
+2026-12-07,254,Escarlatina,2
+2026-12-07,199,Impetigen,3
 2026-11-02,221,Altres IRA,90
 2026-11-16,159,COVID-19,2
-2026-10-12,234,Impetigen,14
+2026-12-07,146,Faringoamigdalitis estreptocòccica,14
 2026-11-23,259,Faringoamigdalitis estreptocòccica,6
 2026-11-02,96,Faringoamigdalitis estreptocòccica,2
 2026-10-26,8,Altres IRA,83
@@ -4441,16 +4426,16 @@ data_inici,codi_abs,diagnostic,casos
 2026-10-26,102,Altres IRA,68
 2026-10-19,336,Altres IRA,103
 2026-11-09,200,COVID-19,1
-2026-10-12,103,Altres IRA,68
 2026-11-16,199,Bronquiolitis,1
 2026-10-19,212,Pneumònia,1
 2026-11-23,125,Faringoamigdalitis,18
-2026-10-12,103,COVID-19,3
 2026-11-30,103,Altres IRA,93
 2026-10-26,219,COVID-19,10
 2026-11-16,351,Faringoamigdalitis,20
 2026-11-02,8,Faringoamigdalitis estreptocòccica,4
+2026-12-07,238,Pneumònia,1
 2026-10-19,167,Faringoamigdalitis,14
+2026-12-07,134,Faringoamigdalitis estreptocòccica,4
 2026-10-26,145,Grip,7
 2026-10-26,231,Altres IRA,42
 2026-10-19,231,Faringoamigdalitis estreptocòccica,2
@@ -4462,50 +4447,49 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-02,80,Faringoamigdalitis estreptocòccica,1
 2026-11-02,8,Faringoamigdalitis,17
 2026-10-19,258,Faringoamigdalitis,16
+2026-12-07,103,Grip,15
 2026-10-26,173,Altres IRA,99
 2026-11-09,238,Altres IRA,71
 2026-10-26,238,COVID-19,4
 2026-10-26,98,Impetigen,4
-2026-10-12,7,Altres IRA,25
-2026-10-12,330,Grip,11
+2026-12-07,92,Grip,1
 2026-11-09,11,Faringoamigdalitis,21
 2026-11-02,236,Pneumònia,2
 2026-10-26,330,Bronquiolitis,1
-2026-10-12,267,Impetigen,5
 2026-11-16,174,Impetigen,1
 2026-11-23,350,Impetigen,2
 2026-10-19,84,Impetigen,3
+2026-12-07,343,Altres IRA,24
 2026-11-23,100,Impetigen,6
 2026-10-26,238,Faringoamigdalitis estreptocòccica,8
-2026-10-12,179,Faringoamigdalitis estreptocòccica,2
 2026-10-19,98,COVID-19,2
 2026-11-30,98,Altres IRA,83
 2026-10-19,208,Faringoamigdalitis,33
 2026-10-26,212,Grip,1
 2026-11-02,208,Faringoamigdalitis estreptocòccica,14
-2026-10-12,215,Impetigen,4
 2026-11-30,171,Impetigen,9
 2026-11-02,7,Bronquiolitis,1
 2026-11-16,336,Pneumònia,3
 2026-10-26,187,Faringoamigdalitis estreptocòccica,4
 2026-10-19,172,Faringoamigdalitis,17
-2026-10-12,84,COVID-19,3
+2026-12-07,114,Grip,6
 2026-11-16,200,Faringoamigdalitis estreptocòccica,3
+2026-12-07,124,Faringoamigdalitis,22
 2026-11-02,169,Pneumònia,3
 2026-10-26,8,Faringoamigdalitis,19
 2026-10-19,343,Impetigen,1
 2026-11-30,171,Pneumònia,8
 2026-11-30,145,Faringoamigdalitis estreptocòccica,14
 2026-11-23,350,Altres IRA,116
-2026-10-12,82,Altres IRA,69
 2026-11-16,180,Faringoamigdalitis estreptocòccica,14
 2026-11-30,336,Faringoamigdalitis estreptocòccica,8
+2026-12-07,258,Altres IRA,73
 2026-11-09,177,Escarlatina,2
 2026-11-16,144,Grip,13
 2026-11-16,8,Impetigen,3
-2026-10-12,114,Grip,2
 2026-11-16,212,Altres IRA,33
 2026-11-02,7,Escarlatina,1
+2026-12-07,237,Faringoamigdalitis estreptocòccica,3
 2026-11-02,208,Escarlatina,1
 2026-11-02,171,COVID-19,8
 2026-11-30,98,Faringoamigdalitis estreptocòccica,11
@@ -4520,33 +4504,38 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-09,221,Bronquiolitis,2
 2026-10-26,7,Impetigen,1
 2026-11-02,15,Pneumònia,7
+2026-12-07,343,Faringoamigdalitis estreptocòccica,1
 2026-11-16,172,Pneumònia,7
+2026-12-07,231,Faringoamigdalitis estreptocòccica,5
+2026-12-07,82,Grip,12
 2026-11-02,127,Pneumònia,2
 2026-11-02,174,Faringoamigdalitis estreptocòccica,5
-2026-10-12,350,Impetigen,5
 2026-11-16,330,Faringoamigdalitis estreptocòccica,3
 2026-11-16,167,Pneumònia,2
 2026-10-19,351,Bronquiolitis,3
 2026-10-26,100,Escarlatina,1
 2026-11-23,171,Altres IRA,208
 2026-11-16,134,Grip,1
+2026-12-07,200,Pneumònia,2
 2026-11-23,88,Grip,4
 2026-11-02,330,Altres IRA,86
 2026-11-16,171,COVID-19,1
+2026-12-07,93,Altres IRA,133
 2026-11-30,199,Bronquiolitis,2
 2026-11-09,98,Pneumònia,1
 2026-10-26,147,Impetigen,5
 2026-11-30,259,Bronquiolitis,1
 2026-11-09,217,Pneumònia,2
+2026-12-07,259,Faringoamigdalitis,7
 2026-11-09,258,Altres IRA,62
 2026-11-09,330,Pneumònia,5
 2026-10-19,102,Altres IRA,67
-2026-10-12,199,COVID-19,12
 2026-10-19,350,Pneumònia,6
 2026-11-30,258,Faringoamigdalitis estreptocòccica,6
-2026-11-30,84,Altres IRA,82
-2026-10-12,233,Grip,4
+2026-11-30,84,Altres IRA,81
 2026-11-09,167,Faringoamigdalitis estreptocòccica,8
+2026-12-07,142,Faringoamigdalitis estreptocòccica,5
+2026-12-07,237,Impetigen,1
 2026-11-23,119,Faringoamigdalitis estreptocòccica,20
 2026-11-09,11,Grip,10
 2026-11-02,80,Faringoamigdalitis,3
@@ -4559,15 +4548,14 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-30,146,COVID-19,2
 2026-10-19,351,COVID-19,7
 2026-10-26,177,Faringoamigdalitis,6
-2026-10-26,124,Altres IRA,65
-2026-10-12,336,Escarlatina,1
+2026-10-26,124,Altres IRA,67
 2026-11-09,237,Bronquiolitis,3
 2026-11-02,177,Faringoamigdalitis,5
 2026-11-23,234,Pneumònia,3
 2026-11-16,144,COVID-19,1
 2026-11-23,215,Impetigen,2
 2026-10-19,127,Faringoamigdalitis estreptocòccica,1
-2026-10-12,221,COVID-19,1
+2026-12-07,8,Bronquiolitis,1
 2026-10-19,253,Faringoamigdalitis estreptocòccica,4
 2026-11-16,173,Faringoamigdalitis estreptocòccica,3
 2026-11-30,189,Faringoamigdalitis estreptocòccica,12
@@ -4584,3 +4572,4 @@ data_inici,codi_abs,diagnostic,casos
 2026-11-16,101,Impetigen,1
 2026-11-23,148,COVID-19,3
 2026-10-26,167,Bronquiolitis,1
+2026-12-07,189,COVID-19,2

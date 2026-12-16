@@ -621,16 +621,16 @@
    "icono": "fora-temporada.png"
   },
   "estadoPlaya": {
-   "temperatura": 15,
+   "temperatura": 12,
    "fecha": "22/10/2026",
-   "hora": "19:00",
+   "hora": "04:00",
    "timestampPre": {
     "date": "2026-10-22 16:01:30.000000",
     "timezone_type": 3,
     "timezone": "UTC"
    },
-   "etiquetaCielo": "_21_",
-   "iconoCielo": "icono_2-57(1).png",
+   "etiquetaCielo": "_4_",
+   "iconoCielo": "icono_2-48(1).png",
    "temperaturaAgua": 21,
    "timestampAgua": {
     "date": "2026-08-04 12:00:00.000000",
@@ -640,10 +640,10 @@
    "traduccionCielo": "Cobert"
   },
   "estadoMar": {
-   "alturaolas": 0.3,
-   "direccionolas": 264,
-   "velocidadviento": 3.3,
-   "direccionviento": 219.7,
+   "alturaolas": 0.2,
+   "direccionolas": 253.9,
+   "velocidadviento": 1.2,
+   "direccionviento": 208.5,
    "uvminimo": "0",
    "uvmaximo": "0",
    "uv_max_literal": "Baix",
