@@ -384,12 +384,12 @@
  },
  "oficines_banc": {
   "estat": "ok",
-  "intent": "2026-12-17T08:26:56Z",
-  "ok": "2026-12-17T08:26:56Z",
+  "intent": "2026-12-17T08:42:23Z",
+  "ok": "2026-12-17T08:42:23Z",
   "falla": 0,
   "falla_des": null,
-  "durada": 543,
-  "resum": "Oficinas BdE: 47 fechas (2015-03-31–2026-09-30), nuevas 47; última: 16777 oficinas en España, 443 municipios del ámbito con oficina\n\nNovetat: nou"
+  "durada": 2,
+  "resum": "Oficinas BdE: 47 fechas (2015-03-31–2026-09-30), nuevas 0; última: 16777 oficinas en España, 443 municipios del ámbito con oficina"
  },
  "padro": {
   "estat": "ok",

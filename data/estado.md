@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-17 08:35 UTC
+Última ejecución: 2026-12-17 08:42 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -80,14 +80,12 @@
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-13 16:45 | 2026-12-13 16:45 | mensual |
 | centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | — | — | — | mensual |
 | estudis_cens — INE, cens anual de població: nivell d'estudis per municipi i secció censal | ok | 2026-12-16 10:28 | 2026-12-16 10:28 | anual |
-| oficines_banc — Banco de España, registre d'oficines: oficines bancàries per municipi | ok | 2026-12-17 08:26 | 2026-12-17 08:26 | trimestral |
+| oficines_banc — Banco de España, registre d'oficines: oficines bancàries per municipi | ok | 2026-12-17 08:42 | 2026-12-17 08:42 | trimestral |
 
 ## Detalle de la última ejecución
 
-### oficines_banc: ok (543 s)
+### oficines_banc: ok (2 s)
 
 ```
-Oficinas BdE: 47 fechas (2015-03-31–2026-09-30), nuevas 47; última: 16777 oficinas en España, 443 municipios del ámbito con oficina
-
-Novetat: nou
+Oficinas BdE: 47 fechas (2015-03-31–2026-09-30), nuevas 0; última: 16777 oficinas en España, 443 municipios del ámbito con oficina
 ```
