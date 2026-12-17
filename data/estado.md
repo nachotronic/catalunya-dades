@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-16 10:33 UTC
+Última ejecución: 2026-12-17 08:42 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -64,7 +64,7 @@
 | aigua_bany — Qualitat de les aigües de bany: classificació de cada platja i zona de bany interior des del 2008 i anàlisis de cada temporada (Agència Catalana de l'Aigua, PlatgesCat) | ok | 2026-12-08 19:07 | 2026-12-08 19:07 | anual (anàlisis quinzenals a l'estiu) |
 | aigua — Preu de l'aigua per municipi: subministrament, clavegueram i cànon (Agència Catalana de l'Aigua) | ok | 2026-12-08 19:10 | 2026-12-08 19:10 | anual |
 | liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries (Ministerio de Hacienda, CONPREL) | ok | 2026-12-08 19:10 | 2026-12-08 19:10 | anual |
-| ine_cens — INE, cens anual, índex de preus del lloguer, divorcis i nacionalitzacions | ok | 2026-12-08 19:14 | 2026-12-08 19:14 | anual |
+| ine_cens — INE, cens anual, índex de preus del lloguer, habitatges buits (cens 2021), migracions, PIB provincial, divorcis, matrimonis i nacionalitzacions | ok | 2026-12-08 19:14 | 2026-12-08 19:14 | anual |
 | gbif — GBIF: registres de plantes per municipi i secció censal (FloraCAT, iNaturalist, Pl@ntNet, Anthos i altres) | ok | 2026-12-16 01:50 | 2026-12-16 01:50 | mensual |
 | imv — Seguridad Social (INSS), Ingrés Mínim Vital: dossier mensual per comunitat i província | ok | 2026-12-08 19:10 | 2026-12-08 19:10 | mensual |
 | eurostat — Eurostat: PIB, valor afegit, ocupació, turisme i població de les regions europees (NUTS 3) | ok | 2026-12-08 19:23 | 2026-12-08 19:23 | anual |
@@ -80,11 +80,12 @@
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-13 16:45 | 2026-12-13 16:45 | mensual |
 | centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | — | — | — | mensual |
 | estudis_cens — INE, cens anual de població: nivell d'estudis per municipi i secció censal | ok | 2026-12-16 10:28 | 2026-12-16 10:28 | anual |
+| oficines_banc — Banco de España, registre d'oficines: oficines bancàries per municipi | ok | 2026-12-17 08:42 | 2026-12-17 08:42 | trimestral |
 
 ## Detalle de la última ejecución
 
-### estudis_cens: ok (247 s)
+### oficines_banc: ok (2 s)
 
 ```
-52 provincias, años 2021-2024: 939 municipios y 5117 secciones
+Oficinas BdE: 47 fechas (2015-03-31–2026-09-30), nuevas 0; última: 16777 oficinas en España, 443 municipios del ámbito con oficina
 ```
