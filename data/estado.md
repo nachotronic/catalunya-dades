@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-17 08:42 UTC
+Última ejecución: 2026-12-17 13:39 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -73,8 +73,8 @@
 | hospitals — Ministerio de Sanidad, Catàleg Nacional d'Hospitals: llits, gestió i equips per hospital | ok | 2026-12-08 19:24 | 2026-12-08 19:24 | anual |
 | sinistralitat — Idescat (Departament d'Empresa i Treball): accidents de treball amb baixa per comarca i província | ok | 2026-12-08 19:24 | 2026-12-08 19:24 | anual |
 | comparativa — Catalunya davant d'Espanya: pobresa i desigualtat (INE, ECV), salaris (EAES), cost laboral (ETCL), comerç al detall (ICM), població trimestral per província (ECP), deute de la Generalitat (Banco de España) i llistes d'espera per comunitat (Ministerio de Sanidad, SISLE) | ok | 2026-12-08 19:24 | 2026-12-08 19:24 | mensual/trimestral/semestral |
-| subastes — BOE, Portal de Subastas: subhastes judicials, de l'AEAT, de la Seguretat Social i notarials | ok | 2026-12-10 18:45 | 2026-12-10 18:45 | setmanal |
-| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | ok | 2026-12-10 18:46 | 2026-12-10 18:46 | setmanal |
+| subastes — BOE, Portal de Subastas: subhastes judicials, de l'AEAT, de la Seguretat Social i notarials | ok | 2026-12-17 10:20 | 2026-12-17 10:20 | setmanal |
+| placsp — Plataforma de Contractació del Sector Públic: licitacions que s'executen a la província | ok | 2026-12-17 10:21 | 2026-12-17 10:21 | setmanal |
 | antifrau — Oficina Antifrau de Catalunya, baròmetre de la corrupció (microdades del CEO) | ok | 2026-12-10 09:16 | 2026-12-10 09:16 | biennal |
 | aeat_vivienda — Agencia Tributaria, habitatges declarats a l'IRPF: lloguer als municipis de més de 20.000 habitants | ok | 2026-12-12 10:30 | 2026-12-12 10:30 | anual |
 | afiliats_ss — Seguretat Social, afiliats a l'últim dia del mes per municipi, règim i sector | ok | 2026-12-13 16:45 | 2026-12-13 16:45 | mensual |
@@ -84,8 +84,20 @@
 
 ## Detalle de la última ejecución
 
-### oficines_banc: ok (2 s)
+### subastes: ok (61 s)
 
 ```
-Oficinas BdE: 47 fechas (2015-03-31–2026-09-30), nuevas 0; última: 16777 oficinas en España, 443 municipios del ámbito con oficina
+BOE subastas de inmuebles: 1032 leídas en 60 s; total 6123 (2025-01-02 – 2027-01-04)
+
+Novetat: revisio
+```
+
+### placsp: ok (11852 s)
+
+```
+202612: 420 entradas del ámbito (705 s); total 11328
+2022: 7724 entradas del ámbito (11851 s); total 13306
+tiempo agotado: quedan 4 periodos para la próxima vez
+
+Novetat: revisio
 ```
