@@ -1,11 +1,5 @@
-POST https://www.educacion.gob.es/centros/verProvincias idComunidad=10
-POST https://www.educacion.gob.es/centros/verProvincias idComunidad=11
-POST https://www.educacion.gob.es/centros/verProvincias idComunidad=12
-POST https://www.educacion.gob.es/centros/verProvincias idComunidad=16
-POST https://www.educacion.gob.es/centros/verProvincias idComunidad=17
-POST https://www.educacion.gob.es/centros/verProvincias idComunidad=14
-POST https://www.educacion.gob.es/centros/verProvincias idComunidad=15
-POST https://www.educacion.gob.es/centros/verProvincias idComunidad=18
-POST https://www.educacion.gob.es/centros/verProvincias idComunidad=19
-POST https://www.educacion.gob.es/centros/verProvincias idComunidad=20
-POST https://www.educacion.gob.es/centros/verProvincias idComunidad=21
+https://centrodedescargas.cnig.es/CentroDescargas/catalogo.do?Serie=NGMEP
+https://centrodedescargas.cnig.es/CentroDescargas/buscadorCatalogo.do?codFamilia=NGMEP
+https://centrodedescargas.cnig.es/CentroDescargas/nomenclator-geografico-municipios-entidades-poblacion
+https://www.ign.es/wfs-inspire/ngbe?service=WFS&request=GetCapabilities
+https://www.idee.es/wfs/IGN-ENT/wfs?service=WFS&request=GetCapabilities
