@@ -11,36 +11,29 @@ permissions:
 jobs:
   sonda:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - name: Taules de la liquidació CONPREL (Access)
+        with:
+          repository: nachotronic/girona-dades
+          ref: claude/project-thread-xgp5j9
+      - run: sudo apt-get install -y -qq mdbtools > /dev/null
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Liquidacions 2023-2024 amb seguretat
+        env:
+          AMBITO: todas
         run: |
-          sudo apt-get install -y -qq mdbtools > /dev/null
-          curl -s -o l.zip "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL/Consulta/DescargaFichero?CCAA=&TipoDato=Liquidaciones&Ejercicio=2023&TipoPublicacion=Access"
-          ls -la l.zip; unzip -o -q l.zip -d l; M=$(find l -iname "*.mdb" -o -iname "*.accdb" | head -1); echo "$M"
-          for t in tb_inventario tb_funcional tb_funcional_cons; do mdb-export "$M" "$t" > $t.csv; done
-          pip install -q pandas
-          python3 - <<'PY'
+          rm -rf data/processed/liquidacions
+          python - <<'PY'
+          from fuentes import liquidacions as l
+          l.PRIMER = 2023; l.ANYS_SEG = 3
+          print(l.ejecutar())
           import pandas as pd
-          inv=pd.read_csv("tb_inventario.csv",dtype=str); f=pd.read_csv("tb_funcional.csv",dtype=str); c=pd.read_csv("tb_funcional_cons.csv",dtype=str)
-          for d in (f,c):
-              d["cdfgr"]=d["cdfgr"].str.strip(); d["cdcta"]=d["cdcta"].str.strip(); d["v"]=pd.to_numeric(d["importe"])
-          aj=inv[inv.codente.str.match(r"^\d{5}AA000$")]
-          print("ajuntaments", aj.id.nunique(), "cons ids", c.id.nunique(), "func ids", f.id.nunique())
-          print("len cdfgr", f.cdfgr.str.len().value_counts().to_dict(), "len cdcta", f.cdcta.str.len().value_counts().to_dict())
-          print("idente!=id rows", (f.id!=f.idente).sum())
-          g=f[f.id==f.idente]
-          # mezcla de niveles: mismo id con "13" y "13x"
-          k=g[g.cdfgr.str.startswith("13")]
-          mix=k.groupby("id").cdfgr.apply(lambda s: (s.str.len()==2).any() and (s.str.len()==3).any()).sum()
-          print("ids con 13 y 13x a la vez", mix, "ids con 13x", k[k.cdfgr.str.len()==3].id.nunique(), "ids con solo 13", k[k.cdfgr.str.len()==2].id.nunique())
-          print("ids sin nada de 13 pero con area 1:", g[g.cdfgr=="1"].id.nunique())
-          for cod,nom in (("23050AA000","Jaen"),("17079AA000","Girona"),("28079AA000","Madrid"),("23092AA000","Ubeda"),("17032AA000","Cadaques")):
-              i=inv[inv.codente==cod]
-              if not len(i): print(nom,"no"); continue
-              iid=i.id.iloc[0]; pob=i.poblacion.iloc[0]
-              x=g[g.id==iid]; y=c[c.id==iid]
-              print(nom, iid, pob, "func 13x:", x[x.cdfgr.str.startswith("13")].groupby("cdfgr").v.sum().round(0).to_dict(), "cons 13x:", y[y.cdfgr.str.startswith("13")].groupby("cdfgr").v.sum().round(0).to_dict())
-              print("   cdcta de 132:", x[x.cdfgr=="132"].groupby("cdcta").v.sum().round(0).to_dict())
+          s = pd.read_csv("data/processed/liquidacions/seguretat.csv", dtype={"ine": str})
+          print(s[s.ine.isin(["23050", "17079", "28079", "23092", "41091"])].to_string())
+          print(pd.read_csv("data/processed/liquidacions/seguretat_ref.csv").to_string())
           PY
+          cd data/processed/liquidacions && tar czf /tmp/l.tgz seguretat.csv seguretat_ref.csv && echo "B64START" && base64 -w0 /tmp/l.tgz && echo && echo "B64END"
