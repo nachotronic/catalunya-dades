@@ -14,21 +14,23 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Boletín RCP microdatos y tabla 1.7
+      - name: RCP microdatos por provincia
         run: |
-          sudo apt-get install -y -qq poppler-utils > /dev/null
-          curl -sL -A "Mozilla/5.0" -o b.pdf "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2026_01/EPSAP_Enero_2026.pdf"
-          pdftotext -layout b.pdf b.txt
-          grep -n -iE "guardia civil|polic|fuerzas y cuerpos" b.txt | head -40
-          awk '/Tabla 1\.7/{c++} c>=2 && n<140 {print; n++}' b.txt
-          curl -sL -A "Mozilla/5.0" -o m.zip "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2026_01/Microdatos_Enero_2026.zip"; ls -la m.zip
-          mkdir mz && cd mz && unzip -o -q ../m.zip && ls -laR | head -40
-          for f in $(find . -type f | head -10); do echo "== $f"; file "$f"; head -c 1500 "$f" | iconv -f latin1 -t utf8; echo; done
-          pip -q install openpyxl pandas xlrd > /dev/null
+          curl -sL -A "Mozilla/5.0" -o m.zip "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2026_01/Microdatos_Enero_2026.zip"
+          mkdir mz && cd mz && unzip -o -q ../m.zip
+          pip -q install openpyxl pandas > /dev/null
           python3 - <<'PY'
-          import glob,pandas as pd
-          for f in glob.glob('**/*',recursive=True):
-              if f.lower().endswith(('xlsx','xls')):
-                  x=pd.read_excel(f,sheet_name=None,nrows=15)
-                  for k,v in x.items(): print('##',f,k,v.shape); print(v.head(12).to_string()[:3000])
+          import pandas as pd
+          pd.set_option('display.width',250); pd.set_option('display.max_colwidth',70)
+          d=pd.read_excel('Agrupaciones_Total_Enero_2026.xlsx',sheet_name='Datos')
+          print(d.columns.tolist(), d.shape)
+          v=d.columns[-1]
+          print(d.groupby(['TIPO_ADMINISTRACION','SUBTIPO_ADMINISTRACION'])[v].sum().to_string())
+          e=d[d.TIPO_ADMINISTRACION.str.contains('ESTADO')]
+          print(e.groupby(['SUBTIPO_ADMINISTRACION','TIPO_ORGANISMO'])[v].sum().to_string())
+          g=e[e.NOMBRE_ORGANISMO.astype(str).str.contains('GUARDIA|POLIC|FUERZAS ARMADAS|DEFENSA',regex=True)]
+          print(g.groupby(['NOMBRE_ORGANISMO'])[v].sum().to_string())
+          print(g.groupby(['NOMBRE_ORGANISMO','PROVINCIA'])[v].sum().unstack(0).to_string())
+          for c in ['TIPO_PERSONAL','SUBTIPO_PERSONAL','PROVINCIA']: print(c, d[c].unique()[:70])
+          print(d.columns[9:].tolist()); print(d.iloc[:3,9:].to_string())
           PY
