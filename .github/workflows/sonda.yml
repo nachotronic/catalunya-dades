@@ -11,58 +11,21 @@ permissions:
 jobs:
   sonda:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Baixar cada URL i ensenyar text i enllaços
+      - name: Taules de la liquidació CONPREL (Access)
         run: |
-          pip install -q beautifulsoup4 lxml requests openpyxl
-          python - <<'PY'
-          import requests, re
-          from bs4 import BeautifulSoup
-          ses = requests.Session()
-          ses.headers["User-Agent"] = "Mozilla/5.0"
-          from urllib.parse import parse_qsl
-          for l in [l.strip() for l in open(".github/sonda.txt") if l.strip().startswith(("http", "POST "))]:
-              post = l.startswith("POST ")
-              u, _, dades = (l[5:] if post else l).partition(" ")
-              print("=" * 30, u)
-              try:
-                  r = ses.post(u, data=dict(parse_qsl(dades)), timeout=60) if post else ses.get(u, timeout=60)
-              except Exception as e:
-                  print("ERROR", e); continue
-              print("HTTP", r.status_code, r.headers.get("content-type"), len(r.content), r.url, [h.url for h in r.history], dict(ses.cookies))
-              if r.content[:2] == b"PK":
-                  import io, openpyxl
-                  wb = openpyxl.load_workbook(io.BytesIO(r.content), read_only=True)
-                  for ws in wb.worksheets:
-                      print("SHEET", ws.title, ws.max_row, ws.max_column)
-                      for i, row in enumerate(ws.iter_rows(values_only=True)):
-                          if i < 14 or i % 2000 == 0:
-                              print("XROW", i, [str(c)[:30] for c in row[:25]])
-                  continue
-              import re as _re
-              print("URLS", sorted(set(_re.findall(r"[\"'](/?[\w./-]*\.do[^\"']*|[\w/-]*(?:buscar|export|excel|csv|listado)[\w./?=&-]*)[\"']", r.text, _re.I)))[:80])
-              if "javascript" in (r.headers.get("content-type") or "") or u.endswith(".js"):
-                  print("JSURLS", sorted(set(_re.findall(r"[\"'](/?[\w./-]*\.do[^\"']*|[\w/-]*(?:buscar|export|excel|csv|listado)[\w./?=&-]*)[\"']", r.text, _re.I)))[:80])
-                  print(r.text[:6000])
-                  continue
-              s = BeautifulSoup(r.content, "lxml")
-              for sc in s.find_all("script"):
-                  if sc.string and sc.string.strip():
-                      print("INLINE", sc.string.strip()[:4000])
-              for fo in s.find_all("form"):
-                  print("FORM", fo.get("action"), fo.get("method"), [(i.get("name"), i.get("value")) for i in fo.find_all(["input", "select"])][:30])
-              print(re.sub(r"\s+", " ", s.get_text(" "))[:3000])
-              for t in s.find_all("table"):
-                  if t.find("table"):
-                      continue
-                  for tr in t.find_all("tr")[:6]:
-                      print("ROW", [c.get_text(" ", strip=True)[:40] for c in tr.find_all(["td", "th"])])
-              for t in s.find_all(["a", "iframe", "frame", "form", "script"]):
-                  h = t.get("href") or t.get("src") or t.get("action")
-                  if h:
-                      print("LINK", t.name, h, "|", t.get_text(" ", strip=True)[:80])
-              for f in s.find_all(["select", "input"]):
-                  print("FIELD", f.name, f.get("name"), f.get("value"), [(o.get("value"), o.get_text(" ", strip=True)[:30]) for o in f.find_all("option")][:12] if f.name == "select" else "")
+          sudo apt-get install -y -qq mdbtools > /dev/null
+          curl -s -o l.zip "https://serviciostelematicosext.hacienda.gob.es/SGFAL/CONPREL/Consulta/DescargaFichero?CCAA=&TipoDato=Liquidaciones&Ejercicio=2023&TipoPublicacion=Access"
+          ls -la l.zip; unzip -o -q l.zip -d l; M=$(find l -iname "*.mdb" -o -iname "*.accdb" | head -1); echo "$M"
+          mdb-tables -1 "$M"
+          for t in $(mdb-tables -1 "$M"); do echo "== $t"; mdb-export "$M" "$t" | head -4; done
+          F=$(mdb-tables -1 "$M" | grep -i func | head -1); echo "FUNC $F"
+          mdb-export "$M" "$F" > f.csv; wc -l f.csv
+          python3 - <<'PY'
+          import pandas as pd
+          f=pd.read_csv("f.csv",dtype=str); print(f.columns.tolist()); print(f.head(20).to_string())
+          for c in f.columns:
+              print(c, f[c].nunique(), f[c].dropna().unique()[:25].tolist())
           PY
