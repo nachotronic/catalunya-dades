@@ -1,0 +1,676 @@
+ine,data,nom,hosp,t_hosp,autov,t_autov,m5,t5,m20,t20,m50,t50,degurba,fua
+08001,2026-12-21,Abrera,Fundacio Hospital Sant Joan de Deu,11.8,A-2,2.5,Abrera,0.0,Esparreguera,7.7,Terrassa,17.8,Intermedio,Barcelona
+08002,2026-12-21,Aguilar de Segarra,Clinica Sant Josep,22.9,C-25,5.4,Sant Joan de Vilatorrada,18.5,Manresa,22.0,Manresa,22.0,Rural,
+08003,2026-12-21,Alella,Centre Sociosanitari Can Torras,1.4,C-32,0.4,Alella,0.0,El Masnou,5.6,Badalona,7.2,Urbano,Barcelona
+08004,2026-12-21,Alpens,Hospital  de  Sant  Jaume,31.4,C-17,13.0,Torelló,26.4,Manlleu,31.1,Manresa,58.5,Rural,
+08005,2026-12-21,"Ametlla del Vallès, L'",Centre Polivalent Can Fosc,4.2,C-17,2.8,L'Ametlla del Vallès,0.0,Les Franqueses del Vallès,9.2,Granollers,13.6,Intermedio,Barcelona
+08006,2026-12-21,Arenys de Mar,Hospital de Mataro,13.4,C-32,1.4,Arenys de Mar,0.0,Mataró,17.4,Mataró,17.4,Intermedio,Barcelona
+08007,2026-12-21,Arenys de Munt,Hospital de Mataro,11.1,C-32,1.8,Arenys de Munt,0.0,Mataró,16.6,Mataró,16.6,Intermedio,Barcelona
+08008,2026-12-21,Argençola,Hospital D'Igualada,17.6,A-2,4.2,Cervera,21.2,Igualada,21.7,Manresa,43.6,Rural,
+08009,2026-12-21,Argentona,Ita Maresme,4.2,C-60,2.3,Argentona,0.0,Vilassar de Mar,11.2,Mataró,13.9,Intermedio,Barcelona
+08010,2026-12-21,Artés,Hospital de Sant Joan de Deu (Manresa),19.0,C-25,1.8,Artés,0.0,Manresa,18.6,Manresa,18.6,Intermedio,Manresa
+08011,2026-12-21,Avià,Hospital Comarcal de Sant Bernabé,8.8,C-16,3.9,Berga,8.7,Manresa,40.5,Manresa,40.5,Intermedio,
+08012,2026-12-21,Avinyó,Hospital de Sant Joan de Deu (Manresa),22.6,C-25,1.9,Artés,9.2,Manresa,22.2,Manresa,22.2,Rural,
+08013,2026-12-21,Avinyonet del Penedès,Centre Sociosanitari Ricard Fortuny,10.0,AP-7N,6.5,Sant Sadurní d'Anoia,13.3,Vilafranca del Penedès,13.9,Cornellà de Llobregat,32.1,Rural,Barcelona
+08014,2026-12-21,Aiguafreda,Centre Polivalent Can Fosc,15.0,C-17,0.8,Centelles,9.9,Les Franqueses del Vallès,20.0,Granollers,23.4,Rural,Barcelona
+08015,2026-12-21,Badalona,Hospital Municipal de Badalona,0.3,C-31,0.9,Badalona,0.0,Badalona,0.0,Badalona,0.0,Urbano,Barcelona
+08016,2026-12-21,Bagà,Hospital Comarcal de Sant Bernabé,20.2,C-16,19.1,Berga,20.9,Manresa,55.1,Manresa,55.1,Rural,
+08017,2026-12-21,Balenyà,Hospital de La Santa Creu,15.6,C-17,1.2,Centelles,4.2,Vic,16.4,Granollers,27.1,Intermedio,Barcelona
+08018,2026-12-21,Balsareny,Residencia Puig-Reig,13.1,C-16,1.8,Navàs,5.4,Manresa,20.4,Manresa,20.4,Rural,Manresa
+08019,2026-12-21,Barcelona,Hospital Clinic de Barcelona,9.6,B-10,6.1,Barcelona,0.0,Barcelona,0.0,Barcelona,0.0,Urbano,Barcelona
+08020,2026-12-21,Begues,Hospital de Viladecans,16.0,C-32,13.0,Begues,0.0,Gavà,13.7,Castelldefels,18.7,Intermedio,Barcelona
+08021,2026-12-21,Bellprat,Hospital D'Igualada,23.5,A-2,15.0,Santa Margarida de Montbui,26.1,Igualada,27.6,Manresa,49.5,Rural,
+08022,2026-12-21,Berga,Hospital Comarcal de Sant Bernabé,4.3,C-16,4.2,Berga,0.0,Manresa,40.8,Manresa,40.8,Intermedio,
+08023,2026-12-21,Bigues i Riells del Fai,Centre Polivalent Can Fosc,10.9,C-17,8.7,Bigues i Riells del Fai,0.0,Les Franqueses del Vallès,15.9,Granollers,20.3,Intermedio,Barcelona
+08024,2026-12-21,Borredà,Hospital Comarcal de Sant Bernabé,17.8,C-16,16.2,Berga,17.9,Manlleu,45.7,Manresa,52.7,Rural,
+08025,2026-12-21,"Bruc, El",Hospital D'Igualada,14.8,A-2,0.7,Esparreguera,8.8,Esparreguera,8.8,Terrassa,22.4,Rural,Barcelona
+08026,2026-12-21,"Brull, El",Hospital de La Santa Creu,25.1,C-17,10.9,Tona,13.6,Vic,25.2,Granollers,40.6,Rural,
+08027,2026-12-21,"Cabanyes, Les",Hospital Comarcal de L'Alt Penedes.,2.6,AP-7N,7.6,Vilafranca del Penedès,6.6,Vilafranca del Penedès,6.6,Vilanova i la Geltrú,26.0,Rural,Barcelona
+08028,2026-12-21,Cabrera d'Anoia,Hospital Comarcal de L'Alt Penedes.,15.6,A-2,12.1,Capellades,10.3,Vilafranca del Penedès,20.0,Manresa,34.4,Rural,Barcelona
+08029,2026-12-21,Cabrera de Mar,Casal de Curacio,9.8,C-32,5.3,Vilassar de Mar,8.9,Vilassar de Mar,8.9,Mataró,15.1,Intermedio,Barcelona
+08030,2026-12-21,Cabrils,Casal de Curacio,7.0,C-32,9.0,Cabrils,0.0,Vilassar de Mar,7.0,Mataró,18.7,Urbano,Barcelona
+08031,2026-12-21,Calaf,Hospital D'Igualada,23.2,C-25,0.6,Sant Joan de Vilatorrada,22.0,Manresa,25.5,Manresa,25.5,Rural,
+08032,2026-12-21,Caldes d'Estrac,Hospital de Mataro,9.2,C-32,1.6000000000000003,Sant Vicenç de Montalt,5.5,Mataró,13.2,Mataró,13.2,Intermedio,Barcelona
+08033,2026-12-21,Caldes de Montbui,Residencia Santa Susanna,0.5,C-59,8.4,Caldes de Montbui,0.0,Castellar del Vallès,14.2,Mollet del Vallès,18.5,Intermedio,Barcelona
+08034,2026-12-21,Calders,Hospital de Sant Joan de Deu (Manresa),21.2,C-25,7.6,Artés,5.7,Manresa,23.3,Manresa,23.3,Rural,
+08035,2026-12-21,Calella,Hospital Comarcal Sant Jaume de Calella,0.2,C-32,2.5,Calella,0.0,Pineda de Mar,5.6,Mataró,24.3,Intermedio,Barcelona
+08036,2026-12-21,Calonge de Segarra,Hospital D'Igualada,23.4,C-25,0.5,Cervera,20.9,Manresa,25.0,Manresa,25.0,Rural,
+08037,2026-12-21,Calldetenes,Clinica Sant Josep,4.6,C-25,1.5,Vic,6.2,Vic,6.2,Manresa,44.7,Intermedio,
+08038,2026-12-21,Callús,Clinica Sant Josep,12.0,C-25,5.2,Sant Joan de Vilatorrada,6.1,Manresa,11.1,Manresa,11.1,Rural,Manresa
+08039,2026-12-21,Campins,Centre Sociosanitari Verge del Puig,6.5,C-25,10.7,Sant Celoni,6.8,Les Franqueses del Vallès,30.2,Manresa,30.9,Rural,
+08040,2026-12-21,Canet de Mar,Hospital Comarcal Sant Jaume de Calella,10.0,C-32,5.3,Canet de Mar,0.0,Pineda de Mar,15.8,Mataró,21.4,Intermedio,Barcelona
+08041,2026-12-21,Canovelles,"Mutua de Granollers, Mutua de Previsio Social A Prima Fixa",5.2,C-17,0.8,Canovelles,0.0,Les Franqueses del Vallès,5.2,Granollers,5.8,Urbano,Barcelona
+08042,2026-12-21,Cànoves i Samalús,Centre Polivalent Can Fosc,13.8,C-17,9.8,Sant Antoni de Vilamajor,8.3,Les Franqueses del Vallès,12.5,Granollers,17.6,Rural,Barcelona
+08043,2026-12-21,Canyelles,Centre Sociosanitari Ricard Fortuny,8.8,C-15,0.4,Canyelles,0.0,Sant Pere de Ribes,9.1,Vilanova i la Geltrú,15.3,Rural,Barcelona
+08044,2026-12-21,Capellades,Hospital D'Igualada,17.8,A-2,10.4,Capellades,0.0,Igualada,21.6,Manresa,32.4,Intermedio,Barcelona
+08045,2026-12-21,Capolat,Hospital Comarcal de Sant Bernabé,16.0,C-16,16.0,Berga,15.1,Manresa,52.1,Manresa,52.1,Rural,
+08046,2026-12-21,Cardedeu,Centre Polivalent Can Fosc,10.8,AP-7N,3.6,Cardedeu,0.0,Les Franqueses del Vallès,8.3,Granollers,11.1,Intermedio,Barcelona
+08047,2026-12-21,Cardona,"Centre Sanitari del Solsones, Fpc",23.4,C-25,24.3,Súria,20.6,Manresa,31.0,Manresa,31.0,Rural,
+08048,2026-12-21,Carme,Hospital D'Igualada,17.5,A-2,13.9,Capellades,11.7,Igualada,21.3,Manresa,38.3,Rural,Barcelona
+08049,2026-12-21,Casserres,Sar Mont Marti,6.0,C-16,3.2,Berga,15.4,Manresa,36.3,Manresa,36.3,Rural,
+08050,2026-12-21,Castellar del Riu,Hospital Comarcal de Sant Bernabé,13.2,C-16,19.2,Berga,12.3,Manresa,49.3,Manresa,49.3,Rural,
+08051,2026-12-21,Castellar del Vallès,Residencia Santa Susanna,13.2,C-58C,11.9,Castellar del Vallès,0.0,Castellar del Vallès,0.0,Sabadell,15.9,Intermedio,Barcelona
+08052,2026-12-21,Castellar de n'Hug,Hospital de Campdevanol,29.4,C-16,31.7,Berga,34.1,Manresa,68.3,Manresa,68.3,Rural,
+08053,2026-12-21,Castellbell i el Vilar,Clinica Sant Josep,15.9,C-16,5.3,Sant Vicenç de Castellet,8.3,Manresa,16.5,Manresa,16.5,Rural,Barcelona
+08054,2026-12-21,Castellbisbal,Hospital Universitari General de Catalunya,15.4,A-2,5.7,Castellbisbal,0.0,Sant Andreu de la Barca,10.6,Rubí,17.1,Intermedio,Barcelona
+08055,2026-12-21,Castellcir,Residencia Santa Susanna,24.8,C-17,22.4,Moià,12.1,Santa Perpètua de Mogoda,36.5,Mollet del Vallès,37.5,Rural,
+08056,2026-12-21,Castelldefels,Hospital de Viladecans,12.1,C-32,1.9,Castelldefels,0.0,Castelldefels,0.0,Castelldefels,0.0,Urbano,Barcelona
+08057,2026-12-21,Castell de l'Areny,Hospital Comarcal de Sant Bernabé,16.6,C-16,16.0,Berga,16.7,Manresa,51.5,Manresa,51.5,Rural,
+08058,2026-12-21,Castellet i la Gornal,Hospital del Vendrell,4.9,C-32,5.1,L'Arboç,3.2,El Vendrell,8.3,Vilanova i la Geltrú,20.3,Rural,Barcelona
+08059,2026-12-21,Castellfollit del Boix,Hospital D'Igualada,17.1,A-2,8.5,Vilanova del Camí,17.2,Igualada,21.3,Manresa,22.6,Rural,
+08060,2026-12-21,Castellfollit de Riubregós,Hospital D'Igualada,29.5,C-25,6.5,Guissona,18.1,Manresa,31.1,Manresa,31.1,Rural,
+08061,2026-12-21,Castellgalí,Clinica Sant Josep,12.8,C-16,11.7,Sant Vicenç de Castellet,8.5,Manresa,13.4,Manresa,13.4,Intermedio,Barcelona
+08062,2026-12-21,Castellnou de Bages,Hospital de Sant Joan de Deu (Manresa),35.0,C-25,41.2,Santpedor,21.7,Manresa,35.7,Manresa,35.7,Rural,Manresa
+08063,2026-12-21,Castellolí,Hospital D'Igualada,10.3,A-2,0.0,Vilanova del Camí,10.4,Igualada,14.5,Manresa,25.4,Rural,Barcelona
+08064,2026-12-21,Castellterçol,Residencia Santa Susanna,20.4,C-17,17.8,Moià,7.3,Santa Perpètua de Mogoda,32.1,Mollet del Vallès,33.1,Rural,Barcelona
+08065,2026-12-21,Castellví de la Marca,Centre Sociosanitari Ricard Fortuny,11.4,AP-7N,6.6,L'Arboç,9.3,Vilafranca del Penedès,11.0,Vilanova i la Geltrú,26.3,Rural,Barcelona
+08066,2026-12-21,Castellví de Rosanes,Parc Sanitari Sant Joan de Deu-Serveis Sanitaris Centre Penitenciari Brians-2,21.0,AP-7N,8.1,Martorell,9.6,Martorell,9.6,Rubí,27.3,Rural,Barcelona
+08067,2026-12-21,Centelles,Hospital de La Santa Creu,17.7,C-17,2.5,Centelles,0.0,Vic,18.5,Granollers,28.4,Intermedio,Barcelona
+08068,2026-12-21,Cervelló,"Centre Medic Molins, Sl",12.6,B-24,2.0,Cervelló,0.0,Sant Vicenç dels Horts,12.7,Cornellà de Llobregat,19.8,Intermedio,Barcelona
+08069,2026-12-21,Collbató,Fundacio Hospital Sant Joan de Deu,16.7,A-2,0.9,Esparreguera,8.4,Esparreguera,8.4,Terrassa,22.0,Rural,Barcelona
+08070,2026-12-21,Collsuspina,Hospital de La Santa Creu,21.7,C-17,10.2,Moià,8.9,Vic,22.5,Manresa,40.4,Rural,
+08071,2026-12-21,Copons,Hospital D'Igualada,12.3,A-2,3.3,Igualada,16.4,Igualada,16.4,Manresa,36.7,Rural,Barcelona
+08072,2026-12-21,Corbera de Llobregat,"Centre Medic Molins, Sl",14.5,B-24,7.9,Corbera de Llobregat,0.0,Sant Vicenç dels Horts,14.6,Cornellà de Llobregat,22.1,Intermedio,Barcelona
+08073,2026-12-21,Cornellà de Llobregat,Prytanis Sant Boi Centre Sociosanitari,7.4,A-2,1.0,Cornellà de Llobregat,0.0,Cornellà de Llobregat,0.0,Cornellà de Llobregat,0.0,Urbano,Barcelona
+08074,2026-12-21,Cubelles,Hospital Sant Antoni Abat - Consorci Sanitari del Garraf.,9.6,C-31,0.7,Cubelles,0.0,Vilanova i la Geltrú,10.3,Vilanova i la Geltrú,10.3,Intermedio,Barcelona
+08075,2026-12-21,Dosrius,Hospital de Mataro,13.4,C-60,3.8,Dosrius,0.0,Vilassar de Mar,17.7,Mataró,19.4,Rural,Barcelona
+08076,2026-12-21,Esparreguera,Fundacio Hospital Sant Joan de Deu,13.4,A-2,1.9,Esparreguera,0.0,Esparreguera,0.0,Terrassa,18.7,Intermedio,Barcelona
+08077,2026-12-21,Esplugues de Llobregat,Clinica Nostra Senyora de Guadalupe,0.0,C-32,1.9,Esplugues de Llobregat,0.0,Esplugues de Llobregat,0.0,L'Hospitalet de Llobregat,9.4,Urbano,Barcelona
+08078,2026-12-21,"Espunyola, L'",Hospital Comarcal de Sant Bernabé,14.0,C-16,9.4,Berga,13.9,Manresa,44.3,Manresa,44.3,Rural,
+08079,2026-12-21,"Estany, L'",Hospital de La Santa Creu,21.7,C-25,5.7,Moià,7.2,Vic,22.6,Manresa,33.2,Rural,
+08080,2026-12-21,Fígols,Hospital Comarcal de Sant Bernabé,15.7,C-16,13.7,Berga,16.4,Manresa,50.6,Manresa,50.6,Rural,
+08081,2026-12-21,Fogars de Montclús,Centre Sociosanitari Verge del Puig,7.1,AP-7N,11.3,Sant Celoni,7.3,Les Franqueses del Vallès,30.8,Granollers,31.4,Rural,
+08082,2026-12-21,Fogars de la Selva,Hospital de Sant Celoni.,19.4,AP-7N,1.7,Tordera,7.7,Blanes,19.1,Granollers,33.7,Rural,
+08083,2026-12-21,Folgueroles,Clinica Sant Josep,10.6,C-25,2.5,Roda de Ter,11.4,Vic,12.1,Manresa,46.5,Rural,
+08084,2026-12-21,Fonollosa,Clinica Sant Josep,22.1,C-25,6.6,Sant Joan de Vilatorrada,16.2,Manresa,21.2,Manresa,21.2,Rural,Manresa
+08085,2026-12-21,Font - rubí,Hospital Comarcal de L'Alt Penedes.,10.0,AP-7N,13.0,Vilafranca del Penedès,13.7,Vilafranca del Penedès,13.7,Vilanova i la Geltrú,30.8,Rural,Barcelona
+08086,2026-12-21,"Franqueses del Vallès, Les",Centre Polivalent Can Fosc,4.9,C-17,4.0,Les Franqueses del Vallès,0.0,Les Franqueses del Vallès,0.0,Granollers,6.6,Urbano,Barcelona
+08087,2026-12-21,Gallifa,Residencia Santa Susanna,19.2,C-59,24.4,Sant Feliu de Codines,8.3,Castellar del Vallès,21.9,Mollet del Vallès,31.8,Rural,Barcelona
+08088,2026-12-21,"Garriga, La",Centre Polivalent Can Fosc,5.3,C-17,1.7,La Garriga,0.0,Les Franqueses del Vallès,8.3,Granollers,14.5,Intermedio,Barcelona
+08089,2026-12-21,Gavà,Hospital de Viladecans,5.0,C-32,3.9,Gavà,0.0,Gavà,0.0,Viladecans,5.7,Urbano,Barcelona
+08090,2026-12-21,Gaià,Residencia Puig-Reig,15.2,C-16,5.9,Navàs,5.9,Manresa,29.0,Manresa,29.0,Rural,
+08091,2026-12-21,Gelida,Centre Sociosanitari Ricard Fortuny,20.0,AP-7N,2.7,Gelida,0.0,Martorell,13.5,Rubí,23.6,Intermedio,Barcelona
+08092,2026-12-21,Gironella,Hospital Comarcal de Sant Bernabé,10.8,C-16,1.3,Berga,12.3,Manresa,34.3,Manresa,34.3,Rural,
+08093,2026-12-21,Gisclareny,Hospital Comarcal de Sant Bernabé,30.3,C-16,32.7,Berga,31.0,Manresa,65.2,Manresa,65.2,Rural,
+08094,2026-12-21,"Granada, La",Hospital Comarcal de L'Alt Penedes.,5.1,AP-7N,5.6,Vilafranca del Penedès,9.6,Vilafranca del Penedès,9.6,Vilanova i la Geltrú,23.0,Rural,Barcelona
+08095,2026-12-21,Granera,Residencia Santa Susanna,30.4,C-17,26.1,Moià,17.4,Castellar del Vallès,23.2,Sabadell,35.8,Rural,
+08096,2026-12-21,Granollers,"Mutua de Granollers, Mutua de Previsio Social A Prima Fixa",1.0,AP-7N,4.2,Granollers,0.0,Granollers,0.0,Granollers,0.0,Urbano,Barcelona
+08097,2026-12-21,Gualba,Centre Sociosanitari Verge del Puig,13.1,AP-7N,11.3,Sant Celoni,13.2,Les Franqueses del Vallès,32.4,Granollers,33.1,Rural,Barcelona
+08098,2026-12-21,Sant Salvador de Guardiola,Clinica Sant Josep,12.0,C-25,8.2,Manresa,10.5,Manresa,10.5,Manresa,10.5,Rural,Manresa
+08099,2026-12-21,Guardiola de Berguedà,Hospital Comarcal de Sant Bernabé,16.8,C-16,14.4,Berga,17.5,Manresa,51.7,Manresa,51.7,Rural,
+08100,2026-12-21,Gurb,Hospital de La Santa Creu,9.9,C-17,3.8,Vic,10.8,Vic,10.8,Manresa,36.9,Rural,
+08101,2026-12-21,"Hospitalet de Llobregat, L'",Hospital General de L'Hospitalet,7.5,C-32,3.7,L'Hospitalet de Llobregat,0.0,L'Hospitalet de Llobregat,0.0,L'Hospitalet de Llobregat,0.0,Urbano,Barcelona
+08102,2026-12-21,Igualada,Fundacio Sanitaria Sant Josep,2.4,A-2,4.2,Igualada,0.0,Igualada,0.0,Manresa,35.7,Urbano,Barcelona
+08103,2026-12-21,Jorba,Hospital D'Igualada,8.8,A-2,0.7,Igualada,12.9,Igualada,12.9,Manresa,34.8,Rural,Barcelona
+08104,2026-12-21,"Llacuna, La",Fundacio Sanitaria Sant Josep,24.9,A-2,22.9,Santa Margarida de Montbui,19.9,Igualada,24.3,Manresa,46.3,Rural,Barcelona
+08105,2026-12-21,"Llagosta, La",Hospital Sociosanitari de Mollet,9.7,C-17,2.9,La Llagosta,0.0,Montcada i Reixac,8.5,Mollet del Vallès,8.7,Intermedio,Barcelona
+08106,2026-12-21,Llinars del Vallès,Centre Polivalent Can Fosc,19.8,AP-7N,6.5,Llinars del Vallès,0.0,Les Franqueses del Vallès,17.3,Granollers,20.1,Intermedio,Barcelona
+08107,2026-12-21,Lliçà d'Amunt,"Mutua de Granollers, Mutua de Previsio Social A Prima Fixa",9.1,C-17,5.0,Lliçà d'Amunt,0.0,Granollers,8.4,Granollers,8.4,Intermedio,Barcelona
+08108,2026-12-21,Lliçà de Vall,Hospital de Sabadell,19.6,C-17,2.2,Lliçà de Vall,0.0,Mollet del Vallès,11.7,Mollet del Vallès,11.7,Intermedio,Barcelona
+08109,2026-12-21,Lluçà,Residencia Puig-Reig,23.0,C-17,16.2,Berga,25.7,Vic,31.3,Manresa,46.9,Rural,
+08110,2026-12-21,Malgrat de Mar,Hospital de Sant Jaume,13.8,C-32,6.4,Malgrat de Mar,0.0,Pineda de Mar,10.6,Mataró,32.9,Intermedio,Barcelona
+08111,2026-12-21,Malla,Hospital de La Santa Creu,9.0,C-17,0.6,Tona,7.5,Vic,9.8,Manresa,39.4,Rural,
+08112,2026-12-21,Manlleu,Hospital  de  Sant  Jaume,0.3,C-25,4.5,Manlleu,0.0,Manlleu,0.0,Manresa,43.5,Intermedio,
+08113,2026-12-21,Manresa,Clinica Sant Josep,1.9,C-25,3.2,Manresa,0.0,Manresa,0.0,Manresa,0.0,Urbano,Manresa
+08114,2026-12-21,Martorell,Fundacio Hospital Sant Joan de Deu,1.6000000000000003,AP-7N,1.4,Martorell,0.0,Martorell,0.0,Rubí,22.1,Intermedio,Barcelona
+08115,2026-12-21,Martorelles,Hospital Sociosanitari de Mollet,7.8,C-17,2.8,Sant Fost de Campsentelles,2.9,Mollet del Vallès,7.3,Mollet del Vallès,7.3,Urbano,Barcelona
+08116,2026-12-21,"Masies de Roda, Les",Hospital  de  Sant  Jaume,4.0,C-25,3.8,Roda de Ter,0.9,Manlleu,4.1,Manresa,44.1,Rural,Barcelona
+08117,2026-12-21,"Masies de Voltregà, Les",Hospital  de  Sant  Jaume,10.5,C-17,1.8,Torelló,7.3,Manlleu,10.3,Manresa,41.7,Intermedio,Barcelona
+08118,2026-12-21,"Masnou, El",Centre Sociosanitari Can Torras,4.2,B-20,2.7,El Masnou,0.0,El Masnou,0.0,Badalona,11.2,Urbano,Barcelona
+08119,2026-12-21,Masquefa,Parc Sanitari Sant Joan de Deu-Serveis Sanitaris Centre Penitenciari Brians-2,18.4,AP-7N,9.4,Masquefa,0.0,Martorell,12.5,Rubí,30.2,Intermedio,Barcelona
+08120,2026-12-21,Matadepera,Hospital de Sant Llatzer,10.1,C-58C,8.1,Matadepera,0.0,Castellar del Vallès,11.7,Terrassa,12.3,Intermedio,Barcelona
+08121,2026-12-21,Mataró,Antic Hospital de Sant Jaume I Santa Magdalena,1.1,C-32,6.2,Mataró,0.0,Mataró,0.0,Mataró,0.0,Urbano,Barcelona
+08122,2026-12-21,Mediona,Hospital Comarcal de L'Alt Penedes.,24.4,A-2,20.0,Capellades,15.2,Vilafranca del Penedès,28.9,Manresa,43.3,Rural,Barcelona
+08123,2026-12-21,Molins de Rei,"Centre Medic Molins, Sl",1.7,B-23,1.5,Molins de Rei,0.0,Molins de Rei,0.0,Cornellà de Llobregat,14.0,Intermedio,Barcelona
+08124,2026-12-21,Mollet del Vallès,Hospital Sociosanitari de Mollet,1.0,C-17,2.4,Mollet del Vallès,0.0,Mollet del Vallès,0.0,Mollet del Vallès,0.0,Urbano,Barcelona
+08125,2026-12-21,Montcada i Reixac,Institut Guttmann,8.3,C-17,1.5,Montcada i Reixac,0.0,Montcada i Reixac,0.0,Mollet del Vallès,11.7,Urbano,Barcelona
+08126,2026-12-21,Montgat,Hospital Municipal de Badalona,5.0,C-31,0.0,Montgat,0.0,Badalona,4.7,Badalona,4.7,Urbano,Barcelona
+08127,2026-12-21,Monistrol de Montserrat,Clinica Sant Josep,15.7,C-16,4.4,Sant Vicenç de Castellet,8.1,Olesa de Montserrat,13.7,Manresa,16.3,Rural,Barcelona
+08128,2026-12-21,Monistrol de Calders,Hospital de Sant Joan de Deu (Manresa),26.4,C-25,13.2,Artés,11.5,Manresa,28.5,Manresa,28.5,Rural,
+08129,2026-12-21,Muntanyola,Hospital de La Santa Creu,18.6,C-25,14.9,Vic,18.9,Vic,18.9,Manresa,44.8,Rural,
+08130,2026-12-21,Montclar,Sar Mont Marti,15.1,C-16,9.9,Berga,20.0,Manresa,44.2,Manresa,44.2,Rural,
+08131,2026-12-21,Montesquiu,Hospital  de  Sant  Jaume,17.3,C-17,2.1,Torelló,12.2,Manlleu,17.0,Manresa,48.5,Rural,
+08132,2026-12-21,Montmajor,Hospital Comarcal de Sant Bernabé,20.7,C-16,15.0,Berga,20.6,Manresa,40.2,Manresa,40.2,Rural,
+08133,2026-12-21,Montmaneu,Hospital D'Igualada,16.1,A-2,0.6,Cervera,14.0,Igualada,20.2,Manresa,40.1,Rural,
+08134,2026-12-21,Figaró - Montmany,Centre Polivalent Can Fosc,7.9,C-17,0.6,La Garriga,6.5,Les Franqueses del Vallès,14.8,Granollers,18.9,Rural,Barcelona
+08135,2026-12-21,Montmeló,Hospital Sociosanitari de Mollet,13.1,AP-7N,6.6,Montmeló,0.0,Mollet del Vallès,12.6,Mollet del Vallès,12.6,Intermedio,Barcelona
+08136,2026-12-21,Montornès del Vallès,"Mutua de Granollers, Mutua de Previsio Social A Prima Fixa",14.4,AP-7N,4.3,Montornès del Vallès,0.0,Mollet del Vallès,13.2,Mollet del Vallès,13.2,Intermedio,Barcelona
+08137,2026-12-21,Montseny,Centre Polivalent Can Fosc,37.1,AP-7N,15.9,Santa Maria de Palautordera,10.4,Les Franqueses del Vallès,34.6,Granollers,36.7,Rural,
+08138,2026-12-21,Moià,Hospital de La Santa Creu,27.7,C-25,12.6,Moià,0.0,Vic,28.6,Manresa,32.4,Intermedio,Barcelona
+08139,2026-12-21,Mura,Aptima Centre Clinic - Mutua de Terrassa,32.1,C-16,18.9,Navarcles,18.1,Terrassa,33.6,Terrassa,33.6,Rural,
+08140,2026-12-21,Navarcles,Hospital de Sant Joan de Deu (Manresa),14.9,C-16,3.9,Navarcles,0.0,Manresa,17.0,Manresa,17.0,Intermedio,Manresa
+08141,2026-12-21,Navàs,Residencia Puig-Reig,9.5,C-16,0.8,Navàs,0.0,Manresa,23.1,Manresa,23.1,Intermedio,
+08142,2026-12-21,"Nou de Berguedà, La",Hospital Comarcal de Sant Bernabé,15.3,C-16,12.8,Berga,16.0,Manresa,50.2,Manresa,50.2,Rural,
+08143,2026-12-21,Òdena,Hospital D'Igualada,7.2,A-2,0.6,Vilanova del Camí,8.4,Manresa,11.4,Manresa,26.8,Rural,Barcelona
+08144,2026-12-21,Olvan,Hospital Comarcal de Sant Bernabé,11.9,C-16,2.9,Berga,13.5,Manresa,37.5,Manresa,37.5,Rural,
+08145,2026-12-21,Olèrdola,Centre Sociosanitari Ricard Fortuny,7.6,C-15,1.3,Canyelles,7.4,Vilafranca del Penedès,11.6,Vilanova i la Geltrú,19.4,Rural,Barcelona
+08146,2026-12-21,Olesa de Bonesvalls,Centre Sociosanitari Ricard Fortuny,20.6,AP-7N,15.3,Begues,12.8,Vilafranca del Penedès,24.6,Castelldefels,29.7,Rural,Barcelona
+08147,2026-12-21,Olesa de Montserrat,Hospital de Terrassa.,21.4,B-40,4.7,Olesa de Montserrat,0.0,Olesa de Montserrat,0.0,Terrassa,19.3,Intermedio,Barcelona
+08148,2026-12-21,Olivella,Hospital Residencia Sant Camil - Consorci Sanitari del Garraf.,14.1,C-32,10.4,Sant Pere de Ribes,12.4,Sant Pere de Ribes,12.4,Vilanova i la Geltrú,24.6,Rural,Barcelona
+08149,2026-12-21,Olost,Hospital de La Santa Creu,19.8,C-25,7.8,Vic,20.7,Vic,20.7,Manresa,37.4,Rural,
+08150,2026-12-21,Orís,Hospital  de  Sant  Jaume,12.5,C-17,0.0,Torelló,7.2,Manlleu,12.2,Manresa,43.7,Intermedio,
+08151,2026-12-21,Oristà,Residencia Puig-Reig,35.4,C-25,5.6,Moià,20.0,Vic,23.2,Manresa,33.6,Rural,
+08152,2026-12-21,Orpí,Hospital D'Igualada,19.7,A-2,15.7,Capellades,13.9,Igualada,23.5,Manresa,40.5,Rural,Barcelona
+08153,2026-12-21,Òrrius,Hospital de Mataro,12.1,C-60,4.4,La Roca del Vallès,7.6,Vilassar de Mar,17.4,Granollers,17.6,Rural,Barcelona
+08154,2026-12-21,Pacs del Penedès,Hospital Comarcal de L'Alt Penedes.,9.6,AP-7N,7.3,Vilafranca del Penedès,6.9,Vilafranca del Penedès,6.9,Vilanova i la Geltrú,29.7,Rural,Barcelona
+08155,2026-12-21,Palafolls,Hospital de Sant Jaume,8.3,C-32,4.1,Palafolls,0.0,Blanes,9.1,Mataró,31.5,Intermedio,Barcelona
+08156,2026-12-21,Palau - solità i Plegamans,Hospital de Sabadell,15.1,C-59,5.1,Palau-solità i Plegamans,0.0,Mollet del Vallès,12.9,Mollet del Vallès,12.9,Intermedio,Barcelona
+08157,2026-12-21,Pallejà,"Centre Medic Molins, Sl",6.6,A-2,2.5,Pallejà,0.0,Sant Andreu de la Barca,4.3,Cornellà de Llobregat,13.6,Intermedio,Barcelona
+08158,2026-12-21,"Papiol, El","Centre Medic Molins, Sl",5.1,B-23,3.3,Molins de Rei,6.0,Molins de Rei,6.0,Rubí,14.1,Intermedio,Barcelona
+08159,2026-12-21,Parets del Vallès,Hospital Sociosanitari de Mollet,9.1,C-17,1.2,Parets del Vallès,0.0,Mollet del Vallès,8.6,Mollet del Vallès,8.6,Urbano,Barcelona
+08160,2026-12-21,Perafita,Residencia Puig-Reig,28.2,C-17,13.1,Torelló,25.8,Vic,27.7,Manresa,44.4,Rural,
+08161,2026-12-21,Piera,Hospital D'Igualada,26.5,A-2,18.2,Piera,0.0,Esparreguera,20.2,Terrassa,34.5,Intermedio,Barcelona
+08162,2026-12-21,"Hostalets de Pierola, Els",Hospital D'Igualada,27.3,A-2,13.3,Piera,8.4,Esparreguera,16.0,Terrassa,30.3,Intermedio,Barcelona
+08163,2026-12-21,Pineda de Mar,Hospital Comarcal Sant Jaume de Calella,5.8,C-32,5.0,Pineda de Mar,0.0,Pineda de Mar,0.0,Mataró,28.0,Intermedio,Barcelona
+08164,2026-12-21,"Pla del Penedès, El",Hospital Comarcal de L'Alt Penedes.,11.3,AP-7N,9.9,Sant Sadurní d'Anoia,13.2,Vilafranca del Penedès,15.8,Vilanova i la Geltrú,28.4,Intermedio,Barcelona
+08165,2026-12-21,"Pobla de Claramunt, La",Hospital D'Igualada,10.8,A-2,8.0,Capellades,7.0,Igualada,14.6,Manresa,31.7,Intermedio,Barcelona
+08166,2026-12-21,"Pobla de Lillet, La",Hospital de Campdevanol,20.2,C-16,21.8,Berga,23.6,Manresa,57.8,Manresa,57.8,Intermedio,
+08167,2026-12-21,Polinyà,Hospital de Sabadell,8.5,AP-7N,5.1,Polinyà,0.0,Sabadell,8.2,Sabadell,8.2,Intermedio,Barcelona
+08168,2026-12-21,Pontons,Hospital Comarcal de L'Alt Penedes.,26.4,AP-7N,22.8,Vilafranca del Penedès,23.7,Vilafranca del Penedès,23.7,Vilanova i la Geltrú,47.5,Rural,Barcelona
+08169,2026-12-21,"Prat de Llobregat, El",Hestia Duran I Reynals,5.6,C-31,1.5,El Prat de Llobregat,0.0,El Prat de Llobregat,0.0,El Prat de Llobregat,0.0,Urbano,Barcelona
+08170,2026-12-21,"Prats de Rei, Els",Hospital D'Igualada,18.9,C-25,5.0,Igualada,23.0,Igualada,23.0,Manresa,28.7,Rural,
+08171,2026-12-21,Prats de Lluçanès,Residencia Puig-Reig,21.8,C-16,14.4,Navàs,22.6,Vic,28.3,Manresa,40.0,Rural,
+08172,2026-12-21,Premià de Mar,Casal de Curacio,5.2,C-32,3.5,Premià de Mar,0.0,Premià de Mar,0.0,Badalona,15.7,Urbano,Barcelona
+08174,2026-12-21,Puigdàlber,Hospital Comarcal de L'Alt Penedes.,8.4,AP-7N,7.0,Sant Sadurní d'Anoia,12.5,Vilafranca del Penedès,12.9,Vilanova i la Geltrú,25.5,Rural,Barcelona
+08175,2026-12-21,Puig - reig,Residencia Puig-Reig,0.9,C-16,2.0,Navàs,9.7,Manresa,29.4,Manresa,29.4,Rural,
+08176,2026-12-21,Pujalt,Hospital D'Igualada,32.6,C-25,3.9,Guissona,18.3,Manresa,34.3,Manresa,34.3,Rural,
+08177,2026-12-21,"Quar, La",Hospital Comarcal de Sant Bernabé,25.0,C-16,16.3,Berga,26.6,Vic,44.2,Manresa,50.6,Rural,
+08178,2026-12-21,Rajadell,Clinica Sant Josep,16.4,C-25,2.3,Sant Joan de Vilatorrada,12.0,Manresa,15.5,Manresa,15.5,Rural,
+08179,2026-12-21,Rellinars,Clinica Sant Josep,20.3,C-16,7.9,Sant Vicenç de Castellet,12.7,Terrassa,20.3,Terrassa,20.3,Rural,Barcelona
+08180,2026-12-21,Ripollet,Centre de Prevencio I Rehabilitacio Asepeyo,12.7,C-58,1.5,Ripollet,0.0,Ripollet,0.0,Cerdanyola del Vallès,7.7,Urbano,Barcelona
+08181,2026-12-21,"Roca del Vallès, La",Hospital de Mataro,11.7,C-60,1.3,La Roca del Vallès,0.0,Les Franqueses del Vallès,9.4,Granollers,10.1,Intermedio,Barcelona
+08182,2026-12-21,"Pont de Vilomara i Rocafort, El",Hospital de Sant Joan de Deu (Manresa),9.5,C-16,2.3,Sant Vicenç de Castellet,5.6,Manresa,12.4,Manresa,12.4,Rural,Barcelona
+08183,2026-12-21,Roda de Ter,Hospital  de  Sant  Jaume,4.9,C-25,3.0,Roda de Ter,0.0,Manlleu,5.0,Manresa,43.2,Intermedio,
+08184,2026-12-21,Rubí,Hospital Universitari General de Catalunya,8.8,C-16,3.9,Rubí,0.0,Rubí,0.0,Rubí,0.0,Urbano,Barcelona
+08185,2026-12-21,Rubió,Hospital D'Igualada,14.8,A-2,3.2,Igualada,19.1,Igualada,19.1,Manresa,39.6,Rural,
+08187,2026-12-21,Sabadell,Hospital de Sabadell,3.2,C-58C,4.9,Sabadell,0.0,Sabadell,0.0,Sabadell,0.0,Urbano,Barcelona
+08188,2026-12-21,Sagàs,Hospital Comarcal de Sant Bernabé,15.8,C-16,7.6,Berga,17.3,Vic,34.9,Manresa,41.3,Rural,
+08189,2026-12-21,Sant Pere Sallavinera,Clinica Sant Josep,22.4,C-25,0.8,Sant Joan de Vilatorrada,17.9,Manresa,21.4,Manresa,21.4,Rural,
+08190,2026-12-21,Saldes,Hospital Comarcal de Sant Bernabé,27.1,C-16,26.1,Berga,27.8,Manresa,62.0,Manresa,62.0,Rural,
+08191,2026-12-21,Sallent,Residencia Puig-Reig,18.8,C-16,2.9,Sallent,0.0,Manresa,19.5,Manresa,19.5,Intermedio,Manresa
+08192,2026-12-21,Santpedor,Hospital de Sant Joan de Deu (Manresa),13.3,C-25,4.2,Santpedor,0.0,Manresa,14.0,Manresa,14.0,Intermedio,Manresa
+08193,2026-12-21,Sant Iscle de Vallalta,Hospital Comarcal Sant Jaume de Calella,13.3,C-32,5.4,Arenys de Munt,5.3,Pineda de Mar,18.4,Mataró,21.8,Rural,Barcelona
+08194,2026-12-21,Sant Adrià de Besòs,Fundacio Hospital de L'Esperit Sant,0.8,C-31,1.7,Sant Adrià de Besòs,0.0,Sant Adrià de Besòs,0.0,Santa Coloma de Gramenet,6.7,Urbano,Barcelona
+08195,2026-12-21,Sant Agustí de Lluçanès,Hospital  de  Sant  Jaume,24.9,C-17,8.5,Torelló,19.9,Manlleu,24.6,Manresa,52.0,Rural,
+08196,2026-12-21,Sant Andreu de la Barca,Hospital Universitari General de Catalunya,11.7,A-2,3.5,Sant Andreu de la Barca,0.0,Sant Andreu de la Barca,0.0,Rubí,15.4,Intermedio,Barcelona
+08197,2026-12-21,Sant Andreu de Llavaneres,Residencia L'Estada,4.8,C-32,2.0,Sant Andreu de Llavaneres,0.0,Mataró,12.7,Mataró,12.7,Intermedio,Barcelona
+08198,2026-12-21,Sant Antoni de Vilamajor,Centre Polivalent Can Fosc,18.6,AP-7N,12.9,Sant Antoni de Vilamajor,0.0,Les Franqueses del Vallès,17.4,Granollers,21.4,Intermedio,Barcelona
+08199,2026-12-21,Sant Bartomeu del Grau,Hospital de La Santa Creu,19.8,C-17,11.4,Vic,20.7,Vic,20.7,Manresa,46.9,Rural,
+08200,2026-12-21,Sant Boi de Llobregat,Prytanis Sant Boi Centre Sociosanitari,3.5,C-32,3.6,Sant Boi de Llobregat,0.0,Sant Boi de Llobregat,0.0,Sant Boi de Llobregat,0.0,Urbano,Barcelona
+08201,2026-12-21,Sant Boi de Lluçanès,Hospital  de  Sant  Jaume,24.8,C-17,11.3,Torelló,22.9,Manlleu,25.1,Manresa,53.3,Rural,
+08202,2026-12-21,Sant Celoni,Centre Sociosanitari Verge del Puig,0.3,AP-7N,4.1,Sant Celoni,0.0,Les Franqueses del Vallès,23.5,Granollers,24.1,Intermedio,Barcelona
+08203,2026-12-21,Sant Cebrià de Vallalta,Hospital Comarcal Sant Jaume de Calella,9.3,C-32,2.2,Sant Pol de Mar,5.3,Pineda de Mar,14.3,Mataró,20.0,Rural,Barcelona
+08204,2026-12-21,Sant Climent de Llobregat,Hospital de Viladecans,7.1,C-32,10.4,Viladecans,5.2,Viladecans,5.2,Viladecans,5.2,Intermedio,Barcelona
+08205,2026-12-21,Sant Cugat del Vallès,Ivan Mañero Clinic,5.5,C-16,3.1,Sant Cugat del Vallès,0.0,Sant Cugat del Vallès,0.0,Sant Cugat del Vallès,0.0,Urbano,Barcelona
+08206,2026-12-21,Sant Cugat Sesgarrigues,Centre Sociosanitari Ricard Fortuny,8.5,AP-7N,5.0,Sant Sadurní d'Anoia,11.9,Vilafranca del Penedès,12.4,Vilanova i la Geltrú,23.2,Rural,Barcelona
+08207,2026-12-21,Sant Esteve de Palautordera,Centre Polivalent Can Fosc,29.2,AP-7N,8.4,Santa Maria de Palautordera,2.6,Les Franqueses del Vallès,26.8,Granollers,28.9,Intermedio,Barcelona
+08208,2026-12-21,Sant Esteve Sesrovires,Parc Sanitari Sant Joan de Deu-Serveis Sanitaris Centre Penitenciari Brians-2,15.0,AP-7N,5.6,Sant Esteve Sesrovires,0.0,Martorell,8.9,Rubí,26.7,Intermedio,Barcelona
+08209,2026-12-21,Sant Fost de Campsentelles,Hospital Sociosanitari de Mollet,7.9,AP-7N,3.0,Sant Fost de Campsentelles,0.0,Mollet del Vallès,7.4,Mollet del Vallès,7.4,Urbano,Barcelona
+08210,2026-12-21,Sant Feliu de Codines,Residencia Santa Susanna,10.9,C-59,14.6,Sant Feliu de Codines,0.0,Santa Perpètua de Mogoda,22.6,Mollet del Vallès,23.6,Intermedio,Barcelona
+08211,2026-12-21,Sant Feliu de Llobregat,Hospital de Sant Joan Despi Moises Broggi,9.4,B-23,4.5,Sant Feliu de Llobregat,0.0,Sant Feliu de Llobregat,0.0,Cornellà de Llobregat,13.8,Urbano,Barcelona
+08212,2026-12-21,Sant Feliu Sasserra,Residencia Puig-Reig,29.9,C-25,9.5,Artés,18.9,Vic,28.3,Manresa,31.9,Rural,
+08213,2026-12-21,Sant Fruitós de Bages,Hospital de Sant Joan de Deu (Manresa),9.1,C-16,2.1,Sant Fruitós de Bages,0.0,Manresa,11.2,Manresa,11.2,Intermedio,Manresa
+08214,2026-12-21,Vilassar de Dalt,Casal de Curacio,11.0,C-32,5.5,Vilassar de Dalt,0.0,Vilassar de Mar,11.2,Badalona,18.5,Urbano,Barcelona
+08215,2026-12-21,Sant Hipòlit de Voltregà,Hospital  de  Sant  Jaume,9.1,C-17,3.1,Torelló,9.2,Manlleu,9.4,Manresa,41.7,Intermedio,
+08216,2026-12-21,Sant Jaume de Frontanyà,Hospital Comarcal de Sant Bernabé,26.4,C-16,23.8,Berga,26.6,Manlleu,54.0,Manresa,61.3,Rural,
+08217,2026-12-21,Sant Joan Despí,Hospital de Sant Joan Despi Moises Broggi,8.8,B-23,4.0,Sant Joan Despí,0.0,Sant Joan Despí,0.0,Cornellà de Llobregat,5.6,Urbano,Barcelona
+08218,2026-12-21,Sant Joan de Vilatorrada,Clinica Sant Josep,8.7,C-25,1.4,Sant Joan de Vilatorrada,0.0,Manresa,7.8,Manresa,7.8,Urbano,Manresa
+08219,2026-12-21,Vilassar de Mar,Casal de Curacio,2.4,C-32,3.0,Vilassar de Mar,0.0,Vilassar de Mar,0.0,Mataró,13.9,Urbano,Barcelona
+08220,2026-12-21,Sant Julià de Vilatorta,Clinica Sant Josep,9.7,C-25,2.3,Roda de Ter,10.6,Vic,11.3,Manresa,45.7,Rural,
+08221,2026-12-21,Sant Just Desvern,Centre Sociosanitari D'Esplugues,3.9,B-23,6.5,Sant Just Desvern,0.0,Sant Just Desvern,0.0,Cornellà de Llobregat,16.1,Urbano,Barcelona
+08222,2026-12-21,Sant Llorenç d'Hortons,Hospital Comarcal de L'Alt Penedes.,20.8,AP-7N,5.7,Gelida,8.8,Martorell,17.8,Rubí,26.7,Rural,Barcelona
+08223,2026-12-21,Sant Llorenç Savall,Hospital de Sant Llatzer,23.8,C-58C,20.7,Castellar del Vallès,12.3,Castellar del Vallès,12.3,Sabadell,24.9,Rural,Barcelona
+08224,2026-12-21,Sant Martí de Centelles,Centre Polivalent Can Fosc,13.1,C-17,0.0,Centelles,8.7,Les Franqueses del Vallès,18.0,Granollers,22.0,Rural,Barcelona
+08225,2026-12-21,Sant Martí d'Albars,Residencia Puig-Reig,25.5,C-25,14.0,Vic,27.3,Vic,27.3,Manresa,43.9,Rural,
+08226,2026-12-21,Sant Martí de Tous,Hospital D'Igualada,14.9,A-2,7.0,Igualada,19.0,Igualada,19.0,Manresa,40.8,Rural,Barcelona
+08227,2026-12-21,Sant Martí Sarroca,Hospital Comarcal de L'Alt Penedes.,14.9,AP-7N,12.6,Vilafranca del Penedès,12.2,Vilafranca del Penedès,12.2,Vilanova i la Geltrú,35.1,Rural,Barcelona
+08228,2026-12-21,Sant Martí Sesgueioles,Hospital D'Igualada,25.6,C-25,4.3,Cervera,26.1,Manresa,29.6,Manresa,29.6,Rural,
+08229,2026-12-21,Sant Mateu de Bages,Clinica Sant Josep,19.6,C-25,11.9,Sant Joan de Vilatorrada,13.7,Manresa,18.6,Manresa,18.6,Rural,
+08230,2026-12-21,Premià de Dalt,Casal de Curacio,11.8,C-32,8.0,Premià de Dalt,0.0,Premià de Mar,8.2,Badalona,18.2,Urbano,Barcelona
+08231,2026-12-21,Sant Pere de Ribes,Hospital Residencia Sant Camil - Consorci Sanitari del Garraf.,1.9,C-32,1.9,Sant Pere de Ribes,0.0,Sant Pere de Ribes,0.0,Vilanova i la Geltrú,12.3,Intermedio,Barcelona
+08232,2026-12-21,Sant Pere de Riudebitlles,Hospital Comarcal de L'Alt Penedes.,15.4,AP-7N,11.7,Sant Sadurní d'Anoia,10.5,Vilafranca del Penedès,19.8,Rubí,36.4,Rural,Barcelona
+08233,2026-12-21,Sant Pere de Torelló,Hospital  de  Sant  Jaume,12.3,C-17,8.6,Torelló,5.9,Manlleu,12.1,Manresa,50.2,Rural,
+08234,2026-12-21,Sant Pere de Vilamajor,Centre Polivalent Can Fosc,20.7,AP-7N,15.1,Sant Antoni de Vilamajor,2.2,Les Franqueses del Vallès,19.4,Granollers,23.5,Intermedio,Barcelona
+08235,2026-12-21,Sant Pol de Mar,Hospital Comarcal Sant Jaume de Calella,4.0,C-32,2.4,Sant Pol de Mar,0.0,Pineda de Mar,9.8,Mataró,20.0,Intermedio,Barcelona
+08236,2026-12-21,Sant Quintí de Mediona,Hospital Comarcal de L'Alt Penedes.,16.0,AP-7N,15.2,Sant Sadurní d'Anoia,15.6,Vilafranca del Penedès,20.5,Manresa,40.6,Rural,Barcelona
+08237,2026-12-21,Sant Quirze de Besora,Hospital  de  Sant  Jaume,17.8,C-17,2.7,Torelló,12.6,Manlleu,17.5,Manresa,49.0,Rural,
+08238,2026-12-21,Sant Quirze del Vallès,Hospital de Terrassa.,8.7,C-58,2.6,Sant Quirze del Vallès,0.0,Sant Quirze del Vallès,0.0,Sabadell,8.3,Urbano,Barcelona
+08239,2026-12-21,Sant Quirze Safaja,Residencia Santa Susanna,18.7,C-17,13.5,Sant Feliu de Codines,8.9,Santa Perpètua de Mogoda,30.5,Mollet del Vallès,31.4,Rural,Barcelona
+08240,2026-12-21,Sant Sadurní d'Anoia,Hospital Comarcal de L'Alt Penedes.,13.7,AP-7N,2.5,Sant Sadurní d'Anoia,0.0,Vilafranca del Penedès,18.1,Rubí,27.4,Intermedio,Barcelona
+08241,2026-12-21,Sant Sadurní d'Osormort,Clinica Sant Josep,14.8,C-25,2.5,Roda de Ter,14.5,Vic,16.5,Girona,47.1,Rural,
+08242,2026-12-21,Marganell,Clinica Sant Josep,16.4,C-16,7.8,Sant Vicenç de Castellet,11.6,Manresa,14.9,Manresa,14.9,Rural,Barcelona
+08243,2026-12-21,Santa Cecília de Voltregà,Hospital  de  Sant  Jaume,11.9,C-17,3.1,Manlleu,11.6,Manlleu,11.6,Manresa,39.7,Rural,
+08244,2026-12-21,Santa Coloma de Cervelló,Prytanis Sant Boi Centre Sociosanitari,8.4,A-2,7.0,Santa Coloma de Cervelló,0.0,Sant Vicenç dels Horts,9.1,Sant Boi de Llobregat,11.5,Intermedio,Barcelona
+08245,2026-12-21,Santa Coloma de Gramenet,Centre Sociosanitari El Carme,6.0,B-20,2.6,Santa Coloma de Gramenet,0.0,Santa Coloma de Gramenet,0.0,Santa Coloma de Gramenet,0.0,Urbano,Barcelona
+08246,2026-12-21,Santa Eugènia de Berga,Clinica Sant Josep,6.0,C-25,7.5,Taradell,6.2,Vic,7.3,Manresa,48.6,Rural,
+08247,2026-12-21,Santa Eulàlia de Riuprimer,Hospital de La Santa Creu,12.0,C-25,10.2,Vic,12.3,Vic,12.3,Manresa,39.1,Rural,
+08248,2026-12-21,Santa Eulàlia de Ronçana,Centre Polivalent Can Fosc,10.3,C-17,7.6,Santa Eulàlia de Ronçana,0.0,Les Franqueses del Vallès,15.3,Granollers,16.5,Intermedio,Barcelona
+08249,2026-12-21,Santa Fe del Penedès,Hospital Comarcal de L'Alt Penedes.,5.6,AP-7N,6.4,Vilafranca del Penedès,10.1,Vilafranca del Penedès,10.1,Vilanova i la Geltrú,23.6,Rural,Barcelona
+08250,2026-12-21,Santa Margarida de Montbui,Fundacio Sanitaria Sant Josep,6.0,A-2,6.9,Santa Margarida de Montbui,0.0,Igualada,5.3,Manresa,32.7,Urbano,Barcelona
+08251,2026-12-21,Santa Margarida i els Monjos,Centre Sociosanitari Ricard Fortuny,12.7,AP-7N,1.2,Santa Margarida i els Monjos,0.0,Vilafranca del Penedès,16.7,Vilanova i la Geltrú,28.1,Intermedio,Barcelona
+08252,2026-12-21,Barberà del Vallès,Hospital Quiron Salud del Valles - Clinica del Valles,4.8,B-30,1.5,Barberà del Vallès,0.0,Barberà del Vallès,0.0,Sabadell,6.7,Urbano,Barcelona
+08253,2026-12-21,Santa Maria de Besora,Hospital  de  Sant  Jaume,23.2,C-17,7.5,Torelló,18.0,Manlleu,22.9,Manresa,54.4,Rural,
+08254,2026-12-21,"Esquirol, L'",Hospital  de  Sant  Jaume,11.8,C-25,11.4,Roda de Ter,9.2,Manlleu,11.9,Manresa,52.3,Rural,
+08255,2026-12-21,Santa Maria de Merlès,Residencia Puig-Reig,13.6,C-16,10.7,Navàs,21.3,Vic,32.6,Manresa,41.0,Rural,
+08256,2026-12-21,Santa Maria de Martorelles,Hospital Sociosanitari de Mollet,10.6,C-17,5.6,Sant Fost de Campsentelles,5.7,Mollet del Vallès,10.1,Mollet del Vallès,10.1,Rural,Barcelona
+08257,2026-12-21,Santa Maria de Miralles,Fundacio Sanitaria Sant Josep,19.2,A-2,16.9,Santa Margarida de Montbui,14.2,Igualada,18.6,Manresa,40.5,Rural,Barcelona
+08258,2026-12-21,Santa Maria d'Oló,Hospital de Sant Joan de Deu (Manresa),26.5,C-25,3.0,Artés,15.0,Vic,21.6,Manresa,26.8,Rural,
+08259,2026-12-21,Santa Maria de Palautordera,Centre Polivalent Can Fosc,26.6,AP-7N,5.6,Santa Maria de Palautordera,0.0,Les Franqueses del Vallès,24.2,Granollers,26.3,Intermedio,Barcelona
+08260,2026-12-21,Santa Perpètua de Mogoda,Centre de Prevencio I Rehabilitacio Asepeyo,12.7,AP-7N,2.7,Santa Perpètua de Mogoda,0.0,Santa Perpètua de Mogoda,0.0,Mollet del Vallès,11.9,Intermedio,Barcelona
+08261,2026-12-21,Santa Susanna,Hospital Comarcal Sant Jaume de Calella,9.6,C-32,5.5,Pineda de Mar,3.8,Pineda de Mar,3.8,Mataró,31.8,Intermedio,Barcelona
+08262,2026-12-21,Sant Vicenç de Castellet,Clinica Sant Josep,10.9,C-16,4.0,Sant Vicenç de Castellet,0.0,Manresa,11.5,Manresa,11.5,Intermedio,Barcelona
+08263,2026-12-21,Sant Vicenç dels Horts,"Centre Medic Molins, Sl",5.5,A-2,1.8,Sant Vicenç dels Horts,0.0,Sant Vicenç dels Horts,0.0,Sant Boi de Llobregat,11.8,Intermedio,Barcelona
+08264,2026-12-21,Sant Vicenç de Montalt,Residencia L'Estada,7.5,C-32,2.4,Sant Vicenç de Montalt,0.0,Mataró,15.5,Mataró,15.5,Intermedio,Barcelona
+08265,2026-12-21,Sant Vicenç de Torelló,Hospital  de  Sant  Jaume,10.2,C-17,4.9,Torelló,2.8,Manlleu,10.0,Manresa,48.1,Intermedio,
+08266,2026-12-21,Cerdanyola del Vallès,Centre de Prevencio I Rehabilitacio Asepeyo,11.9,C-58,4.8,Cerdanyola del Vallès,0.0,Cerdanyola del Vallès,0.0,Cerdanyola del Vallès,0.0,Urbano,Barcelona
+08267,2026-12-21,Sentmenat,Hospital de Sabadell,12.6,C-59,10.0,Sentmenat,0.0,Castellar del Vallès,9.3,Sabadell,12.3,Intermedio,Barcelona
+08268,2026-12-21,Cercs,Hospital Comarcal de Sant Bernabé,7.8,C-16,6.1,Berga,8.5,Manresa,42.7,Manresa,42.7,Rural,
+08269,2026-12-21,Seva,Hospital de La Santa Creu,21.4,C-17,8.0,Tona,9.9,Vic,21.6,Granollers,36.9,Rural,Barcelona
+08270,2026-12-21,Sitges,Hospital Residencia Sant Camil - Consorci Sanitari del Garraf.,12.2,C-32,3.7,Sitges,0.0,Sitges,0.0,Vilanova i la Geltrú,20.1,Intermedio,Barcelona
+08271,2026-12-21,Sobremunt,Hospital  de  Sant  Jaume,22.6,C-17,12.4,Torelló,20.7,Manlleu,22.9,Manresa,55.0,Rural,
+08272,2026-12-21,Sora,Hospital  de  Sant  Jaume,22.5,C-17,4.4,Torelló,17.7,Manlleu,22.2,Manresa,53.7,Rural,
+08273,2026-12-21,Subirats,Hospital Comarcal de L'Alt Penedes.,12.6,AP-7N,7.9,Sant Sadurní d'Anoia,10.6,Vilafranca del Penedès,17.1,Cornellà de Llobregat,30.6,Rural,Barcelona
+08274,2026-12-21,Súria,Clinica Sant Josep,18.5,C-25,10.9,Súria,0.0,Manresa,17.6,Manresa,17.6,Intermedio,
+08275,2026-12-21,Tavèrnoles,Hospital  de  Sant  Jaume,10.8,C-25,3.3,Roda de Ter,5.9,Manlleu,10.9,Manresa,43.7,Rural,
+08276,2026-12-21,Tagamanent,Centre Polivalent Can Fosc,12.5,C-17,0.0,La Garriga,9.1,Les Franqueses del Vallès,17.4,Granollers,21.4,Rural,
+08277,2026-12-21,Talamanca,Hospital de Sant Joan de Deu (Manresa),25.8,C-16,12.7,Navarcles,11.3,Manresa,27.9,Manresa,27.9,Rural,
+08278,2026-12-21,Taradell,Clinica Sant Josep,12.2,C-17,5.7,Taradell,0.0,Vic,13.9,Manresa,46.6,Intermedio,
+08279,2026-12-21,Terrassa,Aptima Centre Clinic - Mutua de Terrassa,2.1,C-16,6.4,Terrassa,0.0,Terrassa,0.0,Terrassa,0.0,Urbano,
+08280,2026-12-21,Tavertet,Hospital  de  Sant  Jaume,24.3,C-25,22.0,Roda de Ter,21.7,Manlleu,24.4,Manresa,64.8,Rural,
+08281,2026-12-21,Teià,Centre Sociosanitari Can Torras,10.6,C-32,9.8,Teià,0.0,El Masnou,8.3,Badalona,14.2,Urbano,Barcelona
+08282,2026-12-21,Tiana,Centre Sociosanitari Can Torras,8.6,B-20,1.9,Tiana,0.0,Badalona,8.8,Badalona,8.8,Urbano,Barcelona
+08283,2026-12-21,Tona,Hospital de La Santa Creu,16.1,C-17,1.5,Tona,0.0,Vic,17.1,Manresa,46.8,Intermedio,Barcelona
+08284,2026-12-21,Tordera,Hospital Comarcal de Blanes,14.5,C-32,4.3,Tordera,0.0,Blanes,14.0,Mataró,32.2,Intermedio,Barcelona
+08285,2026-12-21,Torelló,Hospital  de  Sant  Jaume,7.9,C-17,4.8,Torelló,0.0,Manlleu,7.7,Manresa,46.9,Intermedio,
+08286,2026-12-21,"Torre de Claramunt, La",Hospital D'Igualada,16.5,A-2,11.8,Capellades,7.2,Igualada,20.3,Manresa,35.2,Rural,Barcelona
+08287,2026-12-21,Torrelavit,Hospital Comarcal de L'Alt Penedes.,18.2,AP-7N,9.7,Sant Sadurní d'Anoia,10.9,Vilafranca del Penedès,22.6,Rubí,36.9,Rural,Barcelona
+08288,2026-12-21,Torrelles de Foix,Hospital Comarcal de L'Alt Penedes.,19.3,AP-7N,16.7,Vilafranca del Penedès,16.6,Vilafranca del Penedès,16.6,Vilanova i la Geltrú,39.5,Rural,Barcelona
+08289,2026-12-21,Torrelles de Llobregat,"Centre Medic Molins, Sl",14.4,A-2,7.8,Torrelles de Llobregat,0.0,Sant Vicenç dels Horts,8.8,Sant Boi de Llobregat,17.7,Intermedio,Barcelona
+08290,2026-12-21,Ullastrell,Hospital de Terrassa.,13.5,C-16,6.0,Terrassa,12.4,Terrassa,12.4,Terrassa,12.4,Rural,Barcelona
+08291,2026-12-21,Vacarisses,Hospital de Terrassa.,20.5,C-16,5.0,Vacarisses,0.0,Olesa de Montserrat,12.5,Terrassa,17.4,Intermedio,Barcelona
+08292,2026-12-21,Vallbona d'Anoia,Hospital D'Igualada,17.8,A-2,8.5,Capellades,6.9,Igualada,22.0,Manresa,32.4,Intermedio,Barcelona
+08293,2026-12-21,Vallcebre,Hospital Comarcal de Sant Bernabé,21.9,C-16,20.4,Berga,22.6,Manresa,56.8,Manresa,56.8,Rural,
+08294,2026-12-21,Vallgorguina,Centre Sociosanitari Verge del Puig,8.5,AP-7N,4.5,Arenys de Munt,7.8,Mataró,24.3,Mataró,24.3,Rural,Barcelona
+08295,2026-12-21,Vallirana,"Centre Medic Molins, Sl",12.2,B-24,1.5,Vallirana,0.0,Sant Vicenç dels Horts,12.3,Cornellà de Llobregat,18.8,Intermedio,Barcelona
+08296,2026-12-21,Vallromanes,Centre Sociosanitari Can Torras,7.9,C-32,6.2,Vilanova del Vallès,4.5,El Masnou,12.2,Granollers,16.6,Intermedio,Barcelona
+08297,2026-12-21,Veciana,Hospital D'Igualada,17.7,A-2,7.4,Igualada,21.8,Igualada,21.8,Manresa,40.4,Rural,
+08298,2026-12-21,Vic,Hospital de La Santa Creu,1.2,C-17,4.4,Vic,0.0,Vic,0.0,Manresa,42.0,Intermedio,
+08299,2026-12-21,Vilada,Hospital Comarcal de Sant Bernabé,10.2,C-16,8.9,Berga,10.4,Manresa,45.1,Manresa,45.1,Rural,
+08300,2026-12-21,Viladecavalls,Hospital de Terrassa.,13.1,C-16,1.3,Viladecavalls,0.0,Olesa de Montserrat,10.4,Terrassa,11.0,Rural,Barcelona
+08301,2026-12-21,Viladecans,Hospital de Viladecans,1.9,C-32,6.2,Viladecans,0.0,Viladecans,0.0,Viladecans,0.0,Urbano,Barcelona
+08302,2026-12-21,Vilanova del Camí,Hospital D'Igualada,6.5,A-2,4.2,Vilanova del Camí,0.0,Igualada,8.1,Manresa,30.0,Urbano,Barcelona
+08303,2026-12-21,Vilanova de Sau,Clinica Sant Josep,19.0,C-25,11.3,Roda de Ter,20.0,Vic,20.7,Manresa,55.1,Rural,
+08304,2026-12-21,Vilobí del Penedès,Hospital Comarcal de L'Alt Penedes.,7.3,AP-7N,11.8,Vilafranca del Penedès,11.2,Vilafranca del Penedès,11.2,Vilanova i la Geltrú,30.6,Rural,Barcelona
+08305,2026-12-21,Vilafranca del Penedès,Centre Sociosanitari Ricard Fortuny,4.3,AP-7N,2.8,Vilafranca del Penedès,0.0,Vilafranca del Penedès,0.0,Vilanova i la Geltrú,23.7,Intermedio,Barcelona
+08306,2026-12-21,Vilalba Sasserra,Centre Polivalent Can Fosc,20.8,AP-7N,0.0,Santa Maria de Palautordera,8.6,Les Franqueses del Vallès,18.3,Granollers,21.0,Rural,Barcelona
+08307,2026-12-21,Vilanova i la Geltrú,Hospital Sant Antoni Abat - Consorci Sanitari del Garraf.,0.9,C-32,8.4,Vilanova i la Geltrú,0.0,Vilanova i la Geltrú,0.0,Vilanova i la Geltrú,0.0,Urbano,Barcelona
+08308,2026-12-21,Viver i Serrateix,Residencia Puig-Reig,23.9,C-16,11.8,Navàs,16.5,Manresa,33.4,Manresa,33.4,Rural,
+08901,2026-12-21,Rupit i Pruit,Hospital  de  Sant  Jaume,24.2,C-25,24.0,Roda de Ter,21.6,Manlleu,24.3,Manresa,64.7,Rural,
+08902,2026-12-21,Vilanova del Vallès,"Mutua de Granollers, Mutua de Previsio Social A Prima Fixa",11.9,AP-7N,2.3,Vilanova del Vallès,0.0,Granollers,12.8,Granollers,12.8,Intermedio,Barcelona
+08903,2026-12-21,Sant Julià de Cerdanyola,Hospital Comarcal de Sant Bernabé,19.4,C-16,17.7,Berga,20.1,Manresa,54.3,Manresa,54.3,Rural,
+08904,2026-12-21,Badia del Vallès,Hospital Quiron Salud del Valles - Clinica del Valles,12.3,C-58,6.4,Badia del Vallès,0.0,Barberà del Vallès,7.5,Cerdanyola del Vallès,12.0,Urbano,Barcelona
+08905,2026-12-21,"Palma de Cervelló, La","Centre Medic Molins, Sl",9.3,B-24,3.3,Corbera de Llobregat,4.8,Sant Vicenç dels Horts,9.4,Cornellà de Llobregat,16.9,Intermedio,Barcelona
+17001,2026-12-21,Agullana,Clinica Santa Creu,21.4,AP-7N,3.2,Figueres,21.4,Figueres,21.4,Girona,51.2,Rural,
+17002,2026-12-21,Aiguaviva,Centre Sociosanitari Parc Hospitalari Martí I Julia,11.8,AP-7N,5.2,Salt,11.7,Salt,11.7,Girona,15.4,Rural,Girona
+17003,2026-12-21,Albanyà,Centre Sociosanitari Bernat Jaume,29.1,AP-7N,22.1,Vilafant,29.6,Figueres,30.9,Girona,62.3,Rural,
+17004,2026-12-21,Albons,Hospital Sociosanitari Mutuam Girona,37.4,AP-7N,20.1,L'Escala,11.2,Figueres,31.4,Girona,44.3,Rural,
+17005,2026-12-21,"Far d'Empordà, El",Clinica Santa Creu,6.6,AP-7N,6.9,Figueres,8.5,Figueres,8.5,Girona,39.2,Rural,
+17006,2026-12-21,Alp,Centre Sociosanitari de Puigcerda,13.3,C-16,34.5,Puigcerdà,12.1,Manresa,70.1,Manresa,70.1,Rural,
+17007,2026-12-21,Amer,Centre Sociosanitari Parc Hospitalari Martí I Julia,25.7,C-25,15.1,Anglès,8.5,Salt,23.6,Girona,33.4,Rural,Girona
+17008,2026-12-21,Anglès,Centre Sociosanitari Parc Hospitalari Martí I Julia,18.2,C-25,7.0,Anglès,0.0,Salt,16.2,Girona,26.0,Intermedio,Girona
+17009,2026-12-21,Arbúcies,Clinica Sant Josep,28.1,C-25,8.6,Arbúcies,0.0,Vic,30.3,Girona,41.6,Intermedio,
+17010,2026-12-21,Argelaguer,Hospital D'Olot I Comarcal de La Garrotxa,16.7,A-26,1.5,Olot,16.3,Olot,16.3,Girona,41.3,Rural,
+17011,2026-12-21,"Armentera, L'",Clinica Santa Creu,20.1,AP-7N,16.7,Castelló d'Empúries,14.7,Figueres,22.0,Girona,39.9,Rural,
+17012,2026-12-21,Avinyonet de Puigventós,Clinica Santa Creu,7.8,AP-7N,9.2,Vilafant,3.2,Figueres,8.7,Girona,42.1,Rural,
+17013,2026-12-21,Begur,Hospital Sociosanitari Mutuam Girona,50.6,C-31,11.0,Palafrugell,11.9,Palafrugell,11.9,Girona,55.2,Rural,
+17014,2026-12-21,"Vajol, La",Clinica Santa Creu,28.2,AP-7N,8.6,Figueres,28.2,Figueres,28.2,Girona,58.0,Rural,
+17015,2026-12-21,Banyoles,Clinica Salus Infirmorum,2.2,AP-7N,14.4,Banyoles,0.0,Banyoles,0.0,Girona,29.1,Intermedio,Girona
+17016,2026-12-21,Bàscara,Clinica Santa Creu,15.7,AP-7N,4.2,Vilafant,13.9,Figueres,17.8,Girona,29.1,Rural,
+17018,2026-12-21,Bellcaire d'Empordà,Hospital Sociosanitari Mutuam Girona,35.0,AP-7N,23.7,Torroella de Montgrí,9.8,Palafrugell,31.3,Girona,41.9,Rural,
+17019,2026-12-21,Besalú,Clinica Salus Infirmorum,15.6,A-26,0.9,Banyoles,15.5,Banyoles,15.5,Girona,35.3,Rural,
+17020,2026-12-21,Bescanó,Centre Sociosanitari Parc Hospitalari Martí I Julia,7.9,AP-7N,6.6,Bescanó,0.0,Salt,5.9,Girona,15.7,Rural,Girona
+17021,2026-12-21,Beuda,Clinica Salus Infirmorum,21.2,A-26,3.4,Banyoles,21.2,Banyoles,21.2,Girona,40.9,Rural,
+17022,2026-12-21,"Bisbal d'Empordà, La",Hospital Sociosanitari Mutuam Girona,31.9,C-31,10.0,La Bisbal d'Empordà,0.0,Palafrugell,17.3,Girona,38.3,Intermedio,
+17023,2026-12-21,Blanes,Hospital de Sant Jaume,2.2,C-32,9.0,Blanes,0.0,Blanes,0.0,Girona,36.6,Intermedio,
+17024,2026-12-21,Bolvir,Centre Sociosanitari de Puigcerda,10.0,C-16,41.6,Puigcerdà,8.8,Manresa,77.4,Manresa,77.4,Rural,
+17025,2026-12-21,Bordils,Hospital Sociosanitari Mutuam Girona,18.6,AP-7N,13.1,Celrà,9.2,Girona,25.5,Girona,25.5,Intermedio,Girona
+17026,2026-12-21,Borrassà,Clinica Santa Creu,9.2,AP-7N,4.5,Vilafant,4.5,Figueres,10.1,Girona,36.3,Rural,
+17027,2026-12-21,Breda,Centre Sociosanitari Verge del Puig,14.9,AP-7N,11.5,Arbúcies,14.6,Blanes,31.9,Granollers,34.8,Rural,Barcelona
+17028,2026-12-21,Brunyola i Sant Martí Sapresa,Centre Sociosanitari Parc Hospitalari Martí I Julia,23.9,C-25,3.3,Santa Coloma de Farners,8.8,Salt,23.8,Girona,29.9,Rural,
+17029,2026-12-21,Boadella i les Escaules,Clinica Santa Creu,16.9,AP-7N,9.3,Figueres,16.9,Figueres,16.9,Girona,46.7,Rural,
+17030,2026-12-21,Cabanes,Clinica Santa Creu,7.8,AP-7N,7.5,Figueres,7.9,Figueres,7.9,Girona,44.4,Rural,
+17031,2026-12-21,Cabanelles,Clinica Santa Creu,14.4,A-26,9.0,Vilafant,9.8,Figueres,15.3,Girona,38.8,Rural,
+17032,2026-12-21,Cadaqués,Clinica Santa Creu,39.8,AP-7N,35.9,Roses,20.7,Roses,20.7,Girona,70.6,Rural,
+17033,2026-12-21,Caldes de Malavella,Centre Sociosanitari Parc Hospitalari Martí I Julia,20.4,A-2,5.1,Caldes de Malavella,0.0,Salt,20.3,Girona,24.4,Intermedio,Girona
+17034,2026-12-21,Calonge i Sant Antoni,Centre Palamós Gent Gran,8.5,C-31,1.9,Calonge i Sant Antoni,0.0,Sant Feliu de Guíxols,14.7,Girona,38.7,Intermedio,
+17035,2026-12-21,Camós,Clinica Salus Infirmorum,7.0,AP-7N,9.2,Banyoles,9.1,Banyoles,9.1,Girona,24.5,Intermedio,Girona
+17036,2026-12-21,Campdevànol,Hospital de Campdevanol,0.1,C-17,5.9,Ripoll,5.8,Olot,44.7,Manresa,76.3,Rural,
+17037,2026-12-21,Campelles,Centre Sociosanitari de Puigcerda,53.6,C-17,20.0,Ripoll,21.4,Olot,60.3,Manresa,91.9,Rural,
+17038,2026-12-21,Campllong,Centre Sociosanitari Parc Hospitalari Martí I Julia,15.2,AP-7N,9.3,Cassà de la Selva,9.3,Salt,15.1,Girona,18.3,Rural,
+17039,2026-12-21,Camprodon,Hospital de Campdevanol,33.9,A-26,29.3,Ripoll,28.4,Olot,36.2,Girona,78.9,Rural,
+17040,2026-12-21,Canet d'Adri,Residencia de Gent Gran Puig D'En Roca,16.3,AP-7N,9.1,Sarrià de Ter,17.9,Salt,19.0,Girona,24.3,Rural,Girona
+17041,2026-12-21,Cantallops,Clinica Santa Creu,24.3,AP-7N,6.1,Figueres,24.4,Figueres,24.4,Girona,54.4,Rural,
+17042,2026-12-21,Capmany,Clinica Santa Creu,16.5,AP-7N,8.0,Figueres,16.5,Figueres,16.5,Girona,46.3,Rural,
+17043,2026-12-21,Queralbs,Centre Sociosanitari de Puigcerda,55.7,C-17,25.6,Ripoll,25.4,Olot,64.3,Manresa,95.9,Rural,
+17044,2026-12-21,Cassà de la Selva,Centre Sociosanitari Parc Hospitalari Martí I Julia,17.8,C-65,10.4,Cassà de la Selva,0.0,Salt,17.6,Girona,20.8,Intermedio,Girona
+17046,2026-12-21,Castellfollit de la Roca,Hospital D'Olot I Comarcal de La Garrotxa,14.5,A-26,3.6,Olot,14.1,Olot,14.1,Girona,49.1,Rural,
+17047,2026-12-21,Castelló d'Empúries,Clinica Santa Creu,18.1,AP-7N,15.6,Castelló d'Empúries,0.0,Figueres,16.2,Girona,49.7,Intermedio,
+17048,2026-12-21,"Castell d'Aro, Platja d'Aro i s'Agaró",Centre Palamós Gent Gran,14.9,C-31,4.0,Castell-Platja d'Aro,0.0,Sant Feliu de Guíxols,15.5,Girona,39.5,Intermedio,
+17049,2026-12-21,Celrà,Hospital Sociosanitari Mutuam Girona,13.2,AP-7N,6.2,Celrà,0.0,Girona,20.0,Girona,20.0,Intermedio,Girona
+17050,2026-12-21,Cervià de Ter,Hospital Sociosanitari Mutuam Girona,15.3,A-2,7.1,Sarrià de Ter,13.2,Girona,22.2,Girona,22.2,Rural,
+17051,2026-12-21,Cistella,Clinica Santa Creu,15.4,AP-7N,15.3,Vilafant,10.8,Figueres,16.3,Girona,49.1,Rural,
+17052,2026-12-21,Siurana,Clinica Santa Creu,12.2,AP-7N,7.9,Vilafant,14.0,Figueres,14.1,Girona,39.7,Rural,
+17054,2026-12-21,Colera,Clinica Santa Creu,30.5,AP-7N,27.7,Figueres,28.9,Figueres,28.9,Girona,64.3,Rural,
+17055,2026-12-21,Colomers,Hospital Sociosanitari Mutuam Girona,21.4,AP-7N,10.4,Torroella de Montgrí,15.2,Figueres,28.2,Girona,28.2,Rural,
+17056,2026-12-21,Cornellà del Terri,Hospital Sociosanitari Mutuam Girona,14.4,AP-7N,6.2,Banyoles,10.9,Banyoles,10.9,Girona,21.2,Intermedio,Girona
+17057,2026-12-21,Corçà,Hospital Sociosanitari Mutuam Girona,26.3,C-31,15.5,La Bisbal d'Empordà,5.7,Palafrugell,22.8,Girona,33.2,Rural,
+17058,2026-12-21,Crespià,Clinica Salus Infirmorum,14.5,A-26,12.2,Vilafant,13.2,Banyoles,13.9,Girona,33.9,Rural,
+17060,2026-12-21,Darnius,Clinica Santa Creu,18.9,AP-7N,11.0,Figueres,18.9,Figueres,18.9,Girona,48.7,Rural,
+17061,2026-12-21,Das,Centre Sociosanitari de Puigcerda,13.9,C-16,31.3,Puigcerdà,12.7,Manresa,67.0,Manresa,67.0,Rural,
+17062,2026-12-21,"Escala, L'",Clinica Santa Creu,29.1,AP-7N,23.0,L'Escala,0.0,Figueres,31.2,Girona,47.2,Intermedio,
+17063,2026-12-21,Espinelves,Clinica Sant Josep,17.0,C-25,1.0,Sant Hilari Sacalm,15.0,Vic,18.9,Girona,43.2,Rural,
+17064,2026-12-21,Espolla,Clinica Santa Creu,18.8,AP-7N,12.3,Figueres,18.9,Figueres,18.9,Girona,50.9,Rural,
+17065,2026-12-21,Esponellà,Clinica Salus Infirmorum,11.7,A-26,14.0,Banyoles,11.2,Banyoles,11.2,Girona,31.2,Rural,
+17066,2026-12-21,Figueres,Clinica Santa Creu,1.9,AP-7N,5.9,Figueres,0.0,Figueres,0.0,Girona,41.8,Intermedio,
+17067,2026-12-21,Flaçà,Hospital Sociosanitari Mutuam Girona,21.1,AP-7N,13.7,Celrà,11.7,Girona,28.0,Girona,28.0,Rural,
+17068,2026-12-21,Foixà,Hospital Sociosanitari Mutuam Girona,26.5,AP-7N,18.8,La Bisbal d'Empordà,12.8,Palafrugell,29.9,Girona,33.4,Rural,
+17069,2026-12-21,Fontanals de Cerdanya,Centre Sociosanitari de Puigcerda,10.4,C-16,35.6,Puigcerdà,9.3,Manresa,72.5,Manresa,72.5,Rural,
+17070,2026-12-21,Fontanilles,Hospital Sociosanitari Mutuam Girona,35.8,C-31,12.7,Torroella de Montgrí,6.7,Palafrugell,20.5,Girona,42.6,Rural,
+17071,2026-12-21,Fontcoberta,Clinica Salus Infirmorum,10.4,AP-7N,11.9,Banyoles,9.7,Banyoles,9.7,Girona,27.4,Rural,
+17073,2026-12-21,Fornells de la Selva,Clinica Girona,14.3,A-2,9.1,Salt,14.2,Salt,14.2,Girona,16.7,Rural,Girona
+17074,2026-12-21,Fortià,Clinica Santa Creu,14.9,AP-7N,12.2,Castelló d'Empúries,9.7,Figueres,16.8,Girona,43.3,Rural,
+17075,2026-12-21,Garrigàs,Clinica Santa Creu,13.3,AP-7N,4.6,Vilafant,11.5,Figueres,15.4,Girona,37.4,Rural,
+17076,2026-12-21,Garrigoles,Hospital Sociosanitari Mutuam Girona,27.9,AP-7N,12.0,Torroella de Montgrí,19.3,Figueres,30.6,Girona,34.7,Rural,
+17077,2026-12-21,Garriguella,Clinica Santa Creu,18.2,AP-7N,15.3,Figueres,16.6,Figueres,16.6,Girona,52.0,Rural,
+17078,2026-12-21,Ger,Centre Sociosanitari de Puigcerda,12.0,C-16,37.9,Puigcerdà,10.8,Manresa,73.7,Manresa,73.7,Rural,
+17079,2026-12-21,Girona,Clinica Girona,2.4,AP-7N,9.0,Girona,0.0,Girona,0.0,Girona,0.0,Urbano,Girona
+17080,2026-12-21,Gombrèn,Hospital de Campdevanol,7.8,C-17,13.6,Ripoll,13.5,Manresa,70.1,Manresa,70.1,Rural,
+17081,2026-12-21,Gualta,Hospital Sociosanitari Mutuam Girona,33.1,C-31,14.6,La Bisbal d'Empordà,14.8,Palafrugell,21.5,Girona,40.0,Rural,
+17082,2026-12-21,Guils de Cerdanya,Centre Sociosanitari de Puigcerda,13.3,C-16,46.2,Puigcerdà,12.1,Manresa,82.6,Manresa,82.6,Rural,
+17083,2026-12-21,Hostalric,Centre Sociosanitari Verge del Puig,19.5,AP-7N,7.0,Tordera,16.3,Blanes,26.9,Granollers,37.5,Rural,
+17084,2026-12-21,Isòvol,Centre Sociosanitari de Puigcerda,15.4,C-16,38.1,Puigcerdà,14.2,Manresa,69.7,Manresa,69.7,Rural,
+17085,2026-12-21,Jafre,Hospital Sociosanitari Mutuam Girona,23.7,AP-7N,12.8,Torroella de Montgrí,12.9,Girona,30.6,Girona,30.6,Rural,
+17086,2026-12-21,"Jonquera, La",Clinica Santa Creu,22.3,AP-7N,2.1,Figueres,22.8,Figueres,22.8,Girona,49.6,Rural,
+17087,2026-12-21,Juià,Hospital Sociosanitari Mutuam Girona,18.1,AP-7N,10.5,Celrà,7.7,Girona,25.0,Girona,25.0,Rural,
+17088,2026-12-21,Lladó,Clinica Santa Creu,17.0,A-26,11.7,Vilafant,12.4,Figueres,17.9,Girona,42.0,Rural,
+17089,2026-12-21,Llagostera,Centre Sociosanitari Parc Hospitalari Martí I Julia,21.4,C-35,3.3,Llagostera,0.0,Sant Feliu de Guíxols,16.9,Girona,24.4,Intermedio,Girona
+17090,2026-12-21,Llambilles,Centre Sociosanitari Parc Hospitalari Martí I Julia,11.5,AP-7N,8.9,Cassà de la Selva,10.8,Salt,11.4,Girona,14.6,Rural,
+17091,2026-12-21,Llanars,Hospital de Campdevanol,35.9,A-26,31.6,Ripoll,30.4,Olot,38.2,Girona,80.9,Rural,
+17092,2026-12-21,Llançà,Clinica Santa Creu,23.4,AP-7N,20.6,Figueres,21.8,Figueres,21.8,Girona,57.2,Rural,
+17093,2026-12-21,Llers,Centre Sociosanitari Bernat Jaume,9.8,AP-7N,4.9,Figueres,10.7,Figueres,10.7,Girona,42.1,Rural,
+17094,2026-12-21,Llívia,Hospital de Cerdanya / Hospital de Cerdagne,11.1,C-16,,Puigcerdà,8.9,Manresa,82.9,Manresa,82.9,Rural,
+17095,2026-12-21,Lloret de Mar,Hospital Sociosanitari de Lloret de Mar,1.2,C-35,14.9,Lloret de Mar,0.0,Lloret de Mar,0.0,Girona,42.3,Intermedio,
+17096,2026-12-21,"Llosses, Les",Hospital de Campdevanol,12.3,C-17,6.6,Ripoll,12.7,Olot,49.0,Manresa,64.0,Rural,
+17097,2026-12-21,Madremanya,Hospital Sociosanitari Mutuam Girona,24.0,AP-7N,15.6,La Bisbal d'Empordà,12.9,Salt,26.7,Girona,29.9,Rural,
+17098,2026-12-21,Maià de Montcal,Clinica Salus Infirmorum,22.3,A-26,8.8,Vilafant,18.2,Banyoles,22.3,Girona,42.0,Rural,
+17099,2026-12-21,Meranges,Centre Sociosanitari de Puigcerda,22.7,C-16,45.8,Puigcerdà,21.6,Manresa,84.0,Manresa,84.0,Rural,
+17100,2026-12-21,Masarac i Vilarnadal,Clinica Santa Creu,13.3,AP-7N,7.2,Figueres,13.5,Figueres,13.5,Girona,45.4,Rural,
+17101,2026-12-21,Massanes,Hospital de Sant Celoni.,22.9,AP-7N,5.4,Maçanet de la Selva,12.7,Blanes,23.2,Granollers,37.2,Rural,
+17102,2026-12-21,Maçanet de Cabrenys,Clinica Santa Creu,28.3,AP-7N,19.9,Figueres,28.3,Figueres,28.3,Girona,58.1,Rural,
+17103,2026-12-21,Maçanet de la Selva,Hospital Sociosanitari de Lloret de Mar,20.2,AP-7N,1.8,Maçanet de la Selva,0.0,Salt,19.9,Girona,26.3,Rural,
+17105,2026-12-21,Mieres,Clinica Salus Infirmorum,11.9,AP-7N,26.7,Banyoles,14.1,Banyoles,14.1,Girona,40.7,Rural,
+17106,2026-12-21,Mollet de Peralada,Clinica Santa Creu,15.4,AP-7N,8.9,Figueres,15.6,Figueres,15.6,Girona,47.6,Rural,
+17107,2026-12-21,Molló,Hospital de Campdevanol,41.7,A-26,37.4,Ripoll,36.2,Olot,44.0,Girona,86.7,Rural,
+17109,2026-12-21,Montagut i Oix,Hospital D'Olot I Comarcal de La Garrotxa,16.4,A-26,2.3,Olot,16.0,Olot,16.0,Girona,47.8,Rural,
+17110,2026-12-21,Mont - ras,Centre Palamós Gent Gran,8.9,C-31,1.2,Palafrugell,7.8,Palafrugell,7.8,Girona,43.9,Intermedio,
+17111,2026-12-21,Navata,Clinica Santa Creu,13.2,AP-7N,9.8,Vilafant,8.5,Figueres,14.0,Girona,42.7,Rural,
+17112,2026-12-21,Ogassa,Hospital de Campdevanol,22.8,C-17,20.1,Ripoll,17.2,Olot,35.8,Girona,78.5,Rural,
+17114,2026-12-21,Olot,Hospital D'Olot I Comarcal de La Garrotxa,8.2,A-26,6.3,Olot,0.0,Olot,0.0,Girona,54.7,Intermedio,
+17115,2026-12-21,Ordis,Clinica Santa Creu,12.9,AP-7N,5.0,Vilafant,8.7,Olot,14.2,Girona,37.4,Rural,
+17116,2026-12-21,Osor,Centre Sociosanitari Parc Hospitalari Martí I Julia,27.8,C-25,15.3,Anglès,10.5,Salt,25.8,Girona,35.6,Rural,
+17117,2026-12-21,Palafrugell,Centre Palamós Gent Gran,14.5,GIV-6546,3.7,Palafrugell,0.0,Palafrugell,0.0,Girona,50.1,Intermedio,
+17118,2026-12-21,Palamós,Hospital de Palamós,3.2,C-31,7.7,Palamós,0.0,Palafrugell,18.5,Girona,46.7,Intermedio,
+17119,2026-12-21,Palau de Santa Eulàlia,Clinica Santa Creu,15.4,AP-7N,6.9,Vilafant,13.6,Figueres,17.5,Girona,36.6,Rural,
+17120,2026-12-21,Palau - saverdera,Clinica Santa Creu,22.2,AP-7N,20.2,Roses,12.8,Roses,12.8,Girona,56.4,Rural,
+17121,2026-12-21,Palau - sator,Hospital Sociosanitari Mutuam Girona,38.0,C-31,11.2,Torroella de Montgrí,10.0,Palafrugell,18.6,Girona,44.9,Rural,
+17123,2026-12-21,Palol de Revardit,Hospital Sociosanitari Mutuam Girona,13.6,AP-7N,5.5,Sarrià de Ter,11.3,Banyoles,14.2,Girona,20.5,Rural,Girona
+17124,2026-12-21,Pals,Hospital Sociosanitari Mutuam Girona,43.0,C-31,7.7,Torroella de Montgrí,10.9,Palafrugell,14.6,Girona,49.8,Rural,
+17125,2026-12-21,Pardines,Centre Sociosanitari de Puigcerda,55.6,C-17,26.7,Ripoll,25.3,Olot,64.2,Manresa,95.8,Rural,
+17126,2026-12-21,Parlavà,Hospital Sociosanitari Mutuam Girona,26.2,C-31,18.5,La Bisbal d'Empordà,9.2,Palafrugell,26.1,Girona,33.1,Rural,
+17128,2026-12-21,Pau,Clinica Santa Creu,19.0,AP-7N,16.2,Castelló d'Empúries,11.8,Roses,13.7,Girona,52.6,Rural,
+17129,2026-12-21,Pedret i Marzà,Clinica Santa Creu,13.8,AP-7N,11.1,Castelló d'Empúries,10.3,Figueres,12.1,Girona,47.5,Rural,
+17130,2026-12-21,"Pera, La",Hospital Sociosanitari Mutuam Girona,22.7,AP-7N,15.4,La Bisbal d'Empordà,11.8,Palafrugell,28.9,Girona,29.6,Rural,
+17132,2026-12-21,Peralada,Clinica Santa Creu,11.7,AP-7N,10.8,Figueres,11.9,Figueres,11.9,Girona,47.3,Rural,
+17133,2026-12-21,"Planes d'Hostoles, Les",Hospital D'Olot I Comarcal de La Garrotxa,28.2,C-25,25.9,Anglès,18.5,Olot,22.7,Girona,43.5,Rural,
+17134,2026-12-21,Planoles,Centre Sociosanitari de Puigcerda,40.4,C-17,21.2,Ripoll,21.2,Olot,60.1,Manresa,91.7,Rural,
+17135,2026-12-21,Pont de Molins,Clinica Santa Creu,10.4,AP-7N,4.1,Figueres,10.5,Figueres,10.5,Girona,40.2,Rural,
+17136,2026-12-21,Pontós,Clinica Santa Creu,14.5,AP-7N,6.3,Vilafant,12.7,Figueres,16.6,Girona,34.3,Rural,
+17137,2026-12-21,Porqueres,Clinica Salus Infirmorum,3.0,AP-7N,8.1,Banyoles,5.2,Banyoles,5.2,Girona,32.1,Intermedio,Girona
+17138,2026-12-21,Portbou,Clinica Santa Creu,34.4,AP-7N,32.0,Figueres,32.5,Figueres,32.5,Girona,67.9,Rural,
+17139,2026-12-21,"Preses, Les",Hospital D'Olot I Comarcal de La Garrotxa,14.7,A-26,17.9,Olot,9.2,Olot,9.2,Girona,57.2,Rural,
+17140,2026-12-21,"Port de la Selva, El",Clinica Santa Creu,35.1,AP-7N,32.0,Roses,23.4,Roses,23.4,Girona,68.6,Rural,
+17141,2026-12-21,Puigcerdà,Centre Sociosanitari de Puigcerda,3.0,C-16,43.5,Puigcerdà,0.0,Manresa,78.8,Manresa,78.8,Intermedio,
+17142,2026-12-21,Quart,Centre Sociosanitari Parc Hospitalari Martí I Julia,9.3,AP-7N,6.0,Salt,9.2,Salt,9.2,Girona,12.4,Rural,Girona
+17143,2026-12-21,Rabós,Clinica Santa Creu,20.2,AP-7N,12.3,Figueres,20.3,Figueres,20.3,Girona,52.3,Rural,
+17144,2026-12-21,Regencós,Hospital Sociosanitari Mutuam Girona,45.4,C-31,5.7,Palafrugell,9.8,Palafrugell,9.8,Girona,50.0,Rural,
+17145,2026-12-21,Ribes de Freser,Centre Sociosanitari de Puigcerda,46.3,C-17,15.2,Ripoll,16.0,Olot,54.9,Girona,86.5,Rural,
+17146,2026-12-21,Riells i Viabrea,Centre Sociosanitari Verge del Puig,23.1,AP-7N,16.9,Arbúcies,19.5,Blanes,38.8,Granollers,43.0,Intermedio,Barcelona
+17147,2026-12-21,Ripoll,Hospital de Campdevanol,5.5,C-17,4.5,Ripoll,0.0,Olot,39.0,Manresa,76.4,Intermedio,
+17148,2026-12-21,Riudarenes,Centre Sociosanitari Parc Hospitalari Martí I Julia,23.6,A-2,6.1,Sils,6.6,Salt,23.5,Girona,27.6,Rural,Girona
+17149,2026-12-21,Riudaura,Hospital D'Olot I Comarcal de La Garrotxa,11.4,A-26,20.3,Olot,14.6,Olot,14.6,Girona,66.6,Rural,
+17150,2026-12-21,Riudellots de la Selva,Centre Sociosanitari Parc Hospitalari Martí I Julia,13.1,AP-7N,2.6,Caldes de Malavella,11.8,Salt,13.0,Girona,19.3,Rural,Girona
+17151,2026-12-21,Riumors,Clinica Santa Creu,13.8,AP-7N,9.7,Castelló d'Empúries,12.9,Figueres,15.7,Girona,42.2,Rural,
+17152,2026-12-21,Roses,Clinica Santa Creu,30.6,AP-7N,21.8,Roses,0.0,Roses,0.0,Girona,61.5,Intermedio,
+17153,2026-12-21,Rupià,Clinica Santa Creu,25.0,AP-7N,18.3,La Bisbal d'Empordà,11.3,Palafrugell,28.4,Girona,31.8,Rural,
+17154,2026-12-21,Sales de Llierca,Hospital D'Olot I Comarcal de La Garrotxa,19.7,A-26,3.2,Olot,19.3,Olot,19.3,Girona,45.4,Rural,
+17155,2026-12-21,Salt,Centre Sociosanitari Parc Hospitalari Martí I Julia,4.4,AP-7N,3.5,Salt,0.0,Salt,0.0,Girona,10.7,Urbano,Girona
+17157,2026-12-21,Sant Andreu Salou,Centre Sociosanitari Parc Hospitalari Martí I Julia,21.0,A-2,9.5,Caldes de Malavella,6.4,Salt,20.8,Girona,24.0,Rural,
+17158,2026-12-21,Sant Climent Sescebes,Clinica Santa Creu,14.8,AP-7N,8.2,Figueres,15.0,Figueres,15.0,Girona,46.9,Rural,
+17159,2026-12-21,Sant Feliu de Buixalleu,Centre Sociosanitari Verge del Puig,25.4,AP-7N,13.2,Arbúcies,13.1,Blanes,35.1,Granollers,45.3,Rural,
+17160,2026-12-21,Sant Feliu de Guíxols,Centre Palamós Gent Gran,17.9,C-31,4.5,Sant Feliu de Guíxols,0.0,Sant Feliu de Guíxols,0.0,Girona,36.0,Intermedio,
+17161,2026-12-21,Sant Feliu de Pallerols,Hospital D'Olot I Comarcal de La Garrotxa,25.0,A-26,25.5,Olot,19.4,Olot,19.4,Girona,47.5,Rural,
+17162,2026-12-21,Sant Ferriol,Clinica Salus Infirmorum,13.9,A-26,2.7,Banyoles,13.9,Banyoles,13.9,Girona,33.6,Rural,
+17163,2026-12-21,Sant Gregori,Residencia de Gent Gran Puig D'En Roca,10.8,AP-7N,4.0,Sarrià de Ter,12.4,Salt,13.5,Girona,18.8,Rural,Girona
+17164,2026-12-21,Sant Hilari Sacalm,Clinica Sant Josep,27.2,C-25,8.3,Sant Hilari Sacalm,0.0,Vic,29.2,Girona,40.8,Intermedio,
+17165,2026-12-21,Sant Jaume de Llierca,Hospital D'Olot I Comarcal de La Garrotxa,15.7,A-26,0.0,Olot,15.3,Olot,15.3,Girona,43.2,Rural,
+17166,2026-12-21,Sant Jordi Desvalls,Hospital Sociosanitari Mutuam Girona,20.3,AP-7N,7.9,Sarrià de Ter,18.2,Girona,27.2,Girona,27.2,Rural,
+17167,2026-12-21,Sant Joan de les Abadesses,Hospital de Campdevanol,17.0,C-17,14.2,Ripoll,11.5,Olot,29.2,Girona,71.9,Rural,
+17168,2026-12-21,Sant Joan de Mollet,Hospital Sociosanitari Mutuam Girona,19.2,AP-7N,12.3,Celrà,9.8,Girona,26.1,Girona,26.1,Rural,
+17169,2026-12-21,Sant Julià de Ramis,Hospital Sociosanitari Mutuam Girona,5.3,AP-7N,0.0,Sarrià de Ter,3.2,Girona,12.1,Girona,12.1,Rural,Girona
+17170,2026-12-21,Vallfogona de Ripollès,Hospital de Campdevanol,19.7,C-17,13.7,Ripoll,14.2,Olot,25.6,Girona,68.2,Rural,
+17171,2026-12-21,Sant Llorenç de la Muga,Centre Sociosanitari Bernat Jaume,21.9,AP-7N,16.2,Vilafant,22.4,Figueres,23.7,Girona,55.1,Rural,
+17172,2026-12-21,Sant Martí de Llémena,Residencia de Gent Gran Puig D'En Roca,25.1,AP-7N,15.8,Anglès,16.5,Salt,24.8,Girona,33.0,Rural,Girona
+17173,2026-12-21,Sant Martí Vell,Hospital Sociosanitari Mutuam Girona,19.1,AP-7N,11.6,Celrà,8.8,Girona,26.0,Girona,26.0,Rural,
+17174,2026-12-21,Sant Miquel de Campmajor,Clinica Salus Infirmorum,9.0,AP-7N,22.1,Banyoles,11.2,Banyoles,11.2,Girona,37.7,Rural,
+17175,2026-12-21,Sant Miquel de Fluvià,Clinica Santa Creu,19.9,AP-7N,10.2,L'Escala,19.9,Figueres,21.8,Girona,37.6,Rural,
+17176,2026-12-21,Sant Mori,Clinica Santa Creu,22.1,AP-7N,8.6,L'Escala,18.5,Figueres,24.0,Girona,34.3,Rural,
+17177,2026-12-21,Sant Pau de Segúries,Hospital de Campdevanol,25.3,A-26,20.5,Ripoll,19.8,Olot,27.6,Girona,70.3,Rural,
+17178,2026-12-21,Sant Pere Pescador,Clinica Santa Creu,20.8,AP-7N,16.1,Castelló d'Empúries,11.7,Figueres,21.9,Girona,43.1,Rural,
+17180,2026-12-21,Santa Coloma de Farners,Centre Sociosanitari Parc Hospitalari Martí I Julia,23.7,C-25,3.6,Santa Coloma de Farners,0.0,Salt,23.5,Girona,29.6,Intermedio,Girona
+17181,2026-12-21,Santa Cristina d'Aro,Centre Palamós Gent Gran,15.6,C-31,2.7,Santa Cristina d'Aro,0.0,Sant Feliu de Guíxols,8.0,Girona,32.2,Rural,
+17182,2026-12-21,Santa Llogaia d'Àlguema,Clinica Santa Creu,9.7,AP-7N,3.3,Vilafant,10.1,Figueres,12.0,Girona,35.5,Rural,
+17183,2026-12-21,Sant Aniol de Finestres,Residencia de Gent Gran Puig D'En Roca,34.1,AP-7N,19.7,Anglès,25.6,Salt,33.8,Girona,42.0,Rural,
+17184,2026-12-21,Santa Pau,Hospital D'Olot I Comarcal de La Garrotxa,18.9,A-26,18.1,Olot,11.6,Olot,11.6,Girona,49.5,Rural,
+17185,2026-12-21,Sant Joan les Fonts,Hospital D'Olot I Comarcal de La Garrotxa,12.4,A-26,4.0,Olot,11.4,Olot,11.4,Girona,50.8,Rural,
+17186,2026-12-21,Sarrià de Ter,Hospital Sociosanitari Mutuam Girona,4.2,AP-7N,3.3,Sarrià de Ter,0.0,Girona,11.0,Girona,11.0,Urbano,Girona
+17187,2026-12-21,"Saus, Camallera i Llampaies",Hospital Sociosanitari Mutuam Girona,22.4,AP-7N,4.5,L'Escala,19.9,Figueres,24.9,Girona,30.2,Rural,
+17188,2026-12-21,"Selva de Mar, La",Clinica Santa Creu,36.1,AP-7N,33.3,Roses,25.6,Roses,25.6,Girona,69.6,Rural,
+17189,2026-12-21,"Cellera de Ter, La",Centre Sociosanitari Parc Hospitalari Martí I Julia,21.7,C-25,10.7,Anglès,4.5,Salt,19.6,Girona,29.4,Intermedio,
+17190,2026-12-21,Serinyà,Clinica Salus Infirmorum,9.7,A-26,7.2,Banyoles,9.8,Banyoles,9.8,Girona,29.5,Rural,
+17191,2026-12-21,Serra de Daró,Hospital Sociosanitari Mutuam Girona,30.3,C-31,14.9,Torroella de Montgrí,6.1,Palafrugell,22.7,Girona,37.2,Rural,
+17192,2026-12-21,Setcases,Hospital de Campdevanol,45.1,A-26,40.2,Ripoll,39.6,Olot,47.4,Girona,90.0,Rural,
+17193,2026-12-21,Sils,Hospital Sociosanitari de Lloret de Mar,23.9,A-2,3.5,Sils,0.0,Salt,22.8,Girona,26.9,Rural,Girona
+17194,2026-12-21,Susqueda,Centre Sociosanitari Parc Hospitalari Martí I Julia,36.3,C-25,25.4,Anglès,19.1,Salt,34.2,Girona,44.0,Rural,
+17195,2026-12-21,"Tallada d'Empordà, La",Hospital Sociosanitari Mutuam Girona,29.7,AP-7N,18.4,Torroella de Montgrí,11.2,Figueres,28.1,Girona,36.6,Rural,
+17196,2026-12-21,Terrades,Centre Sociosanitari Bernat Jaume,16.5,AP-7N,12.3,Vilafant,17.0,Figueres,18.3,Girona,49.7,Rural,
+17197,2026-12-21,Torrent,Hospital Sociosanitari Mutuam Girona,41.7,C-31,3.7,La Bisbal d'Empordà,10.0,Palafrugell,11.1,Girona,47.9,Rural,
+17198,2026-12-21,Torroella de Fluvià,Clinica Santa Creu,16.8,AP-7N,12.7,Castelló d'Empúries,15.8,Figueres,18.7,Girona,40.3,Rural,
+17199,2026-12-21,Torroella de Montgrí,Hospital Sociosanitari Mutuam Girona,35.7,C-31,14.5,L'Escala,17.3,Palafrugell,21.5,Girona,42.5,Intermedio,
+17200,2026-12-21,Tortellà,Hospital D'Olot I Comarcal de La Garrotxa,19.8,A-26,3.5,Olot,19.4,Olot,19.4,Girona,45.5,Rural,
+17201,2026-12-21,Toses,Centre Sociosanitari de Puigcerda,30.7,C-17,28.9,Puigcerdà,29.5,Olot,70.0,Manresa,86.6,Rural,
+17202,2026-12-21,Tossa de Mar,Hospital Sociosanitari de Lloret de Mar,12.1,C-35,14.2,Tossa de Mar,0.0,Lloret de Mar,13.1,Girona,41.3,Rural,
+17203,2026-12-21,Ultramort,Hospital Sociosanitari Mutuam Girona,29.0,AP-7N,19.5,La Bisbal d'Empordà,11.8,Palafrugell,28.5,Girona,35.8,Rural,
+17204,2026-12-21,Ullà,Hospital Sociosanitari Mutuam Girona,33.5,C-31,18.8,L'Escala,14.1,Palafrugell,25.9,Girona,40.4,Intermedio,
+17205,2026-12-21,Ullastret,Hospital Sociosanitari Mutuam Girona,33.8,C-31,11.7,La Bisbal d'Empordà,8.6,Palafrugell,19.7,Girona,40.7,Rural,
+17206,2026-12-21,Urús,Centre Sociosanitari de Puigcerda,15.4,C-16,30.8,Puigcerdà,14.2,Manresa,66.3,Manresa,66.3,Rural,
+17207,2026-12-21,"Vall d'en Bas, La",Hospital D'Olot I Comarcal de La Garrotxa,19.7,A-26,19.9,Olot,14.2,Olot,14.2,Girona,55.9,Rural,
+17208,2026-12-21,"Vall de Bianya, La",Hospital D'Olot I Comarcal de La Garrotxa,14.1,A-26,6.3,Olot,13.0,Olot,13.0,Girona,55.7,Rural,
+17209,2026-12-21,Vall - llobrega,Centre Palamós Gent Gran,8.6,C-31,3.1,Calonge i Sant Antoni,9.3,Palafrugell,12.7,Girona,42.8,Rural,
+17210,2026-12-21,Ventalló,Clinica Santa Creu,19.0,AP-7N,10.0,L'Escala,13.8,Figueres,21.1,Girona,35.8,Rural,
+17211,2026-12-21,Verges,Hospital Sociosanitari Mutuam Girona,27.3,AP-7N,16.3,Torroella de Montgrí,8.7,Figueres,28.3,Girona,34.1,Rural,
+17212,2026-12-21,Vidrà,Hospital  de  Sant  Jaume,29.9,C-17,12.9,Torelló,24.8,Manlleu,29.7,Manresa,61.1,Rural,
+17213,2026-12-21,Vidreres,Hospital Sociosanitari de Lloret de Mar,17.8,C-35,0.7,Vidreres,0.0,Lloret de Mar,17.6,Girona,26.7,Intermedio,Girona
+17214,2026-12-21,Vilabertran,Clinica Santa Creu,7.0,AP-7N,6.0,Figueres,7.0,Figueres,7.0,Girona,42.7,Rural,
+17215,2026-12-21,Vilablareix,Centre Sociosanitari Parc Hospitalari Martí I Julia,7.7,AP-7N,6.2,Salt,6.6,Salt,6.6,Girona,13.5,Urbano,Girona
+17216,2026-12-21,Viladasens,Hospital Sociosanitari Mutuam Girona,19.9,AP-7N,3.6,Sarrià de Ter,17.8,Banyoles,23.5,Girona,26.7,Rural,
+17217,2026-12-21,Viladamat,Clinica Santa Creu,21.1,AP-7N,13.5,L'Escala,9.7,Figueres,23.0,Girona,39.0,Rural,
+17218,2026-12-21,Vilademuls,Hospital Sociosanitari Mutuam Girona,21.7,A-2,3.3,Banyoles,18.8,Banyoles,18.8,Girona,28.6,Rural,
+17220,2026-12-21,Viladrau,Clinica Sant Josep,21.8,C-25,5.3,Taradell,15.0,Vic,23.7,Girona,45.7,Rural,
+17221,2026-12-21,Vilafant,Clinica Santa Creu,4.6,AP-7N,7.1,Vilafant,0.0,Figueres,5.5,Girona,39.1,Intermedio,
+17222,2026-12-21,Vilaür,Clinica Santa Creu,18.7,AP-7N,5.4,Vilafant,16.9,Figueres,20.9,Girona,30.8,Rural,
+17223,2026-12-21,Vilajuïga,Clinica Santa Creu,17.4,AP-7N,14.8,Castelló d'Empúries,14.1,Figueres,15.6,Girona,50.9,Rural,
+17224,2026-12-21,Vilallonga de Ter,Hospital de Campdevanol,39.9,A-26,34.9,Ripoll,34.4,Olot,42.2,Girona,84.9,Rural,
+17225,2026-12-21,Vilamacolum,Clinica Santa Creu,17.0,AP-7N,14.9,Castelló d'Empúries,16.4,Figueres,18.9,Girona,44.6,Rural,
+17226,2026-12-21,Vilamalla,Clinica Santa Creu,8.9,AP-7N,4.1,Vilafant,10.5,Figueres,10.8,Girona,36.1,Rural,
+17227,2026-12-21,Vilamaniscle,Clinica Santa Creu,23.0,AP-7N,17.1,Figueres,21.3,Figueres,21.3,Girona,56.7,Rural,
+17228,2026-12-21,Vilanant,Clinica Santa Creu,11.2,AP-7N,11.5,Vilafant,6.5,Figueres,12.0,Girona,43.9,Rural,
+17230,2026-12-21,Vila - sacra,Clinica Santa Creu,11.4,AP-7N,8.2,Castelló d'Empúries,9.3,Figueres,10.1,Girona,42.8,Rural,
+17232,2026-12-21,Vilopriu,Hospital Sociosanitari Mutuam Girona,23.2,AP-7N,9.7,Torroella de Montgrí,17.6,Figueres,27.5,Girona,30.1,Rural,
+17233,2026-12-21,Vilobí d'Onyar,Centre Sociosanitari Parc Hospitalari Martí I Julia,16.8,AP-7N,4.9,Santa Coloma de Farners,12.9,Salt,16.6,Girona,23.0,Rural,Girona
+17234,2026-12-21,Biure,Clinica Santa Creu,13.3,AP-7N,5.4,Figueres,13.3,Figueres,13.3,Girona,43.1,Rural,
+17901,2026-12-21,"Cruïlles, Monells i Sant Sadurní de l'Heura",Centre Sociosanitari Parc Hospitalari Martí I Julia,29.0,C-31,16.3,La Bisbal d'Empordà,6.3,Palafrugell,23.4,Girona,32.1,Rural,
+17902,2026-12-21,Forallac,Hospital Sociosanitari Mutuam Girona,34.4,C-31,7.9,La Bisbal d'Empordà,2.7,Palafrugell,14.7,Girona,40.8,Rural,
+17903,2026-12-21,Sant Julià del Llor i Bonmatí,Centre Sociosanitari Parc Hospitalari Martí I Julia,15.1,C-25,11.4,Anglès,4.8,Salt,13.1,Girona,22.9,Rural,Girona
+25001,2026-12-21,Abella de la Conca,Hospital Comarcal del Pallars,24.5,A-2,64.7,Tremp,24.9,Lleida,90.8,Lleida,90.8,Rural,
+25002,2026-12-21,Àger,Hospital Comarcal del Pallars,26.3,C-13,40.9,Tremp,26.6,Lleida,56.0,Lleida,56.0,Rural,
+25003,2026-12-21,Agramunt,Hestia Balaguer.,24.5,A-2,14.4,Agramunt,0.0,Igualada,46.9,Lleida,53.2,Intermedio,
+25004,2026-12-21,"Alamús, Els",Hospital Jaume Nadal Meroles,16.9,A-2,7.4,Mollerussa,17.5,Lleida,20.1,Lleida,20.1,Rural,Lleida
+25005,2026-12-21,Alàs i Cerc,Fundacio Sant Hospital.,7.5,C-16,58.0,La Seu d'Urgell,8.0,Manresa,93.7,Manresa,93.7,Rural,
+25006,2026-12-21,"Albagés, L'",Hospital Jaume Nadal Meroles,28.1,AP-2,14.6,Les Borges Blanques,19.7,Lleida,31.8,Lleida,31.8,Rural,
+25007,2026-12-21,Albatàrrec,Hospital Jaume Nadal Meroles,7.3,LL-12,2.5,Lleida,11.0,Lleida,11.0,Lleida,11.0,Rural,Lleida
+25008,2026-12-21,Albesa,Hestia Balaguer.,18.6,A-2,11.6,Balaguer,17.2,Lleida,26.9,Lleida,26.9,Rural,
+25009,2026-12-21,"Albi, L'",Residencia Alt Camp,30.2,AP-2,1.4,Les Borges Blanques,19.5,Valls,31.2,Lleida,34.5,Rural,
+25010,2026-12-21,Alcanó,Hospital Jaume Nadal Meroles,12.7,LL-12,7.9,Lleida,16.4,Lleida,16.4,Lleida,16.4,Rural,
+25011,2026-12-21,Alcarràs,Centro Sanitario Bajo Cinca-Baix Cinca,18.8,A-2,4.8,Alcarràs,0.0,Lleida,21.2,Lleida,21.2,Intermedio,Lleida
+25012,2026-12-21,Alcoletge,Hospital Jaume Nadal Meroles,16.4,A-2,4.7,Alpicat,17.0,Lleida,18.1,Lleida,18.1,Rural,Lleida
+25013,2026-12-21,Alfarràs,Hestia Balaguer.,22.3,A-14,16.1,Almacelles,17.3,Lleida,31.2,Lleida,31.2,Rural,Lleida
+25014,2026-12-21,Alfés,Hospital Jaume Nadal Meroles,8.9,LL-12,4.2,Lleida,12.6,Lleida,12.6,Lleida,12.6,Rural,
+25015,2026-12-21,Algerri,Hestia Balaguer.,17.3,A-2,20.9,Balaguer,15.6,Lleida,35.3,Lleida,35.3,Rural,
+25016,2026-12-21,Alguaire,Residencia Terraferma,14.6,A-14,3.2,Alpicat,15.7,Lleida,26.5,Lleida,26.5,Rural,Lleida
+25017,2026-12-21,Alins,Hospital Comarcal del Pallars,60.3,C-13,115.8,Tremp,60.0,Lleida,137.0,Lleida,137.0,Rural,
+25019,2026-12-21,Almacelles,Residencia Terraferma,15.2,A-22,3.2,Almacelles,0.0,Lleida,25.6,Lleida,25.6,Intermedio,Lleida
+25020,2026-12-21,Almatret,Centro Sanitario Bajo Cinca-Baix Cinca,35.5,A-2,27.3,Fraga,36.4,Lleida,46.0,Lleida,46.0,Rural,
+25021,2026-12-21,Almenar,Residencia Terraferma,21.9,A-14,10.7,Almacelles,16.5,Lleida,29.0,Lleida,29.0,Rural,Lleida
+25022,2026-12-21,Alòs de Balaguer,Hestia Balaguer.,27.8,C-13,34.1,Agramunt,26.8,Lleida,57.8,Lleida,57.8,Rural,
+25023,2026-12-21,Alpicat,Residencia Terraferma,1.1,A-22,3.8,Alpicat,0.0,Lleida,17.4,Lleida,17.4,Intermedio,Lleida
+25024,2026-12-21,Alt Àneu,Espitau Val D'Aran,37.2,C-13,123.1,Vielha e Mijaran,37.2,Lleida,144.2,Lleida,144.2,Rural,
+25025,2026-12-21,Naut Aran,Espitau Val D'Aran,10.9,A-22,116.5,Vielha e Mijaran,10.9,Lleida,152.9,Lleida,164.7,Rural,
+25027,2026-12-21,Anglesola,Hestia Balaguer.,25.5,A-2,2.0,Tàrrega,8.5,Lleida,38.7,Lleida,38.7,Rural,
+25029,2026-12-21,Arbeca,Hospital Jaume Nadal Meroles,30.2,AP-2,9.5,Les Borges Blanques,7.6,Lleida,33.9,Lleida,33.9,Rural,
+25030,2026-12-21,"Pont de Bar, El",Fundacio Sant Hospital.,14.4,C-16,48.7,La Seu d'Urgell,14.1,Manresa,84.7,Manresa,84.7,Rural,
+25031,2026-12-21,Arres,Espitau Val D'Aran,15.2,A-22,119.8,Vielha e Mijaran,15.2,Lleida,156.4,Lleida,156.4,Rural,
+25032,2026-12-21,Arsèguel,Fundacio Sant Hospital.,14.9,C-16,52.1,La Seu d'Urgell,14.6,Manresa,88.3,Manresa,88.3,Rural,
+25033,2026-12-21,Artesa de Lleida,Hospital Jaume Nadal Meroles,13.5,C-13,5.9,Lleida,17.2,Lleida,17.2,Lleida,17.2,Rural,Lleida
+25034,2026-12-21,Artesa de Segre,Hestia Balaguer.,22.1,A-2,25.9,Agramunt,14.6,Lleida,52.1,Lleida,52.1,Rural,
+25035,2026-12-21,"Sentiu de Sió, La",Hestia Balaguer.,6.0,C-13,14.7,Balaguer,8.4,Lleida,36.0,Lleida,36.0,Rural,
+25036,2026-12-21,Aspa,Hospital Jaume Nadal Meroles,15.4,LL-12,10.6,Lleida,19.1,Lleida,19.1,Lleida,19.1,Rural,
+25037,2026-12-21,"Avellanes i Santa Linya, Les",Hestia Balaguer.,16.7,C-13,26.7,Balaguer,14.7,Lleida,41.4,Lleida,41.4,Rural,
+25038,2026-12-21,Aitona,Centro Sanitario Bajo Cinca-Baix Cinca,16.4,A-2,6.3,Alcarràs,14.4,Lleida,31.5,Lleida,31.5,Rural,
+25039,2026-12-21,Baix Pallars,Hospital Comarcal del Pallars,24.9,C-13,80.6,Tremp,24.6,Lleida,101.6,Lleida,101.6,Rural,
+25040,2026-12-21,Balaguer,Hestia Balaguer.,3.4,C-13,13.3,Balaguer,0.0,Lleida,30.6,Lleida,30.6,Intermedio,
+25041,2026-12-21,Barbens,Hestia Balaguer.,25.4,A-2,4.3,Bellpuig,11.7,Lleida,38.9,Lleida,38.9,Rural,
+25042,2026-12-21,"Baronia de Rialb, La",Hestia Balaguer.,34.3,C-25,29.5,Guissona,24.7,Igualada,57.9,Lleida,58.1,Rural,
+25043,2026-12-21,"Vall de Boí, La",Espitau Val D'Aran,40.9,A-22,89.9,Vielha e Mijaran,40.9,Lleida,126.1,Lleida,126.1,Rural,
+25044,2026-12-21,Bassella,"Centre Sanitari del Solsones, Fpc",20.0,C-25,38.3,Solsona,19.2,Manresa,64.3,Manresa,64.3,Rural,
+25045,2026-12-21,Bausen,Espitau Val D'Aran,25.1,A-22,129.6,Vielha e Mijaran,25.1,Lleida,166.4,Lleida,166.4,Rural,
+25046,2026-12-21,Belianes,Residencia Alt Camp,37.5,A-2,9.6,Bellpuig,8.1,Valls,38.5,Lleida,41.8,Rural,
+25047,2026-12-21,Bellcaire d'Urgell,Hestia Balaguer.,7.6,A-2,12.1,Balaguer,10.5,Lleida,36.2,Lleida,36.2,Rural,
+25048,2026-12-21,Bell - lloc d'Urgell,Hospital Jaume Nadal Meroles,17.1,A-2,1.6000000000000003,Mollerussa,11.6,Lleida,22.7,Lleida,22.7,Rural,Lleida
+25049,2026-12-21,Bellmunt d'Urgell,Hestia Balaguer.,13.7,A-2,15.6,Balaguer,16.5,Lleida,42.3,Lleida,42.3,Rural,
+25050,2026-12-21,Bellpuig,Hestia Balaguer.,31.6,A-2,2.9,Bellpuig,0.0,Lleida,37.1,Lleida,37.1,Rural,
+25051,2026-12-21,Bellver de Cerdanya,Centre Sociosanitari de Puigcerda,20.7,A-2,34.5,Puigcerdà,19.6,Lleida,70.5,Lleida,70.5,Rural,
+25052,2026-12-21,Bellvís,Hestia Balaguer.,17.0,A-2,4.8,Mollerussa,16.3,Lleida,27.0,Lleida,27.0,Rural,Lleida
+25053,2026-12-21,Benavent de Segrià,Residencia Terraferma,15.3,A-2,4.0,Alpicat,15.1,Lleida,18.7,Lleida,18.7,Rural,Lleida
+25055,2026-12-21,Biosca,"Centre Sanitari del Solsones, Fpc",20.8,C-25,13.4,Guissona,10.3,Manresa,39.9,Manresa,39.9,Rural,
+25056,2026-12-21,Bovera,Hospital Jaume Nadal Meroles,35.0,LL-12,30.5,Móra d'Ebre,34.7,Lleida,38.7,Lleida,38.7,Rural,
+25057,2026-12-21,"Bòrdes, Es",Espitau Val D'Aran,9.5,A-22,114.5,Vielha e Mijaran,9.5,Lleida,150.7,Lleida,150.7,Rural,
+25058,2026-12-21,"Borges Blanques, Les",Hospital Jaume Nadal Meroles,26.3,AP-2,4.9,Les Borges Blanques,0.0,Lleida,30.0,Lleida,30.0,Intermedio,Lleida
+25059,2026-12-21,Bossòst,Espitau Val D'Aran,15.3,A-22,120.1,Vielha e Mijaran,15.3,Lleida,156.5,Lleida,156.5,Rural,
+25060,2026-12-21,Cabanabona,"Centre Sanitari del Solsones, Fpc",36.1,C-25,19.1,Guissona,14.1,Igualada,47.3,Manresa,54.2,Rural,
+25061,2026-12-21,Cabó,Fundacio Sant Hospital.,36.1,C-25,74.3,La Seu d'Urgell,36.1,Manresa,98.3,Manresa,98.3,Rural,
+25062,2026-12-21,Camarasa,Hestia Balaguer.,11.6,C-13,19.7,Balaguer,12.9,Lleida,41.6,Lleida,41.6,Rural,
+25063,2026-12-21,Canejan,Espitau Val D'Aran,28.6,A-22,133.0,Vielha e Mijaran,28.6,Lleida,169.8,Lleida,169.8,Rural,
+25064,2026-12-21,Castellar de la Ribera,"Centre Sanitari del Solsones, Fpc",10.5,C-25,43.5,Solsona,9.7,Manresa,55.1,Manresa,55.1,Rural,
+25067,2026-12-21,Castelldans,Hospital Jaume Nadal Meroles,21.5,AP-2,6.6,Les Borges Blanques,12.0,Lleida,25.2,Lleida,25.2,Rural,
+25068,2026-12-21,Castellnou de Seana,Hestia Balaguer.,25.5,A-2,1.4,Mollerussa,9.3,Lleida,31.5,Lleida,31.5,Rural,
+25069,2026-12-21,Castelló de Farfanya,Hestia Balaguer.,10.9,C-13,18.9,Balaguer,9.2,Lleida,34.4,Lleida,34.4,Rural,
+25070,2026-12-21,Castellserà,Hestia Balaguer.,15.8,A-2,11.6,Agramunt,13.8,Lleida,44.4,Lleida,44.4,Rural,
+25071,2026-12-21,Cava,Fundacio Sant Hospital.,22.5,C-16,60.3,La Seu d'Urgell,22.2,Manresa,95.8,Manresa,95.8,Rural,
+25072,2026-12-21,Cervera,Hospital D'Igualada,26.7,A-2,4.0,Cervera,0.0,Igualada,30.8,Manresa,44.2,Intermedio,
+25073,2026-12-21,Cervià de les Garrigues,Residencia Alt Camp,35.1,AP-2,5.5,Les Borges Blanques,19.4,Valls,36.1,Lleida,39.4,Rural,
+25074,2026-12-21,Ciutadilla,Residencia Alt Camp,35.3,A-2,12.1,Tàrrega,12.4,Valls,36.3,Tarragona,52.3,Rural,
+25075,2026-12-21,Clariana de Cardener,"Centre Sanitari del Solsones, Fpc",15.2,C-25,26.4,Solsona,14.5,Manresa,32.6,Manresa,32.6,Rural,
+25076,2026-12-21,"Cogul, El",Hospital Jaume Nadal Meroles,20.0,AP-2,13.4,Les Borges Blanques,20.3,Lleida,23.7,Lleida,23.7,Rural,
+25077,2026-12-21,Coll de Nargó,Fundacio Sant Hospital.,29.3,C-25,55.6,La Seu d'Urgell,29.2,Manresa,81.7,Manresa,81.7,Rural,
+25078,2026-12-21,Corbins,Hospital Santa Maria,14.3,A-2,4.4,Alpicat,15.5,Lleida,16.8,Lleida,16.8,Rural,Lleida
+25079,2026-12-21,Cubells,Hestia Balaguer.,14.7,C-13,21.9,Balaguer,17.1,Lleida,44.7,Lleida,44.7,Rural,
+25081,2026-12-21,"Espluga Calba, L'",Residencia Alt Camp,34.0,AP-2,15.3,Les Borges Blanques,20.0,Valls,35.0,Lleida,43.6,Rural,
+25082,2026-12-21,Espot,Espitau Val D'Aran,49.9,C-13,122.2,Vielha e Mijaran,49.9,Lleida,144.7,Lleida,144.7,Rural,
+25085,2026-12-21,Estaràs,Hospital D'Igualada,26.5,C-25,2.6,Cervera,13.7,Igualada,30.6,Manresa,36.0,Rural,
+25086,2026-12-21,Esterri d'Àneu,Espitau Val D'Aran,40.8,C-13,121.3,Vielha e Mijaran,40.8,Lleida,142.8,Lleida,142.8,Rural,
+25087,2026-12-21,Esterri de Cardós,Hospital Comarcal del Pallars,65.0,C-13,120.5,Tremp,64.6,Lleida,141.7,Lleida,141.7,Rural,
+25088,2026-12-21,Estamariu,Fundacio Sant Hospital.,12.3,C-16,62.8,La Seu d'Urgell,12.0,Manresa,96.4,Manresa,96.4,Rural,
+25089,2026-12-21,Farrera,Hospital Comarcal del Pallars,63.6,C-13,118.3,Tremp,63.2,Lleida,140.3,Lleida,140.3,Rural,
+25092,2026-12-21,"Floresta, La",Hospital Jaume Nadal Meroles,30.2,AP-2,9.3,Les Borges Blanques,10.3,Lleida,33.9,Lleida,33.9,Rural,
+25093,2026-12-21,Fondarella,Hospital Santa Maria,23.5,A-2,0.6,Mollerussa,3.9,Lleida,26.9,Lleida,26.9,Intermedio,
+25094,2026-12-21,Foradada,Hestia Balaguer.,18.5,C-13,27.3,Agramunt,17.5,Lleida,48.5,Lleida,48.5,Rural,
+25096,2026-12-21,"Fuliola, La",Hestia Balaguer.,18.0,A-2,10.3,Agramunt,15.1,Lleida,43.3,Lleida,43.3,Rural,
+25097,2026-12-21,Fulleda,Residencia Alt Camp,29.5,AP-2,12.6,Montblanc,22.9,Valls,30.5,Tarragona,46.6,Rural,
+25098,2026-12-21,Gavet de la Conca,Hospital Comarcal del Pallars,9.1,C-13,63.3,Tremp,9.4,Lleida,85.2,Lleida,85.2,Rural,
+25099,2026-12-21,Golmés,Hestia Balaguer.,26.1,A-2,3.0,Mollerussa,5.9,Lleida,31.3,Lleida,31.3,Rural,
+25100,2026-12-21,Gósol,Fundacio Sant Hospital.,43.8,C-16,32.6,La Seu d'Urgell,44.6,Manresa,99.4,Manresa,99.4,Rural,
+25101,2026-12-21,"Granadella, La",Hospital Jaume Nadal Meroles,28.4,LL-12,24.1,Lleida,32.1,Lleida,32.1,Lleida,32.1,Rural,
+25102,2026-12-21,"Granja d'Escarp, La",Centro Sanitario Bajo Cinca-Baix Cinca,17.5,A-2,12.2,Fraga,18.4,Lleida,41.2,Lleida,41.2,Rural,
+25103,2026-12-21,Granyanella,Hospital D'Igualada,31.2,A-2,1.1,Cervera,6.4,Igualada,35.4,Manresa,48.7,Rural,
+25104,2026-12-21,Granyena de Segarra,Hospital D'Igualada,31.2,A-2,8.7,Cervera,7.2,Igualada,35.3,Manresa,49.5,Rural,
+25105,2026-12-21,Granyena de les Garrigues,Hospital Jaume Nadal Meroles,19.3,LL-12,13.4,Lleida,23.1,Lleida,23.1,Lleida,23.1,Rural,
+25109,2026-12-21,Guimerà,Residencia Alt Camp,38.0,A-2,15.3,Tàrrega,14.6,Valls,39.0,Tarragona,55.0,Rural,
+25110,2026-12-21,Guissona,"Centre Sanitari del Solsones, Fpc",30.3,C-25,10.7,Guissona,0.0,Igualada,40.4,Manresa,44.4,Intermedio,
+25111,2026-12-21,Guixers,Hospital Comarcal de Sant Bernabé,21.5,C-16,21.9,Berga,20.6,Manresa,57.6,Manresa,57.6,Rural,
+25112,2026-12-21,Ivars de Noguera,Hestia Balaguer.,24.3,A-14,19.0,Almacelles,21.0,Lleida,35.0,Lleida,35.0,Rural,
+25113,2026-12-21,Ivars d'Urgell,Hestia Balaguer.,20.3,A-2,4.8,Bellpuig,12.1,Lleida,37.5,Lleida,37.5,Rural,
+25114,2026-12-21,Ivorra,"Centre Sanitari del Solsones, Fpc",31.6,C-25,5.7,Guissona,13.1,Manresa,38.2,Manresa,38.2,Rural,
+25115,2026-12-21,Isona i Conca Dellà,Hospital Comarcal del Pallars,16.2,A-2,55.4,Tremp,16.5,Lleida,82.0,Lleida,82.0,Rural,
+25118,2026-12-21,Juncosa,Hospital Jaume Nadal Meroles,34.5,AP-2,24.2,Les Borges Blanques,32.7,Lleida,38.2,Lleida,38.2,Rural,
+25119,2026-12-21,Juneda,Hospital Jaume Nadal Meroles,24.1,AP-2,6.7,Les Borges Blanques,9.9,Lleida,27.8,Lleida,27.8,Rural,Lleida
+25120,2026-12-21,Lleida,Vithas Hospital Montserrat,1.2,LL-12,4.8,Lleida,0.0,Lleida,0.0,Lleida,0.0,Urbano,Lleida
+25121,2026-12-21,Les,Espitau Val D'Aran,19.8,A-22,124.3,Vielha e Mijaran,19.8,Lleida,161.0,Lleida,161.0,Rural,
+25122,2026-12-21,Linyola,Hestia Balaguer.,14.4,A-2,7.0,Mollerussa,10.5,Lleida,36.9,Lleida,36.9,Rural,
+25123,2026-12-21,Lladorre,Hospital Comarcal del Pallars,64.3,C-13,119.9,Tremp,63.9,Lleida,141.0,Lleida,141.0,Rural,
+25124,2026-12-21,Lladurs,"Centre Sanitari del Solsones, Fpc",10.2,C-25,40.9,Solsona,9.2,Manresa,53.2,Manresa,53.2,Rural,
+25125,2026-12-21,Llardecans,Hospital Jaume Nadal Meroles,26.2,LL-12,21.5,Lleida,29.9,Lleida,29.9,Lleida,29.9,Rural,
+25126,2026-12-21,Llavorsí,Hospital Comarcal del Pallars,50.1,C-13,105.6,Tremp,49.8,Lleida,126.9,Lleida,126.9,Rural,
+25127,2026-12-21,Lles de Cerdanya,Fundacio Sant Hospital.,31.0,C-16,49.4,La Seu d'Urgell,30.7,Manresa,86.8,Manresa,86.8,Rural,
+25128,2026-12-21,Llimiana,Hospital Comarcal del Pallars,19.4,C-13,50.3,Tremp,19.7,Lleida,73.0,Lleida,73.0,Rural,
+25129,2026-12-21,Llobera,"Centre Sanitari del Solsones, Fpc",8.4,C-25,28.5,Solsona,10.0,Manresa,50.7,Manresa,50.7,Rural,
+25130,2026-12-21,Maldà,Residencia Alt Camp,36.8,A-2,18.0,Bellpuig,11.2,Valls,37.8,Lleida,44.2,Rural,
+25131,2026-12-21,Massalcoreig,Centro Sanitario Bajo Cinca-Baix Cinca,12.5,A-2,6.3,Fraga,10.4,Lleida,36.1,Lleida,36.1,Rural,
+25132,2026-12-21,Massoteres,"Centre Sanitari del Solsones, Fpc",26.6,C-25,13.4,Guissona,3.8,Igualada,42.3,Manresa,44.8,Rural,
+25133,2026-12-21,Maials,Centro Sanitario Bajo Cinca-Baix Cinca,24.0,A-2,18.7,Fraga,24.9,Lleida,33.4,Lleida,33.4,Rural,
+25134,2026-12-21,Menàrguens,Hestia Balaguer.,12.6,C-13,6.9,Balaguer,11.1,Lleida,22.2,Lleida,22.2,Rural,
+25135,2026-12-21,Miralcamp,Hestia Balaguer.,28.9,A-2,6.6,Mollerussa,7.3,Lleida,33.8,Lleida,33.8,Intermedio,
+25136,2026-12-21,"Molsosa, La",Hospital D'Igualada,32.8,C-25,11.8,Sant Joan de Vilatorrada,30.9,Manresa,34.4,Manresa,34.4,Rural,
+25137,2026-12-21,Mollerussa,Hestia Balaguer.,21.7,A-2,1.2,Mollerussa,0.0,Lleida,30.3,Lleida,30.3,Intermedio,
+25138,2026-12-21,Montgai,Hestia Balaguer.,13.7,A-2,18.9,Agramunt,13.1,Lleida,43.7,Lleida,43.7,Rural,
+25139,2026-12-21,Montellà i Martinet,Fundacio Sant Hospital.,21.9,C-16,41.0,La Seu d'Urgell,21.6,Manresa,76.6,Manresa,76.6,Rural,
+25140,2026-12-21,Montferrer i Castellbò,Fundacio Sant Hospital.,9.2,C-16,67.1,La Seu d'Urgell,9.2,Manresa,102.5,Manresa,102.5,Rural,
+25141,2026-12-21,Montoliu de Segarra,Hospital D'Igualada,31.5,A-2,10.8,Cervera,11.3,Igualada,35.6,Manresa,53.6,Rural,
+25142,2026-12-21,Montoliu de Lleida,Hospital Jaume Nadal Meroles,8.0,LL-12,3.1,Lleida,11.7,Lleida,11.7,Lleida,11.7,Rural,
+25143,2026-12-21,Montornès de Segarra,Hospital D'Igualada,38.8,A-2,16.7,Cervera,14.8,Igualada,42.9,Manresa,57.1,Rural,
+25145,2026-12-21,Nalec,Residencia Alt Camp,34.0,A-2,12.5,Tàrrega,11.5,Valls,35.0,Lleida,50.3,Rural,
+25146,2026-12-21,Navès,"Centre Sanitari del Solsones, Fpc",12.9,C-16,24.8,Solsona,12.7,Manresa,45.5,Manresa,45.5,Rural,
+25148,2026-12-21,Odèn,"Centre Sanitari del Solsones, Fpc",36.2,C-16,55.3,Solsona,35.4,Manresa,80.2,Manresa,80.2,Rural,
+25149,2026-12-21,Oliana,"Centre Sanitari del Solsones, Fpc",24.8,C-25,43.4,Solsona,24.0,Manresa,69.4,Manresa,69.4,Rural,
+25150,2026-12-21,Oliola,Hestia Balaguer.,32.7,C-25,31.9,Guissona,28.2,Igualada,61.4,Manresa,61.7,Rural,
+25151,2026-12-21,Olius,"Centre Sanitari del Solsones, Fpc",7.6,C-25,33.7,Solsona,7.4,Manresa,47.0,Manresa,47.0,Rural,
+25152,2026-12-21,"Oluges, Les",Hospital D'Igualada,27.4,C-25,2.5,Cervera,11.1,Igualada,31.6,Manresa,36.4,Rural,
+25153,2026-12-21,"Omellons, Els",Hospital Jaume Nadal Meroles,34.5,AP-2,12.9,Les Borges Blanques,14.6,Valls,36.4,Lleida,38.2,Rural,
+25154,2026-12-21,"Omells de na Gaia, Els",Residencia Alt Camp,29.6,AP-2,18.0,Bellpuig,17.7,Valls,30.6,Tarragona,46.7,Rural,
+25155,2026-12-21,Organyà,Fundacio Sant Hospital.,23.4,C-25,59.8,La Seu d'Urgell,23.3,Manresa,85.6,Manresa,85.6,Rural,
+25156,2026-12-21,Os de Balaguer,Hestia Balaguer.,15.9,C-13,24.2,Balaguer,13.9,Lleida,40.6,Lleida,40.6,Rural,
+25157,2026-12-21,Ossó de Sió,Hestia Balaguer.,32.8,A-2,10.0,Agramunt,9.0,Igualada,39.6,Manresa,49.8,Rural,
+25158,2026-12-21,"Palau d'Anglesola, El",Hestia Balaguer.,20.7,A-2,1.7,Mollerussa,5.6,Lleida,27.4,Lleida,27.4,Intermedio,Lleida
+25161,2026-12-21,Conca de Dalt,Hospital Comarcal del Pallars,12.8,C-13,68.8,Tremp,12.5,Lleida,89.5,Lleida,89.5,Rural,
+25163,2026-12-21,"Coma i la Pedra, La","Centre Sanitari del Solsones, Fpc",29.1,C-16,33.8,Solsona,28.1,Manresa,69.5,Manresa,69.5,Rural,
+25164,2026-12-21,Penelles,Hestia Balaguer.,13.5,A-2,13.6,Balaguer,16.3,Lleida,42.1,Lleida,42.1,Rural,
+25165,2026-12-21,Peramola,"Centre Sanitari del Solsones, Fpc",27.9,C-25,46.3,Solsona,27.1,Manresa,72.5,Manresa,72.5,Rural,

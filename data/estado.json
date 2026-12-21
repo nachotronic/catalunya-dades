@@ -459,6 +459,15 @@
   "durada": 384,
   "resum": "379 ABS en la provincia (de 379)\nmortalidad [2021, 2022, 2023, 2024, 2025]: 379 ABS; RME Girona 100.2\natención primaria 2022-12: 21 indicadores, 372 ABS\nreceptes: 1128 files (fins 2025-10), 175 grups ATC\ninfeccions: setmanes fins 2026-12-07, 80 ABS\ncentres sanitaris: 1242 ({'cap': 730, 'mental': 162, 'sociosanitari': 122, 'continuada': 99, 'hospital': 70, 'drogues': 59})"
  },
+ "sidamun": {
+  "estat": "ok",
+  "intent": "2026-12-21T11:40:01Z",
+  "ok": "2026-12-21T11:40:01Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 3601,
+  "resum": "SIDAMUN: 17 indicadores, 947 municipios del ámbito; detalle de 675 municipios (675 nuevos, faltan 272)\n\nNovetat: nou"
+ },
  "sinistralitat": {
   "estat": "ok",
   "intent": "2026-12-08T19:24:16Z",

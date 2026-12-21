@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-17 13:39 UTC
+Última ejecución: 2026-12-21 12:40 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -64,7 +64,7 @@
 | aigua_bany — Qualitat de les aigües de bany: classificació de cada platja i zona de bany interior des del 2008 i anàlisis de cada temporada (Agència Catalana de l'Aigua, PlatgesCat) | ok | 2026-12-08 19:07 | 2026-12-08 19:07 | anual (anàlisis quinzenals a l'estiu) |
 | aigua — Preu de l'aigua per municipi: subministrament, clavegueram i cànon (Agència Catalana de l'Aigua) | ok | 2026-12-08 19:10 | 2026-12-08 19:10 | anual |
 | liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries (Ministerio de Hacienda, CONPREL) | ok | 2026-12-08 19:10 | 2026-12-08 19:10 | anual |
-| ine_cens — INE, cens anual, índex de preus del lloguer, habitatges buits (cens 2021), migracions, PIB provincial, divorcis, matrimonis i nacionalitzacions | ok | 2026-12-08 19:14 | 2026-12-08 19:14 | anual |
+| ine_cens — INE, cens anual, índex de preus del lloguer, habitatges buits (cens 2021), migracions, PIB provincial, divorcis, matrimonis, nacionalitzacions, Nomenclàtor (nuclis), projeccions de població i de llars, lloc de naixement per secció i tinença dels habitatges (cens 2021) | ok | 2026-12-08 19:14 | 2026-12-08 19:14 | anual |
 | gbif — GBIF: registres de plantes per municipi i secció censal (FloraCAT, iNaturalist, Pl@ntNet, Anthos i altres) | ok | 2026-12-16 01:50 | 2026-12-16 01:50 | mensual |
 | imv — Seguridad Social (INSS), Ingrés Mínim Vital: dossier mensual per comunitat i província | ok | 2026-12-08 19:10 | 2026-12-08 19:10 | mensual |
 | eurostat — Eurostat: PIB, valor afegit, ocupació, turisme i població de les regions europees (NUTS 3) | ok | 2026-12-08 19:23 | 2026-12-08 19:23 | anual |
@@ -81,23 +81,18 @@
 | centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | — | — | — | mensual |
 | estudis_cens — INE, cens anual de població: nivell d'estudis per municipi i secció censal | ok | 2026-12-16 10:28 | 2026-12-16 10:28 | anual |
 | oficines_banc — Banco de España, registre d'oficines: oficines bancàries per municipi | ok | 2026-12-17 08:42 | 2026-12-17 08:42 | trimestral |
+| sidamun — MITECO, Sistema Integrat de Dades Municipals (SIDAMUN): temps a l'hospital, l'autovia i la ciutat més propers, serveis i riscos climàtics | ok | 2026-12-21 11:40 | 2026-12-21 11:40 | anual |
 
 ## Detalle de la última ejecución
 
-### subastes: ok (61 s)
+### Datos cambiados fuera del Action
+
+ine_cens
+
+### sidamun: ok (3601 s)
 
 ```
-BOE subastas de inmuebles: 1032 leídas en 60 s; total 6123 (2025-01-02 – 2027-01-04)
+SIDAMUN: 17 indicadores, 947 municipios del ámbito; detalle de 675 municipios (675 nuevos, faltan 272)
 
-Novetat: revisio
-```
-
-### placsp: ok (11852 s)
-
-```
-202612: 420 entradas del ámbito (705 s); total 11328
-2022: 7724 entradas del ámbito (11851 s); total 13306
-tiempo agotado: quedan 4 periodos para la próxima vez
-
-Novetat: revisio
+Novetat: nou
 ```

@@ -1643,28 +1643,131 @@
 },
 "ine_cens/cens_sitprof.csv.gz": {
 "files": 36900,
-"h": "d73e41647796f72ff409aa36de37905e",
+"h": "2e304a00f6273f95a7dde723ab7500ae",
 "p": "2024"
+},
+"ine_cens/cv_consum.csv.gz": {
+"files": 8406,
+"h": "b9da6f354af7c012047f1503ed54a5e0",
+"p": "2021"
+},
+"ine_cens/cv_superf_mun.csv.gz": {
+"files": 828,
+"h": "8be4df9e5cee2d3c4e0fedf1bd6f4daa",
+"p": "2021"
+},
+"ine_cens/cv_superf_prov.csv.gz": {
+"files": 31104,
+"h": "f1b2385efc45a3ff026c59da50b91c74",
+"p": "2021"
+},
+"ine_cens/cv_tinenca_mun.csv.gz": {
+"files": 92,
+"h": "adfd0b4c293025aab5ff31edbd5ce205",
+"p": "2021"
+},
+"ine_cens/cv_tinenca_prov.csv.gz": {
+"files": 3456,
+"h": "4e2a158ea2b99a0fd24eb8b88555a2f2",
+"p": "2021"
+},
+"ine_cens/cv_tipus.csv.gz": {
+"files": 2844,
+"h": "c1819fa2cf04b06bb081d3e0a6a967ff",
+"p": "2021"
 },
 "ine_cens/divorcis.csv.gz": {
 "files": 250,
-"h": "00f4b2af41586cfcc6b7b717587b935e",
+"h": "fed4f22f9f5ca85f15fb18512665d872",
 "p": "2025"
 },
 "ine_cens/ipva_mun.csv.gz": {
 "files": 3346,
-"h": "07b2739b5750145a8a5b33cf7546b8f6",
+"h": "32871d3521094d1f51dfc41dbdc2fd15",
 "p": "2024"
 },
 "ine_cens/ipva_prov.csv.gz": {
 "files": 405,
-"h": "06e553fcf0e858784843108d881bb224",
+"h": "28f6b2fd6e5c529019ab08c4af592aaf",
 "p": "2024"
+},
+"ine_cens/mat_dif.csv.gz": {
+"files": 300,
+"h": "67b6de4313d3ecd08e75976008efe892",
+"p": "2025"
+},
+"ine_cens/mat_ext.csv.gz": {
+"files": 96,
+"h": "91b85c7eee258c277338246b1abc263b",
+"p": "2025"
+},
+"ine_cens/mat_h.csv.gz": {
+"files": 126,
+"h": "fccf5fc71a3f0503a0d14de32a6b4149",
+"p": "2025"
+},
+"ine_cens/mat_m.csv.gz": {
+"files": 126,
+"h": "05ce7a397558e23a601e9f3d8463e0e1",
+"p": "2025"
+},
+"ine_cens/mig_mun.csv.gz": {
+"files": 14280,
+"h": "e34c4c494439dae8b84c007a8e8ea8d7",
+"p": "2025"
 },
 "ine_cens/nacionalitat_esp.csv.gz": {
 "files": 234,
-"h": "1bcc1cd761168c5f413711bf2ff3a54b",
+"h": "6f7824f6b3d19eba2760d3b0119988f6",
 "p": "2025"
+},
+"ine_cens/naix.csv.gz": {
+"files": 36691,
+"h": "978784b70e6a8d88abb18214a8f3f201",
+"p": "2026"
+},
+"ine_cens/naix_paisos.csv.gz": {
+"files": 206359,
+"h": "7285e9dfa4433f1449f1d1d1a900fb4e",
+"p": "2026"
+},
+"ine_cens/nomen.csv.gz": {
+"files": 22050,
+"h": "b8c8d0ce13361376bfa3c7ce2554979a",
+"p": "2025"
+},
+"ine_cens/pib_pc.csv.gz": {
+"files": 4851,
+"h": "1b58efc918bbdf4e816531031999cbee",
+"p": "2025"
+},
+"ine_cens/pib_vab.csv.gz": {
+"files": 13520,
+"h": "96f1159962a343f119fb397e97d5495c",
+"p": "2025"
+},
+"ine_cens/proj_dep.csv.gz": {
+"files": 848,
+"h": "c0a0e4af030e0693b54bd1f12b8eae01"
+},
+"ine_cens/proj_edat.csv.gz": {
+"files": 5040,
+"h": "9ed04a70ec62537bbdf7967e6410140b"
+},
+"ine_cens/proj_grans.csv.gz": {
+"files": 6784,
+"h": "c7c46d2c0fe18c0373f03e648d0ed5f1"
+},
+"ine_cens/proj_llars.csv.gz": {
+"files": 6912,
+"h": "6b8baa31f8c24a343c27c3b7927f945f"
+},
+"ine_cens/proj_naix.csv.gz": {
+"files": 2544,
+"h": "9bf6f23dc630c9a5b9c5b2d8a4184729"
+},
+"ine_cens/taules_naix.json": {
+"h": "531b7ae2d7fd4d72ae4635e603561cb1"
 },
 "insolacio/anys.csv": {
 "files": 684,
@@ -4476,6 +4579,19 @@
 "files": 1128,
 "h": "eb3cc551db12d534b210e1d14ac42f06",
 "p": "2025-10"
+},
+"sidamun/detall.csv": {
+"files": 675,
+"h": "d997dba46488ca4ef90ddf9ae0760e53",
+"p": "2026-12-21"
+},
+"sidamun/provincies.csv": {
+"files": 896,
+"h": "b06347b952fdf1d1f83484361a2d8c59"
+},
+"sidamun/valors.csv": {
+"files": 16099,
+"h": "aeba97483f7e7943496c7adf974309a7"
 },
 "sinistralitat/comarques.csv": {
 "files": 880,
