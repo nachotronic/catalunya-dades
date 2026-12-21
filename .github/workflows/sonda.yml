@@ -14,15 +14,21 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Boletín del Registro Central de Personal
+      - name: Boletín RCP microdatos y tabla 1.7
         run: |
           sudo apt-get install -y -qq poppler-utils > /dev/null
-          for u in "https://digital.gob.es/funcion-publica/dgfp/registro-central-personal/boletin.html" "https://digital.gob.es/funcion-publica/dgfp/registro-central-personal/boletin" "https://digital.gob.es/funcion-publica/dgfp/registro-central-personal.html" "https://digital.gob.es/funcion-publica/dgfp/registro-central-personal/boletin/subdireccion"; do
-            echo "== $u"; curl -sL -A "Mozilla/5.0" "$u" | grep -oiE 'href="[^"]*(\.pdf|\.xlsx?|boletin[^"]*)"' | sort -u | head -80
-          done
-          curl -sL -A "Mozilla/5.0" -o b.pdf "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2026_01/EPSAP_Enero_2026.pdf"; ls -la b.pdf
+          curl -sL -A "Mozilla/5.0" -o b.pdf "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2026_01/EPSAP_Enero_2026.pdf"
           pdftotext -layout b.pdf b.txt
-          grep -n "Tabla 1\.[67]" b.txt | head
-          awk '/TABLA 1\.6|Tabla 1\.6/{c++} c>=2 && n<260 {print; n++}' b.txt
-          echo ===== 17
-          awk '/TABLA 1\.7|Tabla 1\.7/{c++} c>=2 && n<120 {print; n++}' b.txt
+          grep -n -iE "guardia civil|polic|fuerzas y cuerpos" b.txt | head -40
+          awk '/Tabla 1\.7/{c++} c>=2 && n<140 {print; n++}' b.txt
+          curl -sL -A "Mozilla/5.0" -o m.zip "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2026_01/Microdatos_Enero_2026.zip"; ls -la m.zip
+          mkdir mz && cd mz && unzip -o -q ../m.zip && ls -laR | head -40
+          for f in $(find . -type f | head -10); do echo "== $f"; file "$f"; head -c 1500 "$f" | iconv -f latin1 -t utf8; echo; done
+          pip -q install openpyxl pandas xlrd > /dev/null
+          python3 - <<'PY'
+          import glob,pandas as pd
+          for f in glob.glob('**/*',recursive=True):
+              if f.lower().endswith(('xlsx','xls')):
+                  x=pd.read_excel(f,sheet_name=None,nrows=15)
+                  for k,v in x.items(): print('##',f,k,v.shape); print(v.head(12).to_string()[:3000])
+          PY
