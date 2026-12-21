@@ -14,23 +14,25 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: RCP microdatos por provincia
+        with:
+          repository: nachotronic/girona-dades
+          ref: claude/project-thread-xgp5j9
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: RCP
+        env:
+          AMBITO: todas
         run: |
-          curl -sL -A "Mozilla/5.0" -o m.zip "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2026_01/Microdatos_Enero_2026.zip"
-          mkdir mz && cd mz && unzip -o -q ../m.zip
-          pip -q install openpyxl pandas > /dev/null
-          python3 - <<'PY'
+          python - <<'PY'
+          from fuentes import rcp
+          print(rcp._zips())
+          print(rcp.ejecutar())
           import pandas as pd
-          pd.set_option('display.width',250); pd.set_option('display.max_colwidth',70)
-          d=pd.read_excel('Agrupaciones_Total_Enero_2026.xlsx',sheet_name='Datos')
-          print(d.columns.tolist(), d.shape)
-          v=d.columns[-1]
-          print(d.groupby(['TIPO_ADMINISTRACION','SUBTIPO_ADMINISTRACION'])[v].sum().to_string())
-          e=d[d.TIPO_ADMINISTRACION.str.contains('ESTADO')]
-          print(e.groupby(['SUBTIPO_ADMINISTRACION','TIPO_ORGANISMO'])[v].sum().to_string())
-          g=e[e.NOMBRE_ORGANISMO.astype(str).str.contains('GUARDIA|POLIC|FUERZAS ARMADAS|DEFENSA',regex=True)]
-          print(g.groupby(['NOMBRE_ORGANISMO'])[v].sum().to_string())
-          print(g.groupby(['NOMBRE_ORGANISMO','PROVINCIA'])[v].sum().unstack(0).to_string())
-          for c in ['TIPO_PERSONAL','SUBTIPO_PERSONAL','PROVINCIA']: print(c, d[c].unique()[:70])
-          print(d.columns[9:].tolist()); print(d.iloc[:3,9:].to_string())
+          t = pd.read_csv("data/processed/rcp/rcp.csv", dtype={"prov": str})
+          print(t.groupby("periodo").size())
+          u = t[t.periodo == t.periodo.max()].pivot(index="prov", columns="grup", values="n")
+          print(u.to_string())
           PY
+          cd data/processed/rcp && gzip -c rcp.csv > /tmp/r.gz && echo "B64START" && base64 -w0 /tmp/r.gz && echo && echo "B64END"
