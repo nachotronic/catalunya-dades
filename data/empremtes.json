@@ -223,6 +223,26 @@
 "h": "6049732c1b07c68796ae33af039380e3",
 "p": "2026"
 },
+"caixabank/consum.csv": {
+"files": 51328,
+"h": "65c39f8a43083bdb6c6b4062d74afdfa",
+"p": "2026-11"
+},
+"caixabank/habitatge.csv": {
+"files": 11633,
+"h": "8b07ce275aa8b824c0085f311a680333",
+"p": "2026-11"
+},
+"caixabank/salaris.csv": {
+"files": 16472,
+"h": "298b58eff6796f16171b5bbb180240a3",
+"p": "2026-11"
+},
+"caixabank/turisme.csv": {
+"files": 52478,
+"h": "5ebc18bbeccabed60876187cecd7f368",
+"p": "2026-11"
+},
 "catastro/codigos.csv": {
 "files": 947,
 "h": "d44fa789551c431a450fed063c612bde"

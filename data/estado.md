@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-21 12:40 UTC
+Última ejecución: 2026-12-21 12:46 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -81,7 +81,8 @@
 | centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | — | — | — | mensual |
 | estudis_cens — INE, cens anual de població: nivell d'estudis per municipi i secció censal | ok | 2026-12-16 10:28 | 2026-12-16 10:28 | anual |
 | oficines_banc — Banco de España, registre d'oficines: oficines bancàries per municipi | ok | 2026-12-17 08:42 | 2026-12-17 08:42 | trimestral |
-| sidamun — MITECO, Sistema Integrat de Dades Municipals (SIDAMUN): temps a l'hospital, l'autovia i la ciutat més propers, serveis i riscos climàtics | ok | 2026-12-21 11:40 | 2026-12-21 11:40 | anual |
+| sidamun — MITECO, Sistema Integrat de Dades Municipals (SIDAMUN): temps a l'hospital, l'autovia i la ciutat més propers, serveis i riscos climàtics | — | — | — | anual |
+| caixabank — CaixaBank Research, Economia en temps real: despesa amb targeta, habitatge, salaris i turisme | ok | 2026-12-21 12:46 | 2026-12-21 12:46 | mensual |
 
 ## Detalle de la última ejecución
 
@@ -89,10 +90,10 @@
 
 ine_cens
 
-### sidamun: ok (3601 s)
+### caixabank: ok (3 s)
 
 ```
-SIDAMUN: 17 indicadores, 947 municipios del ámbito; detalle de 675 municipios (675 nuevos, faltan 272)
+CaixaBank Research: gasto 51328 filas hasta 2026-11; vivienda hasta 2026-11, salarios hasta 2026-11, turismo hasta 2026-11
 
 Novetat: nou
 ```

@@ -81,6 +81,15 @@
   "durada": 381,
   "resum": "243: tamaño inesperado\nAVISO cultivos 2010 02002: tamaño inesperado\nAVISO cultivos 2010 03002: tamaño inesperado\nAVISO cultivos 2010 04208: tamaño inesperado\nAVISO cultivos 2010 04217: tamaño inesperado\nAVISO cultivos 2010 04225: tamaño inesperado\nAVISO cultivos 2010 04243: tamaño inesperado\nAVISO cultivos 2011 04208: tamaño inesperado\nAVISO cultivos 2011 04217: tamaño inesperado\nAVISO cultivos 2011 04225: tamaño inesperado\nAVISO cultivos 2011 04243: tamaño inesperado\nAVISO cultivos 2013 04208: tamaño inesperado\nAVISO cultivos 2013 04217: tamaño inesperado\nAVISO cultivos 2013 04225: tamaño inesperado\nAVISO cultivos 2013 04243: tamaño inesperado\nAVISO cultivos 2014 04208: tamaño inesperado\nAVISO cultivos 2014 04217: tamaño inesperado\nAVISO cultivos 2014 04225: tamaño inesperado\nAVISO cultivos 2014 04243: tamaño inesperado\nAVISO cultivos 2015 04208: tamaño inesperado\nAVISO cultivos 2015 04217: tamaño inesperado\nAVISO cultivos 2015 04225: tamaño inesperado\nAVISO cultivos 2015 04243: tamaño inesperado\nAVISO cultivos 2016 04208: tamaño inesperado\nAVISO cultivos 2016 04217: tamaño inesperado\nAVISO cultivos 2016 04225: tamaño inesperado\nAVISO cultivos 2016 04243: tamaño inesperado\ncultivos: 947 municipios, años 2017-2026\nAVISO gravamen 08 2025: 1 municipios sin código (ej. ['Abrera', 'Aguilar de Segarra'], códigos []; Esquirol, L')\nAVISO gravamen 08 2026: 1 municipios sin código (ej. ['Abrera', 'Aguilar de Segarra'], códigos []; Esquirol, L')\ngravamen: 947 municipios, años 2006-2026"
  },
+ "caixabank": {
+  "estat": "ok",
+  "intent": "2026-12-21T12:46:28Z",
+  "ok": "2026-12-21T12:46:28Z",
+  "falla": 0,
+  "falla_des": null,
+  "durada": 3,
+  "resum": "CaixaBank Research: gasto 51328 filas hasta 2026-11; vivienda hasta 2026-11, salarios hasta 2026-11, turismo hasta 2026-11\n\nNovetat: nou"
+ },
  "carburants": {
   "estat": "error",
   "intent": "2026-12-02T16:36:40Z",
