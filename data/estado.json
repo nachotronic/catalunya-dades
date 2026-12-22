@@ -377,12 +377,12 @@
  },
  "nacionalitat": {
   "estat": "avís",
-  "intent": "2026-12-15T23:38:14Z",
+  "intent": "2026-12-22T08:07:27Z",
   "ok": "2026-12-01T16:04:42Z",
-  "falla": 2,
+  "falla": 3,
   "falla_des": "2026-12-08T14:50:16Z",
-  "durada": 212,
-  "resum": "cens per secció: ERROR AttributeError: 'str' object has no attribute 'get'\nidescat 6000: 52405 filas, 76 municipios, años 2021-2025, columnas ['YEAR', 'MUN', 'COUNTRY_G', 'SEX', 'CONCEPT', 'valor']\nidescat 16352: 179910 filas, 137 municipios, años 2021-2025, columnas ['YEAR', 'MUN', 'AGE', 'NATION', 'SEX', 'CONCEPT', 'valor']\ntablas Girona: {'nacionalitats': [33718, 33790, 33832, 33928], 'edat_nacionalitat': [33717, 33789, 33831, 33927]}"
+  "durada": 179,
+  "resum": "cens anual per secció (4 taules): 800866 files, anys 2021-2026, 5167 seccions, 947 municipis\nidescat: ERROR HTTPError: 400 Client Error: 400 for url: https://api.idescat.cat/taules/v2/censph/6000?lang=ca\ntablas Girona: {'nacionalitats': [33718, 33790, 33832, 33928], 'edat_nacionalitat': [33717, 33789, 33831, 33927]}\n\nNovetat: nou"
  },
  "notariado": {
   "estat": "ok",

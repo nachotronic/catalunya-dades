@@ -4421,6 +4421,14 @@
 "files": 12,
 "h": "1163fce76bed3222834cdb32a650e1a9"
 },
+"nacionalitat/cens_seccio.csv.gz": {
+"files": 800866,
+"h": "7681e8102ef8e75b27e8e6267386f209",
+"p": "2026"
+},
+"nacionalitat/cens_taules.json": {
+"h": "37303a3069b683607aead44ae73f4e25"
+},
 "nacionalitat/edat_nacionalitat.csv.gz": {
 "files": 227280,
 "h": "d5266e8f066e69cf0fa62d13f131274c",

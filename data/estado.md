@@ -1,6 +1,6 @@
 # Estado de las fuentes
 
-Última ejecución: 2026-12-21 12:46 UTC
+Última ejecución: 2026-12-22 08:10 UTC
 
 | Font | Estat | Última descàrrega correcta | Últim intent | Publica |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@
 | provincia — INE, sèries de la província | ok | 2026-12-08 19:25 | 2026-12-08 19:25 | mensual |
 | emex — Idescat, El municipi en xifres | ok | 2026-12-15 23:32 | 2026-12-15 23:32 | anual |
 | educacio — Departament d'Educació i INE, cens 2021 | avís | 2026-12-02 09:10 | 2026-12-16 00:23 | anual |
-| nacionalitat — INE i Idescat, població per nacionalitat | avís | 2026-12-01 16:04 | 2026-12-15 23:38 | anual |
+| nacionalitat — INE i Idescat, població per nacionalitat | avís | 2026-12-01 16:04 | 2026-12-22 08:07 | anual |
 | universitaris — Idescat, mobilitat universitària | — | — | — | anual |
 | conjuntura — SEPE, atur i contractes | ok | 2026-12-15 23:38 | 2026-12-15 23:38 | mensual |
 | emergencies — Bombers, Agents Rurals i incendis forestals | ok | 2026-12-16 01:50 | 2026-12-16 01:50 | mensual (Bombers) / anual |
@@ -63,7 +63,7 @@
 | soroll — Mapes de soroll: mapa estratègic de l'aglomeració del Gironès i de les carreteres de la Generalitat (Direcció General de Qualitat Ambiental), carreteres de l'Estat (SICA, MITECO) i mapes de capacitat acústica | — | — | — | per fase (cada 5 anys) |
 | aigua_bany — Qualitat de les aigües de bany: classificació de cada platja i zona de bany interior des del 2008 i anàlisis de cada temporada (Agència Catalana de l'Aigua, PlatgesCat) | ok | 2026-12-08 19:07 | 2026-12-08 19:07 | anual (anàlisis quinzenals a l'estiu) |
 | aigua — Preu de l'aigua per municipi: subministrament, clavegueram i cànon (Agència Catalana de l'Aigua) | ok | 2026-12-08 19:10 | 2026-12-08 19:10 | anual |
-| liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries (Ministerio de Hacienda, CONPREL) | ok | 2026-12-08 19:10 | 2026-12-08 19:10 | anual |
+| liquidacions — Liquidació dels pressupostos dels ajuntaments: taxes d'aigua, clavegueram i escombraries i despesa en seguretat i policia local (Ministerio de Hacienda, CONPREL) | ok | 2026-12-08 19:10 | 2026-12-08 19:10 | anual |
 | ine_cens — INE, cens anual, índex de preus del lloguer, habitatges buits (cens 2021), migracions, PIB provincial, divorcis, matrimonis, nacionalitzacions, Nomenclàtor (nuclis), projeccions de població i de llars, lloc de naixement per secció i tinença dels habitatges (cens 2021) | ok | 2026-12-08 19:14 | 2026-12-08 19:14 | anual |
 | gbif — GBIF: registres de plantes per municipi i secció censal (FloraCAT, iNaturalist, Pl@ntNet, Anthos i altres) | ok | 2026-12-16 01:50 | 2026-12-16 01:50 | mensual |
 | imv — Seguridad Social (INSS), Ingrés Mínim Vital: dossier mensual per comunitat i província | ok | 2026-12-08 19:10 | 2026-12-08 19:10 | mensual |
@@ -81,19 +81,19 @@
 | centres_es — Ministeri d'Educació, Registre estatal de centres docents no universitaris | — | — | — | mensual |
 | estudis_cens — INE, cens anual de població: nivell d'estudis per municipi i secció censal | ok | 2026-12-16 10:28 | 2026-12-16 10:28 | anual |
 | oficines_banc — Banco de España, registre d'oficines: oficines bancàries per municipi | ok | 2026-12-17 08:42 | 2026-12-17 08:42 | trimestral |
-| sidamun — MITECO, Sistema Integrat de Dades Municipals (SIDAMUN): temps a l'hospital, l'autovia i la ciutat més propers, serveis i riscos climàtics | — | — | — | anual |
+| sidamun — MITECO, Sistema Integrat de Dades Municipals (SIDAMUN): temps a l'hospital, l'autovia i la ciutat més propers, serveis i riscos climàtics | ok | 2026-12-21 11:40 | 2026-12-21 11:40 | anual |
 | caixabank — CaixaBank Research, Economia en temps real: despesa amb targeta, habitatge, salaris i turisme | ok | 2026-12-21 12:46 | 2026-12-21 12:46 | mensual |
+| colegiats — INE, professionals sanitaris col·legiats (metges, infermers, farmacèutics i dentistes) per província | — | — | — | anual |
+| rcp — Registre Central de Personal: empleats públics, Guardia Civil, Policia Nacional i militars per província | — | — | — | semestral |
 
 ## Detalle de la última ejecución
 
-### Datos cambiados fuera del Action
-
-ine_cens
-
-### caixabank: ok (3 s)
+### nacionalitat: avís (179 s)
 
 ```
-CaixaBank Research: gasto 51328 filas hasta 2026-11; vivienda hasta 2026-11, salarios hasta 2026-11, turismo hasta 2026-11
+cens anual per secció (4 taules): 800866 files, anys 2021-2026, 5167 seccions, 947 municipis
+idescat: ERROR HTTPError: 400 Client Error: 400 for url: https://api.idescat.cat/taules/v2/censph/6000?lang=ca
+tablas Girona: {'nacionalitats': [33718, 33790, 33832, 33928], 'edat_nacionalitat': [33717, 33789, 33831, 33927]}
 
 Novetat: nou
 ```
